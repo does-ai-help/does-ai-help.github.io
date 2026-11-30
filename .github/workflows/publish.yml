@@ -26,6 +26,7 @@ jobs:
       - run: python3 scripts/validate.py
       - run: pip install -r requirements.txt
       - run: python3 -m unittest discover -s tests
+      - run: node --test tests/pages-deployment.test.cjs
       - run: python3 scripts/verify_references.py --strict
       - name: Validate local Chrome receipts and prepare follow-up queue
         if: always()
@@ -53,9 +54,19 @@ jobs:
           name: local-chrome-review-queue
           path: build/browser-review-queue.*
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - id: package
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
+          name: review-release-${{ github.run_id }}-${{ github.run_attempt }}
           path: site
       - id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        name: Deploy exact uploaded package to Pages
+        timeout-minutes: 7
+        uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+        env:
+          ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
+        with:
+          script: |
+            const { deployPages } = require('./scripts/pages-deployment.cjs');
+            await deployPages({ github, core, context, artifactId: process.env.ARTIFACT_ID });
       - run: python3 scripts/verify_publication.py

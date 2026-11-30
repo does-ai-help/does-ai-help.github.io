@@ -5,7 +5,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -35,6 +34,7 @@ jobs:
           python3 -m pip install -r requirements.txt
           python3 -m unittest discover -s tests
           python3 scripts/check_november_preview.py
+          node --test tests/pages-deployment.test.cjs
       - name: Preserve published October bytes and add isolated preview
         run: |
           test "$(python3 -c 'import json;print(json.load(open("published/data/release.json"))["version"])')" = "2026.10.15"
@@ -48,62 +48,13 @@ jobs:
         with:
           name: november-preview-${{ github.run_id }}-${{ github.run_attempt }}
           path: deployment
-      - name: Wait for deployment package indexing
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ARTIFACT_NAME: november-preview-${{ github.run_id }}-${{ github.run_attempt }}
-        run: |
-          for attempt in $(seq 1 12); do
-            count="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq "[.artifacts[] | select(.name == \"$ARTIFACT_NAME\" and .expired == false)] | length")"
-            if [ "$count" = 1 ]; then
-              exit 0
-            fi
-            if [ "$count" -gt 1 ]; then
-              echo "Duplicate deployment packages: $ARTIFACT_NAME"
-              exit 1
-            fi
-            sleep 5
-          done
-          echo "Deployment package did not become available: $ARTIFACT_NAME"
-          exit 1
       - id: deployment
         name: Deploy exact uploaded package to Pages
+        timeout-minutes: 7
         uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
         env:
           ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
         with:
           script: |
-            const artifactId = Number(process.env.ARTIFACT_ID);
-            if (!Number.isSafeInteger(artifactId) || artifactId <= 0) {
-              throw new Error('Missing uploaded Pages package ID');
-            }
-            const token = await core.getIDToken();
-            core.setSecret(token);
-            const params = { ...context.repo };
-            const { data } = await github.request('POST /repos/{owner}/{repo}/pages/deployments', {
-              ...params,
-              artifact_id: artifactId,
-              pages_build_version: context.sha,
-              oidc_token: token
-            });
-            const deploymentId = data.id || data.status_url?.split('/').pop() || context.sha;
-            core.setOutput('page_url', data.page_url || '');
-            const finalErrors = new Set([
-              'deployment_failed', 'deployment_content_failed',
-              'deployment_cancelled', 'deployment_lost'
-            ]);
-            for (let attempt = 0; attempt < 60; attempt++) {
-              await new Promise(resolve => setTimeout(resolve, 5000));
-              const { data: status } = await github.request('GET /repos/{owner}/{repo}/pages/deployments/{deploymentId}', {
-                ...params, deploymentId
-              });
-              core.info(`Pages deployment: ${status.status}`);
-              if (status.status === 'succeed') return;
-              if (finalErrors.has(status.status)) {
-                throw new Error(`Pages deployment failed: ${status.status}`);
-              }
-            }
-            await github.request('POST /repos/{owner}/{repo}/pages/deployments/{deploymentId}/cancel', {
-              ...params, deploymentId
-            });
-            throw new Error('Pages deployment timed out after five minutes');
+            const { deployPages } = require('./preparation/scripts/pages-deployment.cjs');
+            await deployPages({ github, core, context, artifactId: process.env.ARTIFACT_ID });
