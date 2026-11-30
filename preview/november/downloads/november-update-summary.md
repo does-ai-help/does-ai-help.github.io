@@ -1,10 +1,12 @@
 # November 2026 Preview: Evidence Update
 
-Version **2026.11.0-preview.7**, prepared **13 November 2026**, with evidence cutoff **12 November**. This is a working draft for the public preview, not a final monthly release. October version 2026.10.15 remains the published edition. The live preview advances when the preparation branch is pushed and deployed.
+Version **2026.11.0-preview.8**, prepared **30 November 2026**, with evidence cutoff **30 November**. This is the November publication candidate, not an announcement of a completed release. October version 2026.10.15 remains the published edition. The live preview advances when the preparation branch is pushed and deployed.
 
 ## Scale and Scope
 
-The preview combines **229 October records with 152 new records: 381 references**. It also substantively appraises one existing reference, the CHI 2025 critical-thinking survey, without counting it twice. Records include primary studies, linked reporting, expert commentary, project notices and security advisories; they are not 381 independent studies.
+The preview combines **229 October records with 178 new records: 407 references**. It also substantively appraises one existing reference, the CHI 2025 critical-thinking survey, without counting it twice. Records include primary studies, linked reporting, expert commentary, project notices and security advisories; they are not 407 independent studies.
+
+The [30 November intake](appraisals/november-late-month-intake.md) adds **26 records**: independently reported RH proof verification, shorter formal artifacts and conditional reconstructions; weight-space and machine-code programming; new METR measurements; research-safeguard documentation and task-framing evidence; and Stanford's companion education synthesis. It distinguishes verified formal results, exploratory demonstrations, active projects and unverified claims. [Search and selection log](search-2026-11-30.json).
 
 The additional [1 November citation-following search](appraisals/november-citation-followup-2026-11-01.md) admits eleven sources and records seventeen inspected citation links. Its main additions are task-expansion field evidence, cognition reviews, scientific-agent validation and reanalysis, European adoption synthesis and the institutional financing of expertise. [Machine-readable search log](search-2026-11-01.json).
 
@@ -14,7 +16,7 @@ A [second suggested-source appraisal](appraisals/november-formalization-judgment
 
 The [pre-release cross-topic search](appraisals/november-prerelease-search-2026-11-11.md) admits ten more sources on assisted capability versus knowledge, scientific feedback and evaluation, physical laboratories, hiring, firm sales, agent costs and well-being. [Search and selection log](search-2026-11-11-prerelease.json).
 
-The [12 November assessment appraisal](appraisals/november-assessment-validity-and-ai-detection.md) adds nine records, following reader-suggested reporting to the OfS/Advance HE report, detector research and its correction, product assessments and school policies. It distinguishes assessment validity from authorship classification and policy announcements from observed outcomes. [Selection and link-following log](search-2026-11-12-assessment.json). The intended publication target is **13 November**; this preview's provisional evidence cutoff is **12 November**, and final release checks remain pending.
+The [12 November assessment appraisal](appraisals/november-assessment-validity-and-ai-detection.md) adds nine records, following reader-suggested reporting to the OfS/Advance HE report, detector research and its correction, product assessments and school policies. It distinguishes assessment validity from authorship classification and policy announcements from observed outcomes. [Selection and link-following log](search-2026-11-12-assessment.json). The publication target subsequently moved to **30 November**; final editorial approval remains separate.
 
 The [Asahi/Omarchy M case appraisal](appraisals/november-asahi-omarchy-provenance.md) adds nine records on provenance, authorship, licensing, funding and reciprocity. It documents the prominent public interpretation while separating allegations from established repository facts, and funding commitments from received cash. [Online search and source-selection log](search-2026-11-12-omarchy.json).
 
@@ -41,13 +43,13 @@ Positive findings, adverse results, null or modest organizational effects and ex
 
 ## Verification and Outstanding Work
 
-- Selected source content and identity checks are retained with their actual dates and reading scopes. No new release-wide live audit is claimed by this preview build.
+- A complete 30 November identity audit covers 407 records, with no blocking identities under the existing four-record unverified-access decision. The live link pass checks 538 URLs with no HTTP 404/410 results; other access restrictions remain recorded. Source reading and alternative-browser receipts retain their actual dates and scopes.
 - Local Chrome observations and supplied-document provenance remain distinct. Historical October observations are not November release receipts.
 - Several NBER, ILO and Joule entries still require deeper full-text follow-up. Paywalled and clipped reading scopes remain explicit.
 - Mathematical claims are not independently certified here. Linux implementation status, project milestones and prospective release dates need current checks before final publication.
 - AlphaProof artifacts have not been rebuilt here; the full unredacted METR assessment and underlying ActivTrak telemetry are unavailable. These boundaries are not resolved by the existence of public summaries.
 - The final Wiles article, AutoDNA methods and NBER 36003 need full-text follow-up. An earlier Wiles author PDF has a different sample size and is not silently substituted for the final article.
-- Refresh selected browser checks, audit live reference identities and access, review source revisions, and complete editorial approval before a formal November release.
+- The selected monthly browser queue has no pending receipts under the existing policy; no fresh native-Chrome visits are claimed on 30 November. Complete editorial approval and deliberate release promotion before replacing October. The four approved access deferrals expire on 30 November and require reconsideration for a later release date.
 
 ## Read and Contribute
 

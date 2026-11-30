@@ -1598,7 +1598,7 @@
   {
     "id": "coslr2026",
     "type": "manuscript",
-    "title": "Checkpoints Are Not Enough: Trust Calibration in CoSLR, a Human-AI System for Systematic Literature Reviews",
+    "title": "Usable Is Not Enough: Trust in Unchecked AI Synthesis in CoSLR, a Human-AI System for Systematic Literature Reviews",
     "URL": "https://arxiv.org/abs/2609.22248",
     "author": [
       {
@@ -1630,9 +1630,9 @@
         "given": "Pekka"
       }
     ],
-    "abstract": "A 63-participant evaluation of an AI-assisted review system finds that mandatory verification checkpoints alone do not ensure users actually check generated synthesis.",
+    "abstract": "In a short exploratory evaluation with 63 participants, usability ratings were favorable but trust and verification intentions varied. Mandatory checkpoints do not themselves establish that users perform oversight.",
     "keyword": "science; trust; methods; verification; cognition",
-    "note": "Method: survey-demonstration. Status: preprint. Verification: content-checked (arXiv abstract, participant count and reported verification-intention result). Limitations: Short interaction and self-reported intentions, not a controlled estimate of review accuracy or error prevention. Useful as a process warning, not validation of this review. Persistent identifier: arXiv:2609.22248",
+    "note": "Method: survey-demonstration. Status: preprint. Verification: content-checked (Revised arXiv title, authors, abstract, sample and interpretation inspected; not a new experiment or a full-text replication.). Limitations: Short interaction and self-reported intentions, not a controlled estimate of review accuracy or error prevention. Useful as a process warning, not validation of this review. Version: Original submission 5 September; revised 27 November 2026. November record follows v2, not a second study. Persistent identifier: arXiv:2609.22248v2",
     "issued": {
       "date-parts": [
         [
@@ -1646,8 +1646,8 @@
       "date-parts": [
         [
           2026,
-          10,
-          12
+          11,
+          30
         ]
       ]
     }
@@ -1719,7 +1719,7 @@
     "id": "redoxpolicy2026",
     "type": "webpage",
     "title": "Contributing to Redox",
-    "URL": "https://github.com/redox-os/redox/blob/master/CONTRIBUTING.md",
+    "URL": "https://raw.githubusercontent.com/redox-os/redox/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md",
     "author": [
       {
         "literal": "Redox OS contributors"
@@ -1727,7 +1727,7 @@
     ],
     "abstract": "Redox rejects LLM-generated contributions, including issues, merge requests and descriptions. Clearly labeled generated submissions are closed; attempts to circumvent the policy can result in a ban.",
     "keyword": "engineering; governance",
-    "note": "Method: project-policy. Status: project-documentation. Verification: content-checked (Official repository contribution terms and AI Policy section; web text and GitHub history API.). Limitations: Project governance evidence, not a causal study. Does not show that every AI-assisted activity is detectable or measure the rule's effects. Date basis: GitHub file history: cited revision 03d6b8bc05bab7cf03490671cd3d23571214a720 committed 3 September 2026. This is a later document revision, not policy adoption. Version: Immutable inspected revision: https://github.com/redox-os/redox/blob/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md.",
+    "note": "Method: project-policy. Status: project-documentation. Verification: content-checked (Official pinned raw file retrieved over HTTPS; heading, contribution terms and AI Policy section inspected. Current book access returned 403.). Limitations: Project governance evidence, not a causal study. Does not show that every AI-assisted activity is detectable or measure the rule's effects. Date basis: GitHub file history: cited revision 03d6b8bc05bab7cf03490671cd3d23571214a720 committed 3 September 2026. This is a later document revision, not policy adoption. Version: Historical policy revision 03d6b8b, 3 September 2026. The live repository now points to the Redox book; its current page was inaccessible in this check. Do not infer the immutable text is a newly adopted November policy.",
     "issued": {
       "date-parts": [
         [
@@ -1741,8 +1741,8 @@
       "date-parts": [
         [
           2026,
-          10,
-          13
+          11,
+          30
         ]
       ]
     }
@@ -2001,11 +2001,13 @@
     ],
     "abstract": "The manuscript states a smooth forced flow with finite-time unbounded velocity and bounded kinetic energy, claiming the official breakdown alternatives.",
     "keyword": "science; verification; mathematics",
-    "note": "Method: mathematical-proof-claim. Status: technical-manuscript. Verification: content-checked (first-page theorem and proof outline, not all lemmas). Limitations: Only the abstract, theorem statement and outline were inspected. This review does not independently validate the 166-page proof. Alternative verification: local Chrome, 2026-10-13T07:11:49+00:00; identity-confirmed. Scope: First-page title, attribution, abstract and introduction opening in Chrome's PDF viewer, using accessibility output and visual inspection.",
+    "note": "Method: mathematical-proof-claim. Status: technical-manuscript. Verification: content-checked (Publisher PDF opening page and theorem scope reread directly over HTTPS. Full proof not independently checked or reproduced.). Limitations: Only the abstract, theorem statement and outline were inspected. This review does not independently validate the 166-page proof. Alternative verification: local Chrome, 2026-10-13T07:11:49+00:00; identity-confirmed. Scope: First-page title, attribution, abstract and introduction opening in Chrome's PDF viewer, using accessibility output and visual inspection.",
     "issued": {
       "date-parts": [
         [
-          2026
+          2026,
+          9,
+          8
         ]
       ]
     },
@@ -2013,8 +2015,8 @@
       "date-parts": [
         [
           2026,
-          10,
-          13
+          11,
+          30
         ]
       ]
     }
@@ -10192,5 +10194,990 @@
       ]
     },
     "container-title": "Hackaday"
+  },
+  {
+    "id": "alpogerh2026",
+    "type": "webpage",
+    "title": "Remark on the Riemann Hypothesis",
+    "URL": "https://alpo.ge/remark.pdf",
+    "author": [
+      {
+        "family": "Alpöge",
+        "given": "Levent"
+      }
+    ],
+    "abstract": "Announces a Claude-assisted formal proof and describes the human-directed research process and the difficulty of explaining its result.",
+    "keyword": "mathematics; science; reasoning; verification",
+    "note": "Method: primary-research-announcement. Status: research-announcement. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: The announcement is not an independent certificate. Its broad GRH terminology must be read with the formal artifacts' narrower Dirichlet L-function scope. Expository understanding and prize recognition are separate questions. Date basis: Announcement dated 20 November by the Lean community statement and artifact release; the PDF itself describes the research timeline.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "leanrhcertain2026",
+    "type": "webpage",
+    "title": "Lean verification of the Riemann Hypothesis",
+    "URL": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "author": [
+      {
+        "literal": "Lean FRO"
+      },
+      {
+        "literal": "Mathlib Initiative"
+      }
+    ],
+    "abstract": "Reports correct compilation, matching against Mathlib's RH statement, and acceptance by multiple proof checkers.",
+    "keyword": "mathematics; verification; science",
+    "note": "Method: independent-formal-verification-statement. Status: institutional-statement. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Independent checking of the formal theorem is stronger evidence than an announcement; it does not supply a readable derivation, a prize award or a general productivity estimate. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sutherlandrh2026",
+    "type": "webpage",
+    "title": "Verification files for the Lean proof of the Riemann Hypothesis",
+    "URL": "https://math.mit.edu/~drew/grh/",
+    "author": [
+      {
+        "family": "Sutherland",
+        "given": "Andrew"
+      }
+    ],
+    "abstract": "Publishes axiom, statement-comparison, sandboxed-build and independent-kernel checks for the original proof.",
+    "keyword": "mathematics; verification; methods",
+    "note": "Method: published-verification-audit. Status: research-artifact. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: The review inspected the published audit and theorem scope, not the complete proof or execution logs. Checking is relative to the stated formal foundations. Date basis: Audit begins 20 November; page explicitly last updated 27 November 2026.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sernaugrh2026",
+    "type": "webpage",
+    "title": "GRH for Dirichlet L-functions, in Lean 4",
+    "URL": "https://github.com/lsernau/grh-lean",
+    "author": [
+      {
+        "family": "Sernau",
+        "given": "Luke"
+      },
+      {
+        "literal": "Anthropic"
+      }
+    ],
+    "abstract": "Provides readable and compact Lean editions of the Alpöge/Claude argument, preserving RH and Dirichlet-GRH theorem targets.",
+    "keyword": "mathematics; engineering; verification; science",
+    "note": "Method: formal-proof-refactoring-artifact. Status: research-artifact. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: The README explicitly reports machine checks only, no complete mathematician reading and no accompanying paper. Shorter code is not automatically human understanding. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated. Version: Inspected repository revision 72fead10, identified by the independent MIT audit.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sutherlandshort2026",
+    "type": "webpage",
+    "title": "Verification files for the shorter Lean proof of RH and of GRH for Dirichlet L-functions",
+    "URL": "https://math.mit.edu/~drew/shortgrh/",
+    "author": [
+      {
+        "family": "Sutherland",
+        "given": "Andrew"
+      }
+    ],
+    "abstract": "Reports successful independent checks of both shorter editions and agreement with the same five theorem statements.",
+    "keyword": "mathematics; verification; methods",
+    "note": "Method: published-verification-audit. Status: research-artifact. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: A stopped low-memory check is distinguished from a rejection. Published formal checks do not certify every informal reconstruction. Date basis: Artifact published 25 November; audit page last updated 27 November 2026.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "adriazolarh2026",
+    "type": "webpage",
+    "title": "Human-readable reconstruction of the Alpöge/Claude RH argument",
+    "URL": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction",
+    "author": [
+      {
+        "family": "Adriazola",
+        "given": "Jimmie"
+      }
+    ],
+    "abstract": "Develops readable manuscripts and passage-to-Lean mappings, making unresolved reconstruction obligations explicit.",
+    "keyword": "mathematics; science; verification; learning",
+    "note": "Method: community-proof-reconstruction. Status: working-manuscript. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: The readable account remains conditional on marked unresolved steps and is not independently verified. These gaps concern this reconstruction, not a demonstrated failure of the original formal proof. Date basis: README dates its current readable manuscript 28 November and an earlier reconstruction 26 November; repository is a living artifact.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "buzzardlean2026",
+    "type": "webpage",
+    "title": "“…and the proof is checked in Lean”",
+    "URL": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+    "author": [
+      {
+        "literal": "Xena Project"
+      }
+    ],
+    "abstract": "Separates statement fidelity, compilation, absence of untrusted assumptions and independent-kernel validation.",
+    "keyword": "mathematics; verification; methods; trust",
+    "note": "Method: expert-methodological-commentary. Status: blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: A general verification checklist is not a certificate for every linked repository. A formal proof can differ from its accompanying prose. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          12
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "aaronsonrh2026",
+    "type": "webpage",
+    "title": "The stochastic parrots have apparently proved the Riemann Hypothesis",
+    "URL": "https://scottaaronson.blog/?p=10344",
+    "author": [
+      {
+        "family": "Aaronson",
+        "given": "Scott"
+      }
+    ],
+    "abstract": "Records an expert's response to the announcement and a later update acknowledging community verification.",
+    "keyword": "mathematics; science; judgment; context",
+    "note": "Method: expert-commentary. Status: blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: An informed reaction is not an additional independent experiment or proof check. Forecasts about other problems and society are opinion. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "aaronsonmath2026",
+    "type": "webpage",
+    "title": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
+    "URL": "https://scottaaronson.blog/?p=10379",
+    "author": [
+      {
+        "family": "Aaronson",
+        "given": "Scott"
+      }
+    ],
+    "abstract": "Links late-November algebraic-complexity, matrix-multiplication and Fourier-transform announcements and argues that the pace of mathematical discovery has changed.",
+    "keyword": "mathematics; science; judgment; security",
+    "note": "Method: expert-commentary. Status: blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: The post mixes linked results, expert interpretation and explicitly uncertain cryptographic rumors. It does not establish a solution to P versus NP or an immediate attack on deployed encryption. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "aaronsoncrypto2026",
+    "type": "webpage",
+    "title": "Now It Can Be Told",
+    "URL": "https://scottaaronson.blog/?p=10405",
+    "author": [
+      {
+        "family": "Aaronson",
+        "given": "Scott"
+      }
+    ],
+    "abstract": "Discusses an anticipated structured-lattice quantum-algorithm announcement while distinguishing theoretical cryptanalysis from an imminent practical threat.",
+    "keyword": "mathematics; security; science; trust",
+    "note": "Method: expert-commentary-on-unreleased-result. Status: blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: At inspection the post says the paper is not yet public and assumes the result's correctness. It is not technical verification, a general break of post-quantum cryptography or evidence that RSA has been broken. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "opengoatpnp2026",
+    "type": "webpage",
+    "title": "Does P = NP? An AI agent fleet is attacking it, live",
+    "URL": "https://pequalnp.com/pnp",
+    "author": [
+      {
+        "literal": "OpenGoat"
+      }
+    ],
+    "abstract": "Coordinates public agent work and links methodology, papers and rejected approaches. Its inspected homepage explicitly says the problem is still unsolved.",
+    "keyword": "mathematics; agents; science; verification",
+    "note": "Method: public-research-coordination-project. Status: research-project. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Dynamic session counts and local checked lemmas are not progress percentages toward the target theorem. No solved P-versus-NP result is claimed here. Date basis: Only year established by the current project page; inspection date is not treated as publication date.",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takehiweights2026",
+    "type": "webpage",
+    "title": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
+    "URL": "https://rikiyat.github.io/blog/weight-space-programming/",
+    "author": [
+      {
+        "family": "Takehi",
+        "given": "Rikiya"
+      },
+      {
+        "family": "Teoh",
+        "given": "Jayden"
+      },
+      {
+        "family": "Zhang",
+        "given": "Alex"
+      },
+      {
+        "family": "Khattab",
+        "given": "Omar"
+      }
+    ],
+    "abstract": "Demonstrates reading, constructing and editing networks under differing tool and feedback budgets; includes a substantial Qwen loop-repair gain.",
+    "keyword": "ai-rd; engineering; science; reasoning; verification",
+    "note": "Method: exploratory-experimental-report. Status: research-blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Small selected systems, uneven baselines and no general optimizer comparison. Raw-weight sycophancy detection failed without activation access; attempts to improve non-looping Gemma did not establish gains. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated. Version: Includes authors' response and clarifications dated 12 November.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "xenosmachine2026",
+    "type": "webpage",
+    "title": "Programming in the Machine Code Space: LLMs can read & write executables byte by byte",
+    "URL": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
+    "author": [
+      {
+        "family": "Xenos",
+        "given": "George"
+      },
+      {
+        "family": "Giannopoulos",
+        "given": "Sotiris"
+      }
+    ],
+    "abstract": "Reports reading hex dumps, patching three executables and generating three small programs without compiler or execution feedback to the model.",
+    "keyword": "engineering; security; reasoning; verification",
+    "note": "Method: small-scale-experimental-demonstration. Status: research-blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: One-shot demonstrations and selected binaries are not a representative software benchmark. Reading and malware analyses are not formally scored; tests do not establish exhaustive equivalence or production safety. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kimweights2026",
+    "type": "manuscript",
+    "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code",
+    "URL": "https://weights-as-code.pages.dev/",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "Youngseong"
+      }
+    ],
+    "abstract": "An LLM-authored compiler builds frozen corpus-statistics tables; a 103M-parameter transformer is trained above them. An external edit layer supports knowledge updates.",
+    "keyword": "ai-rd; engineering; science; cost; verification",
+    "note": "Method: architecture-and-benchmark-preprint. Status: preprint. Verification: content-checked (Primary preprint abstract, project-page content retrieved over HTTPS, and repository results inspected; full preprint not independently reproduced.). Limitations: The 97% figure measures stored bytes, not intelligence or elimination of training. Equal trainable parameters do not equal total memory, corpus access or compute. Project word-level and repository token-level perplexities must not be interchanged. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mehtaiwsp2026",
+    "type": "manuscript",
+    "title": "Interpretable weight-space programming builds transparent transformers and brain encoding models",
+    "URL": "https://arxiv.org/abs/2611.18114",
+    "author": [
+      {
+        "family": "Mehta",
+        "given": "Yash"
+      },
+      {
+        "family": "Singh",
+        "given": "Chandan"
+      },
+      {
+        "family": "Xu",
+        "given": "Weijia"
+      },
+      {
+        "family": "Antonello",
+        "given": "Richard J."
+      },
+      {
+        "family": "Flinker",
+        "given": "Adeen"
+      },
+      {
+        "family": "Mesgarani",
+        "given": "Nima"
+      },
+      {
+        "family": "Bonner",
+        "given": "Michael F."
+      },
+      {
+        "family": "Jojic",
+        "given": "Nebojsa"
+      },
+      {
+        "family": "Gao",
+        "given": "Jianfeng"
+      }
+    ],
+    "abstract": "Agents write interpretable computations and network weights, with algorithmic, language and neuroscience evaluations and a text-to-model reconstruction audit.",
+    "keyword": "ai-rd; science; reasoning; verification",
+    "note": "Method: experimental-preprint. Status: preprint. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Agent-authored features do not mean every component is training-free: neuroscience evaluation fits ridge readouts. Uneven baseline performance and LLM interpretability audits do not establish a complete scientific explanation. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated. Persistent identifier: arXiv:2611.18114v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          13
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "DOI": "10.48550/arXiv.2611.18114"
+  },
+  {
+    "id": "csefalvayiwibench2026",
+    "type": "manuscript",
+    "title": "IWIBench: Evaluating Gradient-Free Model Driven Intra-weight Injection",
+    "URL": "https://arxiv.org/abs/2611.08647",
+    "author": [
+      {
+        "family": "von Csefalvay",
+        "given": "Chris"
+      },
+      {
+        "family": "Doma",
+        "given": "Pranav"
+      },
+      {
+        "family": "Unni Krishnan",
+        "given": "Achyuthan"
+      },
+      {
+        "family": "Földi",
+        "given": "Tamás"
+      }
+    ],
+    "abstract": "Evaluates bounded weight editing on ten behavior families with clean-process withheld tests and preservation controls; success is highly task-dependent.",
+    "keyword": "ai-rd; methods; quality; verification",
+    "note": "Method: benchmark-preprint. Status: preprint. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Selected episodes and one main target model limit generalization. Structured-output defaults resisted all tested configurations; practice gains need not transfer to terminal evaluation. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated. Persistent identifier: arXiv:2611.08647v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          5
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "DOI": "10.48550/arXiv.2611.08647"
+  },
+  {
+    "id": "willisonweights2026",
+    "type": "webpage",
+    "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+    "URL": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+    "author": [
+      {
+        "family": "Willison",
+        "given": "Simon"
+      }
+    ],
+    "abstract": "Reports a local open-weight model identifying three of four game-policy examples, with published traces and substantial runtimes.",
+    "keyword": "ai-rd; reasoning; verification; cost",
+    "note": "Method: independent-practitioner-replication. Status: blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: A narrow replication of identification, not weight repair, general interpretability or frontier-model creation. It reuses the original tasks and is not an independent study of all reported capabilities. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          3
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "metrupliftpilot2026",
+    "type": "webpage",
+    "title": "Measuring AI Uplift on a Fixed Research Task",
+    "URL": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+    "author": [
+      {
+        "family": "Bravansky",
+        "given": "Michal"
+      },
+      {
+        "family": "Mahamud",
+        "given": "Khalid"
+      }
+    ],
+    "abstract": "Fourteen analyzed developers compare Fable 5 with Opus 4.6 on one script-optimization task; point estimates favor Fable but both reported intervals include no improvement.",
+    "keyword": "ai-rd; productivity; engineering; cost; methods",
+    "note": "Method: randomized-model-comparison-pilot. Status: research-note. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Not AI versus no AI, not ML-expert discovery, and not a significant twofold productivity finding. Hybrid and autonomous scaffolds differ; cost conclusions depend on budgets and wages. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "metrpretraining2026",
+    "type": "webpage",
+    "title": "Interpreting a recent acceleration in pretraining loss",
+    "URL": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+    "author": [
+      {
+        "family": "Cotra",
+        "given": "Ajeya"
+      },
+      {
+        "family": "Denain",
+        "given": "Jean-Stanislas"
+      },
+      {
+        "family": "Cunningham",
+        "given": "Tom"
+      }
+    ],
+    "abstract": "Analyzes faster improvement in OpenAI's published held-out loss series and requests data needed to interpret it.",
+    "keyword": "ai-rd; methods; reasoning; judgment",
+    "note": "Method: secondary-technical-analysis. Status: research-blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Loss improvement is not an equivalent productivity gain. Corpus specificity, release timing, resources and possible overfitting complicate causal attribution; METR explicitly reports no consensus forecast. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "metrnovcap2026",
+    "type": "report",
+    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+    "URL": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "author": [
+      {
+        "family": "Kinniment",
+        "given": "Megan"
+      },
+      {
+        "family": "Shetty",
+        "given": "Manish"
+      },
+      {
+        "family": "Goodrich",
+        "given": "Brian"
+      },
+      {
+        "family": "Putz",
+        "given": "Matt"
+      },
+      {
+        "family": "Bondera",
+        "given": "Spruce"
+      },
+      {
+        "family": "Huang",
+        "given": "Rowan"
+      },
+      {
+        "family": "Jurkovic",
+        "given": "Nikola"
+      },
+      {
+        "family": "Gabor",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Sykes",
+        "given": "Oscar"
+      },
+      {
+        "family": "Saurous",
+        "given": "Rif A."
+      },
+      {
+        "family": "Barnes",
+        "given": "Beth"
+      }
+    ],
+    "abstract": "Reports strong coding and optimization capabilities alongside weaker judgment with sparse feedback and uncertain or adverse swarm effects on other tasks.",
+    "keyword": "ai-rd; agents; judgment; methods; verification",
+    "note": "Method: capability-evaluation-study. Status: research-report. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Only 9% of human-duration estimates use direct baselines; task changes and benchmark-training overlap complicate trends. Composite capability growth does not show robust overall acceleration under all modeling choices. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "pachockiperplexity2026",
+    "type": "webpage",
+    "title": "Perplexity and Intelligence",
+    "URL": "https://openai.com/index/perplexity-and-intelligence/",
+    "author": [
+      {
+        "family": "Pachocki",
+        "given": "Jakub"
+      }
+    ],
+    "abstract": "Publishes an internal-code-corpus pretraining-loss series and proposes transparency and development-pacing norms.",
+    "keyword": "ai-rd; methods; governance; reasoning",
+    "note": "Method: developer-metric-disclosure-and-argument. Status: research-blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Interested-party interpretation of one metric, not a universal intelligence scale. The author attributes earlier acceleration mostly to long-term research and compute, while reporting more recent AI design contributions. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          22
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "openaijaggedrd2026",
+    "type": "report",
+    "title": "Research acceleration: The jagged frontier",
+    "URL": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "author": [
+      {
+        "literal": "OpenAI"
+      }
+    ],
+    "abstract": "Reports greater agent use and sharply uneven autonomous success across research tasks, together with process and output measures.",
+    "keyword": "ai-rd; productivity; cost; work; methods",
+    "note": "Method: internal-organizational-measurement. Status: industry-report. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Internal observational data, estimated task durations and list-price usage are not randomized discovery uplift, audited spending or labor replacement. More experiments and code are not automatically valuable innovations. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anthropicfable5card2026",
+    "type": "webpage",
+    "title": "System Card: Claude Fable 5 & Claude Mythos 5",
+    "URL": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+    "author": [
+      {
+        "literal": "Anthropic"
+      }
+    ],
+    "abstract": "Section 1.5 discloses non-user-visible interventions intended to limit effectiveness on specified frontier-LLM-development requests.",
+    "keyword": "ai-rd; trust; governance; security",
+    "note": "Method: model-system-card-selected-sections. Status: system-card. Verification: content-checked (Publisher PDF downloaded directly over HTTPS; title page and section 1.5, pages 12-13, extracted and read. Not the entire system card.). Limitations: Historical policy documentation is not evidence that every present failure is intentional sabotage. The June wording cannot be applied indiscriminately to subsequent versions. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          9
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anthropicfable52card2026",
+    "type": "webpage",
+    "title": "System Card: Claude Fable 5.2 & Claude Mythos 5.2",
+    "URL": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+    "author": [
+      {
+        "literal": "Anthropic"
+      }
+    ],
+    "abstract": "Section 1.5 describes fallback for narrow frontier-development requests and training-time limits on selected AI-research capabilities.",
+    "keyword": "ai-rd; trust; governance; security",
+    "note": "Method: model-system-card-selected-sections. Status: system-card. Verification: content-checked (Publisher PDF linked by the official launch page downloaded over HTTPS; title page and section 1.5, pages 12-13, extracted and read.). Limitations: The mechanism differs from the June hidden-effectiveness wording. A vendor document is not an independent production-behavior audit or a resolution of individual complaints. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          9
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "duframing2026",
+    "type": "webpage",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "URL": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "author": [
+      {
+        "family": "Du",
+        "given": "Xinya"
+      }
+    ],
+    "abstract": "Reports 295 sessions across kernel optimization and planted-bug repair; task framing increased agent activity while quality effects differed across rounds.",
+    "keyword": "ai-rd; trust; quality; cost; methods",
+    "note": "Method: preliminary-controlled-task-framing-experiment. Status: research-blog. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: One model, two task types, selected architectures, time censoring and evaluation-awareness concerns. The larger kernel rerun's quality interval includes no difference; all repair runs found the same fix. Intent and provider mechanism remain unresolved. Date basis: Page states November 2026 only; attribution to the hosting researcher's site, with no collaborator byline established.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "walkerk12nov2026",
+    "type": "report",
+    "title": "The Evidence Base on AI in K-12: A November 2026 Review",
+    "URL": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review",
+    "author": [
+      {
+        "family": "Walker",
+        "given": "Seth"
+      },
+      {
+        "family": "Fesler",
+        "given": "Lily"
+      },
+      {
+        "family": "Martinez Claeys",
+        "given": "JP"
+      },
+      {
+        "family": "Agnew",
+        "given": "Chris"
+      },
+      {
+        "family": "Loeb",
+        "given": "Susanna"
+      }
+    ],
+    "abstract": "Expands a causal evidence synthesis to 52 papers. Learning-oriented use is more promising than outsourcing work, but positive experiences and teacher time savings need not improve student outcomes.",
+    "keyword": "learning; cognition; methods; work; judgment",
+    "note": "Method: causal-evidence-review. Status: research-report. Verification: content-checked (Source identity and the passages supporting this annotation inspected. No independent reproduction of scientific results.). Limitations: Many studies concern postsecondary learners, despite the K-12 framing. Search and initial screening rely heavily on arXiv and LLM classification; long-term retention and broad generalizability remain uncertain. Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          10
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "DOI": "10.26300/80wn-ca81"
   }
 ]

@@ -55,6 +55,55 @@
         "editorial_priority": "core-context",
         "last_substantive_review": "2026-11-01"
       }
+    },
+  {
+    "id": "coslr2026",
+    "checked_on": "2026-11-30",
+    "reason": "Primary arXiv v2 changes the title and sharpens the trust interpretation; retain one study record.",
+    "fields": {
+      "title": "Usable Is Not Enough: Trust in Unchecked AI Synthesis in CoSLR, a Human-AI System for Systematic Literature Reviews",
+      "date": "2026-09-05",
+      "arxiv_id": "2609.22248v2",
+      "version_note": "Original submission 5 September; revised 27 November 2026. November record follows v2, not a second study.",
+      "summary": "In a short exploratory evaluation with 63 participants, usability ratings were favorable but trust and verification intentions varied. Mandatory checkpoints do not themselves establish that users perform oversight.",
+      "verification": {
+        "level": "content-checked",
+        "checked_on": "2026-11-30",
+        "basis": "Revised arXiv title, authors, abstract, sample and interpretation inspected; not a new experiment or a full-text replication.",
+        "source_url": "https://arxiv.org/abs/2609.22248",
+        "method": "public-primary-page-reading"
+      }
     }
+  },
+  {
+    "id": "redoxpolicy2026",
+    "checked_on": "2026-11-30",
+    "reason": "Live repository file is now a move notice; use the previously identified immutable policy revision, confirmed through official raw content.",
+    "fields": {
+      "url": "https://raw.githubusercontent.com/redox-os/redox/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md",
+      "date": "2026-09-03",
+      "version_note": "Historical policy revision 03d6b8b, 3 September 2026. The live repository now points to the Redox book; its current page was inaccessible in this check. Do not infer the immutable text is a newly adopted November policy.",
+      "verification": {
+        "level": "content-checked",
+        "checked_on": "2026-11-30",
+        "basis": "Official pinned raw file retrieved over HTTPS; heading, contribution terms and AI Policy section inspected. Current book access returned 403.",
+        "source_url": "https://raw.githubusercontent.com/redox-os/redox/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md",
+        "method": "official-pinned-repository-source"
+      }
+    }
+  },
+  {
+    "id": "openainavierpaper2026",
+    "checked_on": "2026-11-30",
+    "reason": "Opening-page text rechecked directly; PDF extraction splits the title word Navier, so use explicit inspected text anchors rather than invent a title alias.",
+    "fields": {
+      "date": "2026-09-08",
+      "pdf_identity_anchors": [
+        "For every positive viscosity, we construct a solution of the three-dimensional incompressible"
+      ],
+      "identity_note": "Opening abstract anchor confirmed in direct publisher PDF; this is reference authentication, not proof certification.",
+      "verification": {"level": "content-checked", "checked_on": "2026-11-30", "basis": "Publisher PDF opening page and theorem scope reread directly over HTTPS. Full proof not independently checked or reproduced.", "source_url": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf", "method": "public-publisher-pdf"}
+    }
+  }
   ]
 }

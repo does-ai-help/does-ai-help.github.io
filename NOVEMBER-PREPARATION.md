@@ -3,7 +3,16 @@
 Status: **public draft preview; final release pending**. Branch: `codex/november-2026-preparation`.
 Starting baseline: final October version `2026.10.14`, tags `v2026.10.14` and `october-2026-final`, evidence cutoff 13 October 2026. The affiliation-only patch `2026.10.15` is incorporated without reopening October's scientific content.
 
-The main site remains on the final October release until a reviewed November release is merged into `main`. A separate public draft is available at `/preview/november/`; current local preparation is `2026.11.0-preview.6`, with provisional cutoff 12 November 2026, pending push/deployment. It does not assert completed release-time verification. October's inputs and artifacts remain the baseline; November has a separate assembled manuscript, evidence map, exports and PDF. Intended first final November version: `2026.11.0`, subject to editorial approval.
+The main site remains on the final October release until a reviewed November release is merged into `main`. A separate public draft is available at `/preview/november/`; current local preparation is `2026.11.0-preview.8`, with evidence cutoff 30 November 2026, pending push/deployment. The candidate contains 407 evidence records and cites 270 sources. Current verification results are reported in `november/RELEASE-READINESS.md`; a successful build alone does not clear release-time checks. October's inputs and artifacts remain the baseline; November has a separate assembled manuscript, evidence map, exports and PDF. Intended first final November version: `2026.11.0`, subject to editorial approval.
+
+### 30 November: Mathematics, New Programming Representations and Research Trust
+
+- Added 26 appraised records, including the reported independent verification of Alpöge's RH result, Sernau's shorter formal editions and Adriazola's conditional reconstruction.
+- Added weight-space programming, weights-as-code, interpretable model construction and direct binary programming, with distinct mechanisms and negative cases.
+- Integrated new METR measurements and related OpenAI disclosures without conflating model comparisons, activity, pretraining loss and causal researcher uplift.
+- Traced Claude allegations to version-specific system cards and preliminary task-framing evidence; deliberate production sabotage is not established by this intake.
+- Added Stanford's companion education review and rechecked a revised CoSLR record. Logged discovery-only and inaccessible materials rather than silently promoting them to evidence.
+- Search decisions: `november/search-2026-11-30.json`. Appraisal: `manuscript/november-late-month-intake.md`.
 
 ### 12 November: Apache and Concentrated Security Remediation
 

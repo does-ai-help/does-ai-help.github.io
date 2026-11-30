@@ -1,6 +1,16 @@
 # November Release Readiness
 
-Updated on **13 November 2026** for **2026.11.0-preview.7**. Evidence cutoff: **12 November**. Intended publication: **13 November 2026**, subject to editorial approval. This report does not declare a final release.
+Updated on **30 November 2026** for **2026.11.0-preview.8**. Evidence cutoff and intended publication: **30 November**, subject to editorial approval. This report does not declare a final release.
+
+## Month-End Candidate
+
+The updated evidence map contains **407 records**, including **26 additions** from the late-month intake. The manuscript cites **270 sources**. The regenerated web/PDF build succeeded and **176 automated tests passed**. The fresh complete identity audit reports **366 confirmed**, **22 confirmed through existing November browser receipts**, **15 unresolved candidates**, and **4 explicitly deferred unverified contextual records**. **No blocking identity issues remain.** These categories concern source identity, not independent scientific validation; candidate records are not promoted to checked references.
+
+The fresh link pass checked **538 distinct public URLs**, with **no HTTP 404/410 responses**. Other responses included 44 HTTP 403, four HTTP 502 and six connection errors; successful identity checks, dated alternative receipts and narrowly bounded access decisions remain separate from availability. The selected monthly queue reports **41 selected sources, zero pending** under the existing policy. Native Chrome is not exposed by the current browser inventory. Prior monthly receipts retain their original dates; direct HTTPS retrieval of selected new sources is not labeled Chrome verification.
+
+The assembled publication passed strict identity checks, monthly-receipt checks, structural validation, local-link/download/checksum checks and desktop/mobile browser QA. The PDF has **43 pages**; all pages were rendered for layout inspection. The optional JSON Schema library is unavailable in this runtime; the validator completed its structural checks and the test suite passed. Saved fresh reports are in `verification-2026-11-30/`, tied to the exact assembled database hash. Older numbers below remain historical.
+
+The four approved unverified-access decisions expire on **30 November**. They have not been extended. A release after that date must reconsider them explicitly.
 
 ## Verification Scope
 
@@ -8,11 +18,11 @@ This is a source-based review, not a reproduction study. We check authentic publ
 
 Limited access narrows what may be asserted; it does not turn an abstract into a full-text appraisal. Identity confirmation is not scientific validation. Multiple accounts of one event are not independent evidence.
 
-## Completed Checks
+## Earlier Checks: 12-13 November
 
 - A complete automated identity pass covered all **381 evidence records**. Following the new-network retry and the human coauthor's explicit access decision: **335 confirmed**, **26 confirmed through local Chrome**, **1 covered by an existing time-limited manual confirmation**, **15 unresolved candidates**, and **4 retained as currently unverified under a November-only deferral**. **No strict identity blockers remain under that explicit decision; the four records have not been confirmed.** Applying the decision did not perform new network checks or refresh access timestamps. These categories describe reference identities, not independent experiments.
 - The link pass checked **509 distinct URLs** and found **no HTTP 404/410 responses**. There were **48 HTTP 403 responses**, **1 HTTP 500**, **3 HTTP 502**, **1 HTTP 503**, and **6 other connection errors**. A successful HTTP response alone does not establish citation correctness. Versioned publication URLs intentionally deferred until deployment are listed separately in the machine-readable report.
-- Local Chrome revisits are recorded individually with dates, inspected titles and access limits. The original October ledger is retained and November receipts are appended only in the isolated November build. All **41 explicitly selected monthly sources** have an attempted revisit recorded; the current audit-driven queue has **no missing or stale monthly observations**. An access-blocked receipt records an attempt, not a successful identity confirmation. The 13 November follow-up confirms ten previously problematic identities, including two through pinned official Gravity Linux sources, without erasing earlier failed attempts. See [the source-by-source follow-up](does-ai-help-verification-followup-2026.11.0-preview.7.md).
+- Local Chrome revisits are recorded individually with dates, inspected titles and access limits. The original October ledger is retained and November receipts are appended only in the isolated November build. All **41 explicitly selected monthly sources** have an attempted revisit recorded; the current audit-driven queue has **no missing or stale monthly observations**. An access-blocked receipt records an attempt, not a successful identity confirmation. The 13 November follow-up confirms ten previously problematic identities, including two through pinned official Gravity Linux sources, without erasing earlier failed attempts. See [the source-by-source follow-up](does-ai-help-verification-followup-2026.11.0-preview.8.md).
 - The ILO paper's short DOI title, **Disruption without dividend?**, is documented as an alias of the publisher title with its subtitle. This resolves a metadata mismatch rather than changing the study's identity or evidence.
 - Wiles, AutoDNA and NBER 36003 were revisited at their primary publication pages in local Chrome. The current reading boundaries remain explicit. The final Wiles abstract uses **N=487**, unlike the older author's copy (**N=573**); that copy is not substituted. NBER 36003 now has a direct primary-page check rather than only an indexed-abstract check.
 - Apache's advisory, its CNA record and Red Hat's assessment were inspected. HTTP/2 configuration, affected versions, separate module versions and finder credits remain distinct. The CISA feed actually inspected was version **2026.11.10**: the selected PHP and Brotli entries were present; Apache CVE-2026-119618 was absent. Absence from that snapshot does not establish an absence of exploitation.
@@ -24,7 +34,7 @@ Limited access narrows what may be asserted; it does not turn an abstract into a
 
 ## Retained but Currently Unverified
 
-The authoritative observations and current decisions are in `verification-2026-11-13/reference-verification.json` and `access-deferrals.json`. The human coauthor explicitly approved flagging the four remaining inaccessible references as unverified and continuing. They remain contextual sources with earlier dated reading history, not newly confirmed sources. HESA's temporary failure was resolved by a successful Chrome inspection at 08:58 UTC and is not part of this deferral.
+The current audit is `verification-2026-11-30/reference-verification.json`; earlier observations remain in `verification-2026-11-13/`, and the editorial access decisions remain in `access-deferrals.json`. The human coauthor explicitly approved flagging the four remaining inaccessible references as unverified and continuing. They remain contextual sources with earlier dated reading history, not newly confirmed sources. HESA's temporary failure was resolved by a successful Chrome inspection at 08:58 UTC and is not part of this deferral.
 
 | Record | Current limitation / November disposition |
 | --- | --- |
@@ -47,7 +57,7 @@ At 08:57 UTC, after the human coauthor reported changing networks/DNS, both cano
 
 ## Release Decision
 
-**Source gate cleared with four explicitly retained, currently unverified contextual records.** This is not an assertion that every reference is currently verified, and it is not final editorial approval. No global threshold was weakened and no successful source receipt was fabricated. Stop trying to repair these four access failures for this release; reconsider them in the next monthly review.
+**The 13 November source gate cleared the earlier 381-record database with four explicitly retained, currently unverified contextual records.** This historical result does not clear the expanded month-end database. It is not an assertion that every reference is currently verified, and it is not final editorial approval. No global threshold was weakened and no successful source receipt was fabricated. Stop trying to repair these four access failures for this release; reconsider them in the next monthly review.
 
 Full-text follow-up is optional where the existing bounded statement is supported by an authentic public abstract. Additional details requiring unavailable methods must not be added. Independent scientific reproduction is outside scope.
 
@@ -55,7 +65,8 @@ After source clearance and human editorial approval, set the final cutoff, date,
 
 ## Audit Artifacts
 
-- `verification-2026-11-13/reference-verification.json`, `.csv`, `.md`: current complete source-identity audit and retry results, tied to the exact assembled database hash.
+- `verification-2026-11-30/reference-verification.json`, `.csv`, `.md`: current complete source-identity audit tied to the expanded database hash.
+- `verification-2026-11-13/reference-verification.json`, `.csv`, `.md`: earlier complete source-identity audit and retry history for the 381-record preparation.
 - `verification-2026-11-13/access-report.json`: current link access checks, including failures and deferred publication URLs.
 - `verification-2026-11-13/browser-review-queue.json`: current monthly-check queue, with no missing observations; failed access does not imply identity clearance.
 - `verification-2026-11-12/`: retained earlier audit snapshot, not relabeled as the current pass.

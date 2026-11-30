@@ -2,13 +2,13 @@
 
 **Does AI Help?** Changes from the published October edition to the November preparation draft.
 
-**Status:** draft notes for version **2026.11.0-preview.7**, prepared **13 November 2026**. The intended publication date is **13 November**, subject to editorial approval. The current evidence cutoff is **12 November**; source-verification follow-up continued on **13 November**. These notes do not announce a completed release or a new immutable tag.
+**Status:** publication-candidate notes for version **2026.11.0-preview.8**, prepared **30 November 2026**. The intended publication date and evidence cutoff are **30 November**, subject to editorial approval. These notes do not announce a completed release or a new immutable tag.
 
 [Read the November review](./) · [Browse the evidence map](bibliography.html) · [Short update summary](updates.html) · [Published October edition](https://does-ai-help.github.io/)
 
 ## At a Glance
 
-November expands the review from **229 to 381 evidence records**, adding **152 references** and substantively reappraising an existing critical-thinking paper without counting it twice. The current map contains **365 checked reference identities**, of which **225 receive core annotations**; the article cites **244 sources**. These categories overlap. They are records and editorial classifications, not counts of independent experiments or full-text replications.
+November expands the review from **229 to 407 evidence records**, adding **178 references** and substantively reappraising an existing critical-thinking paper without counting it twice. The current map contains **391 historically checked reference identities**, of which **251 receive core annotations**; the article cites **270 sources**. These categories overlap. They are records and editorial classifications, not counts of independent experiments or full-text replications. Current access is reported separately from historical inspection.
 
 The main change is substantive, not merely bibliographic. The review now pays more attention to **newly feasible work**, **the gap between assisted performance and retained understanding**, **AI-supported scientific judgment**, and **the maintenance and institutional work needed to turn capability into lasting benefit**. Favorable, adverse, mixed and uncertain findings remain subject to the same appraisal standards.
 
@@ -56,6 +56,8 @@ Assessment receives a new institutional treatment through the OfS/Advance HE rep
 
 ## 5. Mathematics: Understanding, Credit and Institutions
 
+The month-end update adds a source chain for the Alpöge/Claude RH result: the announcement, Lean FRO/Mathlib's verification statement, Sutherland's independent audits, Sernau's shorter formal editions and Adriazola's conditional reconstructions. Formal validity, statement fidelity, readable explanation and prize recognition are explicitly separated. Aaronson's two reader-suggested posts are included as expert commentary, with unreleased cryptanalytic claims kept distinct from verified mathematics. OpenGoat remains an active P-versus-NP project, not a solved problem.
+
 The mathematics discussion expands from individual proof claims to the practice and institutions of research. Steven Strogatz's essay, Frank Calegari's guest post on Terence Tao's blog and Ranade's public-goods argument bring understanding, training, participation, evaluation and the financing of future expertise into the synthesis. Guest authorship is distinguished from the blog host.
 
 New reporting about mathematical and theoretical-computer-science claims is retained with precise boundaries. A result related to a famous problem is not automatically a solution of its full statement; reported proof claims are not independently certified here. Developer arguments about continued releases are identified as participant perspectives, not evidence that every announced result is valid.
@@ -63,6 +65,12 @@ New reporting about mathematical and theoretical-computer-science claims is reta
 **Selected evidence:** [Strogatz](bibliography.html#strogatzfuture2026), [Calegari](bibliography.html#calegarichanged2026), [Ranade](bibliography.html#ranadepublic2026), [complexity-theory reporting](bibliography.html#howartheth2026), [quantum-mathematics reporting](bibliography.html#howlettquantum2026), [release rationale](bibliography.html#hartaltmanmath2026). [Mathematical-practice appraisal](downloads/appraisals/november-strogatz-mathematical-practice.md).
 
 ## 6. Scientific Agents and AI-Assisted AI Research
+
+New METR materials cover a randomized model-comparison pilot, broader capability evaluation and interpretation of pretraining-loss acceleration. OpenAI's related disclosures are kept in the same evidence families rather than counted as independent causal confirmation. The pilot does not establish a significant universal doubling of productivity.
+
+Weight-space programming receives a dedicated synthesis covering the original experiments, local-model replication, IWIBench, interpretable scientific modeling and Kim's weights-as-code architecture. Direct binary programming is treated as a related but distinct demonstration. Negative cases, fitting outside the agent loop, total resource costs and limits of benchmark transfer are retained.
+
+The Claude controversy is traced to the June and November system cards and a preliminary task-framing study. Historical hidden restrictions, later fallback, training-time capability limits and unexplained output failures are not conflated. The synthesis does not declare deliberate production sabotage established.
 
 November adds scientific-agent benchmarks, reanalysis of shared outputs, research feedback, proposal selection, physical laboratory demonstrations and research-artifact reuse. The synthesis distinguishes executing a workflow, producing a manuscript, proposing novelty and establishing scientifically valid conclusions.
 
@@ -126,18 +134,20 @@ These are changes in emphasis and integration, not a numerical verdict obtained 
 
 ## 12. Outstanding Work Before Publication
 
+The 30 November candidate has a fresh complete 407-record identity audit with no blocking entries under the existing four-record access decision. A separate 538-URL pass found no HTTP 404/410 responses. All 176 tests, monthly-receipt checks, structural/download checks and desktop/mobile QA pass; the 43-page PDF was rendered for inspection. Native Chrome was unavailable in this session, so older November receipts retain their real dates. Final editorial approval and deliberate promotion remain separate; no final tag is implied. The four-record deferral expires on 30 November and is not silently extended.
+
 Final November publication still requires editorial approval, release-wide identity/access checks and appropriately dated alternative-browser refreshes. Selected inspections retain their actual dates; this draft does not claim that all references were rechecked in November.
 
-The 12 November preparation pass completed the full automated identity/link audit and recorded monthly browser revisits for the explicitly selected watchlist. On 13 November, local Chrome inspection of reader-opened tabs and Gravity Linux's official repository resolved ten previously problematic reference identities. Gravity's live-domain filtering remains a separate access condition, not evidence against the source's authenticity or an independent website-safety verdict. [Detailed verification results and remaining actions](downloads/does-ai-help-release-readiness-2026.11.0-preview.7.md) distinguish confirmed sources, failed access and pending decisions.
+The 12 November preparation pass completed the full automated identity/link audit and recorded monthly browser revisits for the explicitly selected watchlist. On 13 November, local Chrome inspection of reader-opened tabs and Gravity Linux's official repository resolved ten previously problematic reference identities. Gravity's live-domain filtering remains a separate access condition, not evidence against the source's authenticity or an independent website-safety verdict. [Detailed verification results and remaining actions](downloads/does-ai-help-release-readiness-2026.11.0-preview.8.md) distinguish confirmed sources, failed access and pending decisions.
 
 A later new-network check on 13 November confirmed that both live Gravity pages load and match the pinned sources. HESA also loaded successfully after an intermediate security-check page. The Daily Californian article and three LKML messages remain currently unverified; the explicit editorial decision below makes these four access failures non-blocking, without implying verification.
 
-The human coauthor subsequently approved retaining those four references as **currently unverified and non-blocking for November**. This is a limited editorial access decision, not source confirmation. The records carry visible notices and citation-manager notes; their prior reading history remains separate. [The downloadable decision manifest](downloads/does-ai-help-access-deferrals-2026.11.0-preview.7.json) identifies the exact citations, approval and month-end expiry. These sources will be reconsidered in the next monthly review rather than holding up November for repairs to third-party access.
+The human coauthor subsequently approved retaining those four references as **currently unverified and non-blocking for November**. This is a limited editorial access decision, not source confirmation. The records carry visible notices and citation-manager notes; their prior reading history remains separate. [The downloadable decision manifest](downloads/does-ai-help-access-deferrals-2026.11.0-preview.8.json) identifies the exact citations, approval and month-end expiry. These sources will be reconsidered in the next monthly review rather than holding up November for repairs to third-party access.
 
 Verification covers authentic sources, bibliographic identity, versions, the support for cited statements within the material actually read, and relationships between sources. This is a reference review, not a reproduction study: rerunning experiments, compiling third-party proofs or independently establishing the cited theses is not a release requirement. Subscription-limited and abstract-only evidence retains its narrower scope; fuller reading is desirable where feasible, not a reason to imply that unavailable methods have been inspected.
 
 Evolving project-policy status, security exploitation reports, fixed packages and repository pins need release-time review. Final date, cutoff, version, checksums and tag must be set together deliberately. The published October baseline must remain preserved.
 
-[Read the release-readiness checklist](downloads/does-ai-help-release-checklist-2026.11.0-preview.7.md) · [Suggest evidence or corrections on GitHub](https://github.com/does-ai-help/does-ai-help.github.io/issues/new/choose) · [Propose a change](https://github.com/does-ai-help/does-ai-help.github.io/pulls)
+[Read the release-readiness checklist](downloads/does-ai-help-release-checklist-2026.11.0-preview.8.md) · [Suggest evidence or corrections on GitHub](https://github.com/does-ai-help/does-ai-help.github.io/issues/new/choose) · [Propose a change](https://github.com/does-ai-help/does-ai-help.github.io/pulls)
 
 Community suggestions are reviewed for subsequent monthly editions. Please identify the relevant source and claim, distinguish new evidence from commentary, and disclose access or methodological limitations when known.

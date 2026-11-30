@@ -1,6 +1,6 @@
 # November Publication Readiness
 
-Intended publication target: **13 November 2026**. This is a target, not an approved release. Current preparation: **2026.11.0-preview.7**, provisional evidence cutoff **12 November**, source-verification follow-up **13 November**. October remains the published edition.
+Intended publication target: **30 November 2026**. This is a target, not an approved release. Current preparation: **2026.11.0-preview.8**, evidence cutoff **30 November**. October remains the published edition.
 
 ## Prepared in This Update
 
@@ -17,7 +17,7 @@ This review does **not** require independent reproduction of experiments, scient
 - Obtain and appraise final full text for Wiles (10.1038/s41562-026-02566-6), AutoDNA (10.1038/s41586-026-11228-6) and NBER 36003 where feasible. Otherwise retain explicit abstract-only limits and correspondingly narrow claims. Do not substitute the older Wiles author copy without resolving its sample discrepancy.
 - Recheck high-impact evolving source material, including AlphaProof artifact descriptions, formalization coverage, attributed mathematical claims and security advisories. This is source/version verification, not execution or independent certification of released artifacts.
 - Refresh Apache CVE-2026-119618 exploitation and package status, including separate module/backport versions. Do not copy the inconsistent standalone fix version from Wiz. Keep the recent security cluster and observed release-cadence response distinct from an unmeasured historical discovery-rate comparison.
-- Completed: release-wide identity/link checks and monthly alternative-browser checks. Four specific access failures have explicit, identity-bound November deferrals in `access-deferrals.json`; retain the unverified label and revisit next month. Do not fabricate successful receipts or treat the deferrals as identity confirmations.
+- Earlier preparation completed identity/link checks and monthly alternative-browser checks on 12-13 November. The month-end database requires a matching fresh audit; see the readiness report for current results. Four specific access failures have explicit, identity-bound November deferrals in `access-deferrals.json`, valid through 30 November only; retain the unverified label and revisit next month. Do not fabricate successful receipts or treat the deferrals as identity confirmations.
 - Review statistical denominators, causal wording, positive/null/adverse evidence and source-family overlap. Keep researcher assistance distinct from autonomy, and activity metrics distinct from outcomes.
 - Recheck the Asahi licensing transition and Omarchy dependency pins. Do not convert unnamed allegations into proven misconduct, combine dated funding totals, or claim a completed forensic/license-compliance audit.
 - Rebuild and inspect the final web/PDF/exports, confirm download checksums and October preservation, and run tests and browser QA.

@@ -72,6 +72,35 @@ class IdentityTests(unittest.TestCase):
         result["identity_status"] = "mismatch"
         self.assertFalse(exception_valid(ex, result, "2026-10-13"))
 
+    def test_official_markdown_heading_is_inspectable(self):
+        self.assertEqual(page_metadata(b'# Contributing to Redox\n\nPolicy text')['titles'], ['Contributing to Redox'])
+
+    @patch('verify_references.registry_metadata', return_value=[])
+    @patch('verify_references.retrieve')
+    def test_arxiv_related_journal_doi_is_not_a_preprint_identity_conflict(self, fetch, registry):
+        url = 'https://arxiv.org/abs/2610.38647'
+        fetch.return_value = ({'url': url, 'status': 200, 'resolved_url': url}, b'<title>A research paper title</title><meta name="citation_doi" content="10.1177/journal-version">')
+        record = {'id': 'x', 'title': 'A research paper title', 'url': url, 'arxiv_id': '2610.38647v1', 'doi': '10.48550/arXiv.2610.38647'}
+        self.assertEqual(check(record)['identity_status'], 'confirmed')
+        record['doi'] = '10.48550/arXiv.9999.00001'
+        self.assertEqual(check(record)['identity_status'], 'mismatch')
+
+    @patch('verify_references.page_metadata')
+    @patch('verify_references.retrieve')
+    def test_pdf_opening_anchor_is_explicit_and_content_bound(self, fetch, metadata):
+        url = 'https://example.org/note.pdf'
+        anchor = 'A distinctive inspected opening sentence that is long enough to identify this otherwise untitled public research note.'
+        fetch.return_value = ({'url': url, 'status': 200, 'resolved_url': url}, b'%PDF')
+        metadata.return_value = {'titles': [''], 'pdf_identity_text': anchor}
+        record = {'id': 'x', 'title': 'An untitled research announcement', 'url': url, 'pdf_identity_anchors': [anchor]}
+        result = check(record)
+        self.assertEqual(result['identity_status'], 'confirmed')
+        self.assertEqual(result['observations'][0]['identity_basis'], 'Inspected PDF opening-text anchors')
+        record['pdf_identity_anchors'] = ['short']
+        self.assertEqual(check(record)['identity_status'], 'unresolved')
+        record['pdf_identity_anchors'] = [anchor + ' not actually present']
+        self.assertEqual(check(record)['identity_status'], 'unresolved')
+
 
 if __name__ == "__main__":
     unittest.main()

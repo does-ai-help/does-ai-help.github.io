@@ -52,12 +52,12 @@ def retrieve_once(url):
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "AIIntellectualWorkReview/2026.10 citation identity audit"})
         with urllib.request.urlopen(req, timeout=25) as response:
-            body = response.read(12_000_001)
+            body = response.read(32_000_001)
             result.update(status=response.status, resolved_url=response.url,
                           content_type=response.headers.get("Content-Type", ""),
                           sha256=hashlib.sha256(body).hexdigest())
-        if len(body) > 12_000_000:
-            result["error"] = "Response exceeds 12 MB metadata inspection limit"
+        if len(body) > 32_000_000:
+            result["error"] = "Response exceeds 32 MB metadata inspection limit"
             return result, b""
         return result, body
     except (urllib.error.URLError, TimeoutError, OSError) as error:
@@ -83,6 +83,9 @@ def retrieve(url):
 def page_metadata(body):
     if not body:
         return {}
+    heading = re.match(rb'^\s*#\s+([^\r\n]{3,300})(?:\r?\n|$)', body)
+    if heading:
+        return {'titles': [heading[1].decode('utf-8', errors='replace').strip()]}
     if body.startswith(b"%PDF"):
         try:
             from pypdf import PdfReader
@@ -188,16 +191,22 @@ def check(record):
     for obs in observations:
         observed_doi = doi_normal(obs.get("doi", ""))
         if doi and observed_doi and doi != observed_doi:
-            conflicts.append("Declared DOI differs from primary/registry DOI")
+            arxiv = re.fullmatch(r"https://arxiv\.org/(?:abs|html)/(\d{4}\.\d{4,5})(?:v\d+)?", obs['access'].get('url', ''))
+            if arxiv and doi == '10.48550/arxiv.' + arxiv[1] and record.get('arxiv_id', '').split('v')[0] == arxiv[1]:
+                warnings.append('Primary arXiv page also lists a related publication DOI: ' + observed_doi)
+            else:
+                conflicts.append("Declared DOI differs from primary/registry DOI")
         comparisons = [(title_match(a, b), b) for a in titles for b in obs.get("titles", [])]
         best = max(comparisons, key=lambda pair: pair[0][1], default=((False, 0), ""))
         obs["title_score"] = best[0][1]
         obs["matched_title"] = best[1] if best[0][0] else None
         pdf_text = normal(obs.get("pdf_identity_text", ""))
         pdf_match = any(len(normal(t)) >= 24 and normal(t) in pdf_text for t in titles)
-        if best[0][0] or pdf_match:
+        anchors = record.get('pdf_identity_anchors', [])
+        anchor_match = bool(pdf_text and anchors and all(len(normal(a)) >= 60 and normal(a) in pdf_text for a in anchors))
+        if best[0][0] or pdf_match or anchor_match:
             matches.append(obs)
-            obs["identity_basis"] = "PDF opening-page title text" if pdf_match else "primary/registry title match"
+            obs["identity_basis"] = 'Inspected PDF opening-text anchors' if anchor_match else "PDF opening-page title text" if pdf_match else "primary/registry title match"
         elif obs.get("titles") and not all(any(term in normal(t) for term in BLOCKED) for t in obs["titles"]):
             # Low similarity is a review flag, not proof of an unrelated work.
             warnings.append("Title mismatch requires review: " + str(obs["access"]["url"]))

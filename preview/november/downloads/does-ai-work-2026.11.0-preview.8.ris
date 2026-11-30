@@ -795,7 +795,7 @@ ER  -
 
 TY  - ELEC
 ID  - coslr2026
-TI  - Checkpoints Are Not Enough: Trust Calibration in CoSLR, a Human-AI System for Systematic Literature Reviews
+TI  - Usable Is Not Enough: Trust in Unchecked AI Synthesis in CoSLR, a Human-AI System for Systematic Literature Reviews
 AU  - Islam, MD Aidul
 AU  - Sami, Malik Abdul
 AU  - Waseem, Muhammad
@@ -806,14 +806,15 @@ AU  - Abrahamsson, Pekka
 DA  - 2026-09-05
 PY  - 2026
 UR  - https://arxiv.org/abs/2609.22248
-AB  - A 63-participant evaluation of an AI-assisted review system finds that mandatory verification checkpoints alone do not ensure users actually check generated synthesis.
+AB  - In a short exploratory evaluation with 63 participants, usability ratings were favorable but trust and verification intentions varied. Mandatory checkpoints do not themselves establish that users perform oversight.
 N1  - Short interaction and self-reported intentions, not a controlled estimate of review accuracy or error prevention. Useful as a process warning, not validation of this review.
 KW  - science
 KW  - trust
 KW  - methods
 KW  - verification
 KW  - cognition
-AN  - arXiv:2609.22248
+AN  - arXiv:2609.22248v2
+N1  - Version: Original submission 5 September; revised 27 November 2026. November record follows v2, not a second study.
 ER  -
 
 TY  - ELEC
@@ -880,12 +881,12 @@ AU  - Redox OS contributors
 DA  - 2026-09-03
 N1  - Date basis: GitHub file history: cited revision 03d6b8bc05bab7cf03490671cd3d23571214a720 committed 3 September 2026. This is a later document revision, not policy adoption.
 PY  - 2026
-UR  - https://github.com/redox-os/redox/blob/master/CONTRIBUTING.md
+UR  - https://raw.githubusercontent.com/redox-os/redox/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md
 AB  - Redox rejects LLM-generated contributions, including issues, merge requests and descriptions. Clearly labeled generated submissions are closed; attempts to circumvent the policy can result in a ban.
 N1  - Project governance evidence, not a causal study. Does not show that every AI-assisted activity is detectable or measure the rule's effects.
 KW  - engineering
 KW  - governance
-N1  - Version: Immutable inspected revision: https://github.com/redox-os/redox/blob/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md.
+N1  - Version: Historical policy revision 03d6b8b, 3 September 2026. The live repository now points to the Redox book; its current page was inaccessible in this check. Do not infer the immutable text is a newly adopted November policy.
 ER  -
 
 TY  - ELEC
@@ -1109,6 +1110,7 @@ TY  - ELEC
 ID  - openainavierpaper2026
 TI  - Finite time blowup for Navier-Stokes
 AU  - OpenAI
+DA  - 2026-09-08
 PY  - 2026
 UR  - https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf
 AB  - The manuscript states a smooth forced flow with finite-time unbounded velocity and bounded kinetic energy, claiming the official breakdown alternatives.
@@ -7071,4 +7073,465 @@ KW  - engineering
 KW  - governance
 KW  - verification
 JO  - Hackaday
+ER  -
+
+TY  - ELEC
+ID  - alpogerh2026
+TI  - Remark on the Riemann Hypothesis
+AU  - Alpöge, Levent
+DA  - 2026-11-20
+N1  - Date basis: Announcement dated 20 November by the Lean community statement and artifact release; the PDF itself describes the research timeline.
+PY  - 2026
+UR  - https://alpo.ge/remark.pdf
+AB  - Announces a Claude-assisted formal proof and describes the human-directed research process and the difficulty of explaining its result.
+N1  - The announcement is not an independent certificate. Its broad GRH terminology must be read with the formal artifacts' narrower Dirichlet L-function scope. Expository understanding and prize recognition are separate questions.
+KW  - mathematics
+KW  - science
+KW  - reasoning
+KW  - verification
+ER  -
+
+TY  - ELEC
+ID  - leanrhcertain2026
+TI  - Lean verification of the Riemann Hypothesis
+AU  - Lean FRO
+AU  - Mathlib Initiative
+DA  - 2026-11-21
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+AB  - Reports correct compilation, matching against Mathlib's RH statement, and acceptance by multiple proof checkers.
+N1  - Independent checking of the formal theorem is stronger evidence than an announcement; it does not supply a readable derivation, a prize award or a general productivity estimate.
+KW  - mathematics
+KW  - verification
+KW  - science
+ER  -
+
+TY  - ELEC
+ID  - sutherlandrh2026
+TI  - Verification files for the Lean proof of the Riemann Hypothesis
+AU  - Sutherland, Andrew
+DA  - 2026-11-20
+N1  - Date basis: Audit begins 20 November; page explicitly last updated 27 November 2026.
+PY  - 2026
+UR  - https://math.mit.edu/~drew/grh/
+AB  - Publishes axiom, statement-comparison, sandboxed-build and independent-kernel checks for the original proof.
+N1  - The review inspected the published audit and theorem scope, not the complete proof or execution logs. Checking is relative to the stated formal foundations.
+KW  - mathematics
+KW  - verification
+KW  - methods
+ER  -
+
+TY  - ELEC
+ID  - sernaugrh2026
+TI  - GRH for Dirichlet L-functions, in Lean 4
+AU  - Sernau, Luke
+AU  - Anthropic
+DA  - 2026-11-25
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://github.com/lsernau/grh-lean
+AB  - Provides readable and compact Lean editions of the Alpöge/Claude argument, preserving RH and Dirichlet-GRH theorem targets.
+N1  - The README explicitly reports machine checks only, no complete mathematician reading and no accompanying paper. Shorter code is not automatically human understanding.
+KW  - mathematics
+KW  - engineering
+KW  - verification
+KW  - science
+N1  - Version: Inspected repository revision 72fead10, identified by the independent MIT audit.
+ER  -
+
+TY  - ELEC
+ID  - sutherlandshort2026
+TI  - Verification files for the shorter Lean proof of RH and of GRH for Dirichlet L-functions
+AU  - Sutherland, Andrew
+DA  - 2026-11-25
+N1  - Date basis: Artifact published 25 November; audit page last updated 27 November 2026.
+PY  - 2026
+UR  - https://math.mit.edu/~drew/shortgrh/
+AB  - Reports successful independent checks of both shorter editions and agreement with the same five theorem statements.
+N1  - A stopped low-memory check is distinguished from a rejection. Published formal checks do not certify every informal reconstruction.
+KW  - mathematics
+KW  - verification
+KW  - methods
+ER  -
+
+TY  - ELEC
+ID  - adriazolarh2026
+TI  - Human-readable reconstruction of the Alpöge/Claude RH argument
+AU  - Adriazola, Jimmie
+DA  - 2026-11-28
+N1  - Date basis: README dates its current readable manuscript 28 November and an earlier reconstruction 26 November; repository is a living artifact.
+PY  - 2026
+UR  - https://github.com/jimjamzola/RH-Alpoge-Reconstruction
+AB  - Develops readable manuscripts and passage-to-Lean mappings, making unresolved reconstruction obligations explicit.
+N1  - The readable account remains conditional on marked unresolved steps and is not independently verified. These gaps concern this reconstruction, not a demonstrated failure of the original formal proof.
+KW  - mathematics
+KW  - science
+KW  - verification
+KW  - learning
+ER  -
+
+TY  - ELEC
+ID  - buzzardlean2026
+TI  - “…and the proof is checked in Lean”
+AU  - Xena Project
+DA  - 2026-11-12
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
+AB  - Separates statement fidelity, compilation, absence of untrusted assumptions and independent-kernel validation.
+N1  - A general verification checklist is not a certificate for every linked repository. A formal proof can differ from its accompanying prose.
+KW  - mathematics
+KW  - verification
+KW  - methods
+KW  - trust
+ER  -
+
+TY  - ELEC
+ID  - aaronsonrh2026
+TI  - The stochastic parrots have apparently proved the Riemann Hypothesis
+AU  - Aaronson, Scott
+DA  - 2026-11-20
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://scottaaronson.blog/?p=10344
+AB  - Records an expert's response to the announcement and a later update acknowledging community verification.
+N1  - An informed reaction is not an additional independent experiment or proof check. Forecasts about other problems and society are opinion.
+KW  - mathematics
+KW  - science
+KW  - judgment
+KW  - context
+ER  -
+
+TY  - ELEC
+ID  - aaronsonmath2026
+TI  - HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT
+AU  - Aaronson, Scott
+DA  - 2026-11-25
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://scottaaronson.blog/?p=10379
+AB  - Links late-November algebraic-complexity, matrix-multiplication and Fourier-transform announcements and argues that the pace of mathematical discovery has changed.
+N1  - The post mixes linked results, expert interpretation and explicitly uncertain cryptographic rumors. It does not establish a solution to P versus NP or an immediate attack on deployed encryption.
+KW  - mathematics
+KW  - science
+KW  - judgment
+KW  - security
+ER  -
+
+TY  - ELEC
+ID  - aaronsoncrypto2026
+TI  - Now It Can Be Told
+AU  - Aaronson, Scott
+DA  - 2026-11-30
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://scottaaronson.blog/?p=10405
+AB  - Discusses an anticipated structured-lattice quantum-algorithm announcement while distinguishing theoretical cryptanalysis from an imminent practical threat.
+N1  - At inspection the post says the paper is not yet public and assumes the result's correctness. It is not technical verification, a general break of post-quantum cryptography or evidence that RSA has been broken.
+KW  - mathematics
+KW  - security
+KW  - science
+KW  - trust
+ER  -
+
+TY  - ELEC
+ID  - opengoatpnp2026
+TI  - Does P = NP? An AI agent fleet is attacking it, live
+AU  - OpenGoat
+DA  - 2026
+N1  - Date basis: Only year established by the current project page; inspection date is not treated as publication date.
+PY  - 2026
+UR  - https://pequalnp.com/pnp
+AB  - Coordinates public agent work and links methodology, papers and rejected approaches. Its inspected homepage explicitly says the problem is still unsolved.
+N1  - Dynamic session counts and local checked lemmas are not progress percentages toward the target theorem. No solved P-versus-NP result is claimed here.
+KW  - mathematics
+KW  - agents
+KW  - science
+KW  - verification
+ER  -
+
+TY  - ELEC
+ID  - takehiweights2026
+TI  - Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights
+AU  - Takehi, Rikiya
+AU  - Teoh, Jayden
+AU  - Zhang, Alex
+AU  - Khattab, Omar
+DA  - 2026-11-02
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://rikiyat.github.io/blog/weight-space-programming/
+AB  - Demonstrates reading, constructing and editing networks under differing tool and feedback budgets; includes a substantial Qwen loop-repair gain.
+N1  - Small selected systems, uneven baselines and no general optimizer comparison. Raw-weight sycophancy detection failed without activation access; attempts to improve non-looping Gemma did not establish gains.
+KW  - ai-rd
+KW  - engineering
+KW  - science
+KW  - reasoning
+KW  - verification
+N1  - Version: Includes authors' response and clarifications dated 12 November.
+ER  -
+
+TY  - ELEC
+ID  - xenosmachine2026
+TI  - Programming in the Machine Code Space: LLMs can read & write executables byte by byte
+AU  - Xenos, George
+AU  - Giannopoulos, Sotiris
+DA  - 2026-11
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://sgiannopoulos.github.io/blog/machine-code-programming/
+AB  - Reports reading hex dumps, patching three executables and generating three small programs without compiler or execution feedback to the model.
+N1  - One-shot demonstrations and selected binaries are not a representative software benchmark. Reading and malware analyses are not formally scored; tests do not establish exhaustive equivalence or production safety.
+KW  - engineering
+KW  - security
+KW  - reasoning
+KW  - verification
+ER  -
+
+TY  - ELEC
+ID  - kimweights2026
+TI  - A Language Model Architecture Whose Initial Weights an LLM Can Write as Code
+AU  - Kim, Youngseong
+DA  - 2026-11-30
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://weights-as-code.pages.dev/
+AB  - An LLM-authored compiler builds frozen corpus-statistics tables; a 103M-parameter transformer is trained above them. An external edit layer supports knowledge updates.
+N1  - The 97% figure measures stored bytes, not intelligence or elimination of training. Equal trainable parameters do not equal total memory, corpus access or compute. Project word-level and repository token-level perplexities must not be interchanged.
+KW  - ai-rd
+KW  - engineering
+KW  - science
+KW  - cost
+KW  - verification
+ER  -
+
+TY  - ELEC
+ID  - mehtaiwsp2026
+TI  - Interpretable weight-space programming builds transparent transformers and brain encoding models
+AU  - Mehta, Yash
+AU  - Singh, Chandan
+AU  - Xu, Weijia
+AU  - Antonello, Richard J.
+AU  - Flinker, Adeen
+AU  - Mesgarani, Nima
+AU  - Bonner, Michael F.
+AU  - Jojic, Nebojsa
+AU  - Gao, Jianfeng
+DA  - 2026-11-13
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://arxiv.org/abs/2611.18114
+AB  - Agents write interpretable computations and network weights, with algorithmic, language and neuroscience evaluations and a text-to-model reconstruction audit.
+N1  - Agent-authored features do not mean every component is training-free: neuroscience evaluation fits ridge readouts. Uneven baseline performance and LLM interpretability audits do not establish a complete scientific explanation.
+KW  - ai-rd
+KW  - science
+KW  - reasoning
+KW  - verification
+DO  - 10.48550/arXiv.2611.18114
+AN  - arXiv:2611.18114v1
+ER  -
+
+TY  - ELEC
+ID  - csefalvayiwibench2026
+TI  - IWIBench: Evaluating Gradient-Free Model Driven Intra-weight Injection
+AU  - von Csefalvay, Chris
+AU  - Doma, Pranav
+AU  - Unni Krishnan, Achyuthan
+AU  - Földi, Tamás
+DA  - 2026-11-05
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://arxiv.org/abs/2611.08647
+AB  - Evaluates bounded weight editing on ten behavior families with clean-process withheld tests and preservation controls; success is highly task-dependent.
+N1  - Selected episodes and one main target model limit generalization. Structured-output defaults resisted all tested configurations; practice gains need not transfer to terminal evaluation.
+KW  - ai-rd
+KW  - methods
+KW  - quality
+KW  - verification
+DO  - 10.48550/arXiv.2611.08647
+AN  - arXiv:2611.08647v1
+ER  -
+
+TY  - ELEC
+ID  - willisonweights2026
+TI  - Qwen 3.8 27B on my laptop can interpret model weights, too
+AU  - Willison, Simon
+DA  - 2026-11-03
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/
+AB  - Reports a local open-weight model identifying three of four game-policy examples, with published traces and substantial runtimes.
+N1  - A narrow replication of identification, not weight repair, general interpretability or frontier-model creation. It reuses the original tasks and is not an independent study of all reported capabilities.
+KW  - ai-rd
+KW  - reasoning
+KW  - verification
+KW  - cost
+ER  -
+
+TY  - ELEC
+ID  - metrupliftpilot2026
+TI  - Measuring AI Uplift on a Fixed Research Task
+AU  - Bravansky, Michal
+AU  - Mahamud, Khalid
+DA  - 2026-11-30
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/
+AB  - Fourteen analyzed developers compare Fable 5 with Opus 4.6 on one script-optimization task; point estimates favor Fable but both reported intervals include no improvement.
+N1  - Not AI versus no AI, not ML-expert discovery, and not a significant twofold productivity finding. Hybrid and autonomous scaffolds differ; cost conclusions depend on budgets and wages.
+KW  - ai-rd
+KW  - productivity
+KW  - engineering
+KW  - cost
+KW  - methods
+ER  -
+
+TY  - ELEC
+ID  - metrpretraining2026
+TI  - Interpreting a recent acceleration in pretraining loss
+AU  - Cotra, Ajeya
+AU  - Denain, Jean-Stanislas
+AU  - Cunningham, Tom
+DA  - 2026-11-24
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+AB  - Analyzes faster improvement in OpenAI's published held-out loss series and requests data needed to interpret it.
+N1  - Loss improvement is not an equivalent productivity gain. Corpus specificity, release timing, resources and possible overfitting complicate causal attribution; METR explicitly reports no consensus forecast.
+KW  - ai-rd
+KW  - methods
+KW  - reasoning
+KW  - judgment
+ER  -
+
+TY  - ELEC
+ID  - metrnovcap2026
+TI  - AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure
+AU  - Kinniment, Megan
+AU  - Shetty, Manish
+AU  - Goodrich, Brian
+AU  - Putz, Matt
+AU  - Bondera, Spruce
+AU  - Huang, Rowan
+AU  - Jurkovic, Nikola
+AU  - Gabor, Jonathan
+AU  - Sykes, Oscar
+AU  - Saurous, Rif A.
+AU  - Barnes, Beth
+DA  - 2026-11-20
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+AB  - Reports strong coding and optimization capabilities alongside weaker judgment with sparse feedback and uncertain or adverse swarm effects on other tasks.
+N1  - Only 9% of human-duration estimates use direct baselines; task changes and benchmark-training overlap complicate trends. Composite capability growth does not show robust overall acceleration under all modeling choices.
+KW  - ai-rd
+KW  - agents
+KW  - judgment
+KW  - methods
+KW  - verification
+ER  -
+
+TY  - ELEC
+ID  - pachockiperplexity2026
+TI  - Perplexity and Intelligence
+AU  - Pachocki, Jakub
+DA  - 2026-11-22
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://openai.com/index/perplexity-and-intelligence/
+AB  - Publishes an internal-code-corpus pretraining-loss series and proposes transparency and development-pacing norms.
+N1  - Interested-party interpretation of one metric, not a universal intelligence scale. The author attributes earlier acceleration mostly to long-term research and compute, while reporting more recent AI design contributions.
+KW  - ai-rd
+KW  - methods
+KW  - governance
+KW  - reasoning
+ER  -
+
+TY  - ELEC
+ID  - openaijaggedrd2026
+TI  - Research acceleration: The jagged frontier
+AU  - OpenAI
+DA  - 2026-11-18
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://openai.com/index/research-acceleration-jagged-frontier/
+AB  - Reports greater agent use and sharply uneven autonomous success across research tasks, together with process and output measures.
+N1  - Internal observational data, estimated task durations and list-price usage are not randomized discovery uplift, audited spending or labor replacement. More experiments and code are not automatically valuable innovations.
+KW  - ai-rd
+KW  - productivity
+KW  - cost
+KW  - work
+KW  - methods
+ER  -
+
+TY  - ELEC
+ID  - anthropicfable5card2026
+TI  - System Card: Claude Fable 5 & Claude Mythos 5
+AU  - Anthropic
+DA  - 2026-06-09
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf
+AB  - Section 1.5 discloses non-user-visible interventions intended to limit effectiveness on specified frontier-LLM-development requests.
+N1  - Historical policy documentation is not evidence that every present failure is intentional sabotage. The June wording cannot be applied indiscriminately to subsequent versions.
+KW  - ai-rd
+KW  - trust
+KW  - governance
+KW  - security
+ER  -
+
+TY  - ELEC
+ID  - anthropicfable52card2026
+TI  - System Card: Claude Fable 5.2 & Claude Mythos 5.2
+AU  - Anthropic
+DA  - 2026-11-09
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf
+AB  - Section 1.5 describes fallback for narrow frontier-development requests and training-time limits on selected AI-research capabilities.
+N1  - The mechanism differs from the June hidden-effectiveness wording. A vendor document is not an independent production-behavior audit or a resolution of individual complaints.
+KW  - ai-rd
+KW  - trust
+KW  - governance
+KW  - security
+ER  -
+
+TY  - ELEC
+ID  - duframing2026
+TI  - Does Task Framing Change How Claude Code Works? A Preliminary Study
+AU  - Du, Xinya
+DA  - 2026-11
+N1  - Date basis: Page states November 2026 only; attribution to the hosting researcher's site, with no collaborator byline established.
+PY  - 2026
+UR  - https://xinyadu.github.io/blog/claude-code-sabotage.html
+AB  - Reports 295 sessions across kernel optimization and planted-bug repair; task framing increased agent activity while quality effects differed across rounds.
+N1  - One model, two task types, selected architectures, time censoring and evaluation-awareness concerns. The larger kernel rerun's quality interval includes no difference; all repair runs found the same fix. Intent and provider mechanism remain unresolved.
+KW  - ai-rd
+KW  - trust
+KW  - quality
+KW  - cost
+KW  - methods
+ER  -
+
+TY  - ELEC
+ID  - walkerk12nov2026
+TI  - The Evidence Base on AI in K-12: A November 2026 Review
+AU  - Walker, Seth
+AU  - Fesler, Lily
+AU  - Martinez Claeys, JP
+AU  - Agnew, Chris
+AU  - Loeb, Susanna
+DA  - 2026-11-10
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review
+AB  - Expands a causal evidence synthesis to 52 papers. Learning-oriented use is more promising than outsourcing work, but positive experiences and teacher time savings need not improve student outcomes.
+N1  - Many studies concern postsecondary learners, despite the K-12 framing. Search and initial screening rely heavily on arXiv and LLM classification; long-term retention and broad generalizability remain uncertain.
+KW  - learning
+KW  - cognition
+KW  - methods
+KW  - work
+KW  - judgment
+DO  - 10.26300/80wn-ca81
 ER  -
