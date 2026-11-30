@@ -1,6 +1,6 @@
 {
   "name": "ai-intellectual-work-review",
-  "version": "2026.10.15",
+  "version": "2026.11.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,6 +8,10 @@
     "check": "python3 scripts/validate.py",
     "preview": "python3 -m http.server 8765 --directory site"
   },
-  "dependencies": { "marked": "17.0.5" },
-  "devDependencies": { "playwright": "1.56.1" }
+  "dependencies": {
+    "marked": "17.0.5"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
 }

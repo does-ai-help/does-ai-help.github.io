@@ -13,7 +13,7 @@ spec.loader.exec_module(builder)
 class NovemberPreviewTests(unittest.TestCase):
     def test_assembly_is_additive_and_updates_existing_identity(self):
         article, sources, meta = builder.assemble()
-        base = json.loads((ROOT / 'data/sources.json').read_text())
+        base = builder.load('data/sources.json')
         new = json.loads((ROOT / 'data/november-sources.json').read_text())
         self.assertEqual(len(sources), len(base) + len(new))
         self.assertEqual(len(sources), len({r['id'] for r in sources}))
@@ -30,13 +30,13 @@ class NovemberPreviewTests(unittest.TestCase):
         builder.assemble()
         self.assertEqual((ROOT / 'data/release.json').read_bytes(), original)
         self.assertEqual((ROOT / 'manuscript/article.md').read_bytes(), manuscript)
-        self.assertEqual(json.loads(original)['version'], '2026.10.15')
+        self.assertEqual(builder.load('data/release.json')['version'], '2026.10.15')
 
     def test_preview_workflow_overlays_preview_on_main_only(self):
         workflow = (ROOT / '.github/workflows/november-preview.yml').read_text()
         self.assertIn('ref: main', workflow)
         self.assertIn('diff -qr published/site deployment --exclude=preview', workflow)
-        self.assertIn("github.ref == 'refs/heads/codex/november-2026-preparation'", workflow)
+        self.assertIn('if: ${{ false }}', workflow)
         self.assertIn("github.ref == 'refs/heads/main'", (ROOT / '.github/workflows/publish.yml').read_text())
 
     def test_csl_conference_type_is_preserved(self):

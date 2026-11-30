@@ -11,7 +11,7 @@ class NovemberIntakeTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.sources = json.loads((ROOT / 'data/november-sources.json').read_text())
-        cls.base = json.loads((ROOT / 'data/sources.json').read_text())
+        cls.base = json.loads((ROOT / 'releases/2026-10.15/sources.json').read_text())
         cls.by_id = {r['id']: r for r in cls.sources}
 
     def test_existing_critical_thinking_paper_is_updated_not_duplicated(self):

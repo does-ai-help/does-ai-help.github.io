@@ -13,6 +13,7 @@ const meta = JSON.parse(read('data/release.json'));
 const referencePreviews = Boolean(meta.reference_previews);
 const hasUpdates = fs.existsSync(path.join(root, 'manuscript/update-summary.md'));
 const hasReleaseNotes = fs.existsSync(path.join(root, 'manuscript/release-notes.md'));
+const releaseHistory = fs.existsSync(path.join(root,'data/release-history.json')) ? JSON.parse(read('data/release-history.json')) : [];
 const humanAffiliation = meta.authors.find(author=>author.name==='Witold Bołt').institution;
 const downloadStems={...JSON.parse(read('data/download-names.json')),[`does-ai-help-${meta.release}.pdf`]:'does-ai-help'};
 const downloadNames=Object.fromEntries(Object.entries(downloadStems).map(([name,stem])=>[name,`${stem}-${meta.version}${name.slice(name.indexOf('.'))}`]));
@@ -97,11 +98,13 @@ write('site/releases.html', page('Releases and methods | Does AI Help?', `<main 
 
 const texEscape = text => String(text).replace(/[\\{}%&#_$^~]/g,c=>({'\\':'\\textbackslash{}','{':'\\{','}':'\\}','%':'\\%','&':'\\&','#':'\\#','_':'\\_','$':'\\$','^':'\\textasciicircum{}','~':'\\textasciitilde{}'}[c]));
 if(hasUpdates) {
+  write('site/downloads/november-update-summary.md',read('manuscript/update-summary.md'));
   const summary=marked.parse(read('manuscript/update-summary.md'));
   write('site/updates.html',page('November update summary | Does AI Help?',`<main id="main" class="release-page manuscript update-summary"><p class="eyebrow">${esc(releaseLabel)} · What’s new</p>${releaseNotesLink}${summary}<p class="summary-download"><a href="downloads/november-update-summary.md" download>Download Markdown source</a></p></main>`,'',true));
 }
 if(hasReleaseNotes) {
   const notes=read('manuscript/release-notes.md');
+  write('site/downloads/release-notes.md',notes);
   const noteTokens=marked.lexer(notes);
   const sections=noteTokens.filter(token=>token.type==='heading' && token.depth===2);
   const contents=`<nav class="release-notes-contents" aria-label="Release notes contents"><h2>Contents</h2><ul>${sections.map(section=>`<li><a href="#${slug(section.text)}">${esc(section.text)}</a></li>`).join('')}</ul></nav>`;
@@ -164,6 +167,7 @@ fs.copyFileSync(path.join(root,'manuscript/october-final-review.md'),path.join(r
 fs.copyFileSync(path.join(root,'manuscript/kpmg-q3-2026.md'),path.join(root,'site/downloads/kpmg-q3-2026.md'));
 for(const [from,to] of [['data/browser-verification.json','browser-verification.json'],['data/browser-review-policy.json','browser-review-policy.json'],['BROWSER-VERIFICATION.md','BROWSER-VERIFICATION.md']]) fs.copyFileSync(path.join(root,from),path.join(root,'site/downloads',to));
 const externalLinks=new Set();
+if(meta.release==='2026-11') fs.copyFileSync(path.join(root,'november/access-deferrals.json'),path.join(root,'site/downloads/access-deferrals.json'));
 const documentPaths=['README.md','HOSTING.md','CONTRIBUTING.md','MAINTENANCE.md','LICENSE-CONTENT.md','manuscript/article.md','manuscript/methodology.md','manuscript/metadata-review.md','manuscript/document-followup.md','manuscript/related-reviews.md','manuscript/balance-review.md'];
 for(const file of documentPaths) marked.walkTokens(marked.lexer(read(file)), token=>{
   if(['link','image'].includes(token.type) && /^https?:\/\//.test(token.href)) externalLinks.add(token.href.split('#')[0]);
@@ -224,6 +228,18 @@ for(const filename of ['index.html','bibliography.html','releases.html','cite.ht
     enhanced=enhanced.replace('</head>','<link rel="stylesheet" href="assets/reference-preview.css"></head>')
       .replace('</body>',`<template id="reference-preview-templates">${templates}</template><script src="assets/reference-preview.js" defer></script></body>`);
     for(const extension of ['js','css']) write(`site/assets/reference-preview.${extension}`,read(`scripts/web/reference-preview.${extension}`));
+  }
+  if(meta.release_status==='final' && meta.release==='2026-11') {
+    write('site/assets/monthly-release.css',read('scripts/web/monthly-release.css'));
+    enhanced=enhanced.replace('</head>','<link rel="stylesheet" href="assets/monthly-release.css"></head>');
+    enhanced=enhanced.replace('Initial October 2026 publication: a critical synthesis and searchable evidence map covering productivity, learning, engineering, scientific discovery and community perspectives. Technical version history is preserved in the release changelog; monthly literature updates begin with the next release.',
+      'November monthly release: expanded evidence on engineering, learning, scientific discovery and AI-assisted research, with explicit source scopes and retained access limitations. See the release notes for changes since October.');
+    if(filename==='releases.html') {
+      const history=releaseHistory.map(r=>`<p><a href="${esc(r.url)}">${esc(r.label)} web edition</a> · Version ${esc(r.version)} · Evidence cutoff: ${esc(r.cutoff)} · <a href="${esc(meta.github_url)}/releases/tag/${esc(r.tag)}">Versioned release and downloads</a></p>`).join('');
+      enhanced=enhanced.replace('<section><h2>Verification levels</h2>',`<section><h2>Archived editions</h2>${history}</section><section><h2>Verification levels</h2>`);
+      enhanced=enhanced.replace('AI-authored initial release; not a peer-reviewed publication.', 'AI-human monthly editorial release; not a peer-reviewed publication.');
+    }
+    enhanced=execFileSync(process.env.PYTHON || 'python3',[path.join(root,'scripts/apply_access_labels.py')],{input:enhanced,encoding:'utf8'});
   }
   write('site/'+filename,publicDownloads(enhanced));
 }

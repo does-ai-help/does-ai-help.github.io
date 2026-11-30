@@ -10,7 +10,7 @@ class CitationFollowupTests(unittest.TestCase):
     def setUpClass(cls):
         cls.log = json.loads((ROOT / 'november/search-2026-11-01.json').read_text())
         cls.new = json.loads((ROOT / 'data/november-sources.json').read_text())
-        cls.base = json.loads((ROOT / 'data/sources.json').read_text())
+        cls.base = json.loads((ROOT / 'releases/2026-10.15/sources.json').read_text())
         cls.by_id = {r['id']: r for r in cls.base + cls.new}
 
     def test_search_selection_and_inspection_dates_resolve(self):

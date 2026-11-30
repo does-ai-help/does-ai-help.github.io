@@ -158,15 +158,15 @@ TY  - ELEC
 ID  - gravityabout2026
 TI  - About - Gravity Linux
 AU  - Gravity Linux contributors
-DA  - 2026-09-12
-N1  - Date basis: Latest file-affecting commit b1a74639fe8931640f7f8eecb99f8b77f257463a committed 12 September 2026 at 01:32:06 UTC. Also the initial repository import of this file; not proof of first public deployment, the fork date or initial composition.
+DA  - 2026-10-14
+N1  - Date basis: Latest file-affecting commit cfc74e6b3fcdb2f794fbf725464f27b506ad8d21 committed 14 October 2026 at 06:54:59 UTC. This revision updates the Discord invite; not a new fork or policy-adoption date.
 PY  - 2026
 UR  - https://gravitylinux.org/about/
 AB  - Gravity's own account says it initially forked from Asahi over policy differences, specifically LLM use, while retaining the shared objective of Linux support on Apple Silicon.
 N1  - Self-description establishes the project's stated rationale, not an independent causal history or evidence that the fork improves engineering outcomes. Does not establish the prevalence of such splits.
 KW  - engineering
 KW  - governance
-N1  - Version: Repository source matches the cited About FAQ; date is the file's committed revision date, not the date of the separately dated introductory blog.
+N1  - Version: Current official repository source still attributes the initial fork to LLM-policy differences. The file-revision date is not a deployment, initial composition or fork date. Live-domain access is locally filtered by DNS4EU according to the human coauthor; the pinned official source is an alternative access route, not a declaration that the domain is safe.
 ER  - 
 
 TY  - JOUR
@@ -795,7 +795,7 @@ ER  -
 
 TY  - ELEC
 ID  - coslr2026
-TI  - Checkpoints Are Not Enough: Trust Calibration in CoSLR, a Human-AI System for Systematic Literature Reviews
+TI  - Usable Is Not Enough: Trust in Unchecked AI Synthesis in CoSLR, a Human-AI System for Systematic Literature Reviews
 AU  - Islam, MD Aidul
 AU  - Sami, Malik Abdul
 AU  - Waseem, Muhammad
@@ -806,14 +806,15 @@ AU  - Abrahamsson, Pekka
 DA  - 2026-09-05
 PY  - 2026
 UR  - https://arxiv.org/abs/2609.22248
-AB  - A 63-participant evaluation of an AI-assisted review system finds that mandatory verification checkpoints alone do not ensure users actually check generated synthesis.
+AB  - In a short exploratory evaluation with 63 participants, usability ratings were favorable but trust and verification intentions varied. Mandatory checkpoints do not themselves establish that users perform oversight.
 N1  - Short interaction and self-reported intentions, not a controlled estimate of review accuracy or error prevention. Useful as a process warning, not validation of this review.
 KW  - science
 KW  - trust
 KW  - methods
 KW  - verification
 KW  - cognition
-AN  - arXiv:2609.22248
+AN  - arXiv:2609.22248v2
+N1  - Version: Original submission 5 September; revised 27 November 2026. November record follows v2, not a second study.
 ER  - 
 
 TY  - ELEC
@@ -880,12 +881,12 @@ AU  - Redox OS contributors
 DA  - 2026-09-03
 N1  - Date basis: GitHub file history: cited revision 03d6b8bc05bab7cf03490671cd3d23571214a720 committed 3 September 2026. This is a later document revision, not policy adoption.
 PY  - 2026
-UR  - https://github.com/redox-os/redox/blob/master/CONTRIBUTING.md
+UR  - https://raw.githubusercontent.com/redox-os/redox/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md
 AB  - Redox rejects LLM-generated contributions, including issues, merge requests and descriptions. Clearly labeled generated submissions are closed; attempts to circumvent the policy can result in a ban.
 N1  - Project governance evidence, not a causal study. Does not show that every AI-assisted activity is detectable or measure the rule's effects.
 KW  - engineering
 KW  - governance
-N1  - Version: Immutable inspected revision: https://github.com/redox-os/redox/blob/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md.
+N1  - Version: Historical policy revision 03d6b8b, 3 September 2026. The live repository now points to the Redox book; its current page was inaccessible in this check. Do not infer the immutable text is a newly adopted November policy.
 ER  - 
 
 TY  - ELEC
@@ -1109,6 +1110,7 @@ TY  - ELEC
 ID  - openainavierpaper2026
 TI  - Finite time blowup for Navier-Stokes
 AU  - OpenAI
+DA  - 2026-09-08
 PY  - 2026
 UR  - https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf
 AB  - The manuscript states a smooth forced flow with finite-time unbounded velocity and bounded kinetic energy, claiming the official breakdown alternatives.
@@ -1490,8 +1492,8 @@ TY  - ELEC
 ID  - gravitypolicy2026
 TI  - LLM Use and Clean-Room Policy
 AU  - Gravity Linux contributors
-DA  - 2026-09-15
-N1  - Date basis: Latest file-affecting commit d0bdd17839e9975a00d9201e842705acf2ca5a69 committed 15 September 2026 at 01:05:56 UTC, although authored 12 September. Citation uses committed revision date; policy adoption and deployment dates are not inferred.
+DA  - 2026-10-13
+N1  - Date basis: Latest file-affecting commit 2d7bbba836646caed9441ed998021b3f18c479da committed 13 October 2026 at 22:02:14 UTC clarifies commit-message requirements. Revision date, not inferred adoption/deployment date.
 PY  - 2026
 UR  - https://gravitylinux.org/policies/llm/
 AB  - Gravity permits and encourages responsible LLM use while requiring disclosure and demonstrable clean-room provenance. Exposure through an agent can taint the contributor; rewriting proprietary material through an LLM is prohibited.
@@ -1499,7 +1501,7 @@ N1  - Not unconditional acceptance. The project's safeguards and claimed effecti
 KW  - engineering
 KW  - governance
 KW  - quality
-N1  - Version: Initially imported in b1a74639fe8931640f7f8eecb99f8b77f257463a on 12 September; revised communication policy in d0bdd17839e9975a00d9201e842705acf2ca5a69, committed 15 September. The source text matches the cited live policy.
+N1  - Version: Current pinned source requires Assisted-By: LLM for assisted code, disclosure, human Developer Certificate of Origin sign-off and clean-room provenance. The permitted-use position is conditional, not unconditional acceptance; no legal-compliance finding is made. Live-domain filtering was reported by the human coauthor, not independently classified here.
 ER  - 
 
 TY  - ELEC
@@ -3628,27 +3630,31 @@ KW  - methods
 AN  - arXiv:2504.20612
 ER  - 
 
-TY  - ELEC
+TY  - CPAPER
 ID  - ref-712e3405f2
 TI  - The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers
-AU  - Hao-Ping (Hank) Lee
-AU  - Advait Sarkar
-AU  - Lev Tankelevitch
-AU  - Ian Drosos
-AU  - Sean Rintel
-AU  - Richard Banks
-AU  - Nicholas Wilson
-DA  - 2025-04-01
-N1  - Date basis: primary metadata
+AU  - Lee, Hao-Ping (Hank)
+AU  - Sarkar, Advait
+AU  - Tankelevitch, Lev
+AU  - Drosos, Ian
+AU  - Rintel, Sean
+AU  - Banks, Richard
+AU  - Wilson, Nicholas
+DA  - 2025-04
+N1  - Date basis: Microsoft Research publication page identifies CHI 2025, April 2025. Month precision retained: first-of-month page metadata is not evidence of an exact publication day; the author PDF's January creation date is not publication date.
 PY  - 2025
 UR  - https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers
-AB  - Supporting reference on methods, cognition, work, judgment, trust. Scope indicated by the primary-source title: The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers. Result-level appraisal is pending.
-N1  - Bibliographic identity checked; substantive findings have not been independently appraised for this release.
-KW  - methods
+AB  - Survey of 319 weekly GenAI users with 936 retained work examples associates greater task-specific AI confidence with less reported critical thinking and self-confidence with more. Describes verification, integration and stewardship as changing cognitive work.
+N1  - Self-report, selected examples and observational associations; not an objective skill test, randomized AI intervention or longitudinal measure of decline. Participants may conflate reduced effort with less critical thinking. English-speaking regular-user sample limits generalization; self-confidence need not equal expertise. Most authors are affiliated with Microsoft Research.
 KW  - cognition
-KW  - work
 KW  - judgment
 KW  - trust
+KW  - work
+KW  - learning
+KW  - verification
+KW  - methods
+DO  - 10.1145/3706598.3713778
+T2  - Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems
 ER  - 
 
 TY  - ELEC
@@ -4138,4 +4144,3422 @@ N1  - Bibliographic identity checked; substantive findings have not been indepen
 KW  - engineering
 KW  - productivity
 DO  - 10.1007/978-1-4842-4221-6
+ER  - 
+
+TY  - ELEC
+ID  - apachehttp21196182026
+TI  - CVE-2026-119618: mod_http2 heap corruption and RCE in assign_headers
+AU  - Apache HTTP Server Project
+DA  - 2026-11-11
+N1  - Date basis: Official 2.4.71 release and disclosure date; report dates are separately recorded.
+PY  - 2026
+UR  - https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-119618
+AB  - Confirms a critical HTTP/2 race with potential RCE, fixed in httpd 2.4.71. Credits Anthropic's OSS Scanner and Google Cloud researchers, reporting on 26 October and 3 November respectively.
+N1  - Discovery credit does not establish model identity, autonomous workflow, comparative speed or harms avoided. One flaw has multiple discoverers and publications. Version ranges are not counts of reachable or compromised servers.
+KW  - security
+KW  - engineering
+KW  - verification
+KW  - quality
+KW  - agents
+JO  - Apache HTTP Server security advisories
+ER  - 
+
+TY  - ELEC
+ID  - cve1196182026
+TI  - CVE-2026-119618: Apache HTTP Server: mod_http2: heap corruption and RCE in assign_headers
+AU  - Apache Software Foundation
+DA  - 2026-11-11
+N1  - Date basis: CVE datePublished 2026-11-11T14:54:08.155Z; inspected record dateUpdated 2026-11-12T09:30:48.936Z.
+PY  - 2026
+UR  - https://www.cve.org/CVERecord?id=CVE-2026-119618
+AB  - Published Apache-assigned record identifies CWE-362, affected httpd and standalone-module ranges, finder credits and report dates. CNA severity is textual critical, not a numeric CVSS score.
+N1  - Metadata and advisory validation, not independent reproduction or evidence of exploitation. Discovery UNKNOWN is not a verdict on AI involvement. ADP links and CNA assertions have different provenance; linked reporting does not become validated by inclusion.
+KW  - security
+KW  - engineering
+KW  - verification
+KW  - methods
+JO  - CVE Program / Apache CNA
+ER  - 
+
+TY  - ELEC
+ID  - wizapache2026
+TI  - Critical RCE Vulnerability in Apache HTTP Server: Everything You Need To Know
+AU  - Bar, Merav
+DA  - 2026-11-11
+N1  - Date basis: Original named byline and publication date.
+PY  - 2026
+UR  - https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability
+AB  - Reports version-based presence in 64% of observed cloud environments and public exposure in 51%, explicitly without configuration checks. Explains operational risk and mitigation.
+N1  - Vendor sample and denominator do not establish global website exposure, HTTP/2 reachability or compromise. Standalone-module table lists 2.0.24 as patched despite an affected range through 2.0.42; do not use it as remediation authority. No-exploit statement is dated, not a current universal fact.
+KW  - security
+KW  - engineering
+KW  - business
+KW  - methods
+KW  - verification
+JO  - Wiz Blog
+ER  - 
+
+TY  - ELEC
+ID  - redhatapache2026
+TI  - CVE-2026-119618: Red Hat product-security assessment
+AU  - Red Hat Product Security
+DA  - 2026-11-11
+N1  - Date basis: Associated public CVE disclosure date, not an independently displayed page-publication timestamp; evolving assessment inspected 12 November.
+PY  - 2026
+UR  - https://access.redhat.com/security/cve/cve-2026-119618
+AB  - Explains HTTP/2 preconditions and allocator-dependent risk. Rates RHEL 9/10 Important and RHEL 8 or earlier unaffected; supplies Red Hat's general CVSS 9.8 assessment.
+N1  - Product-specific builds and backports matter; general CVSS is not Apache's or NVD's score. Reports reliable public exploit research, but artifacts were not independently reproduced here. Does not establish in-the-wild exploitation or root-level control.
+KW  - security
+KW  - engineering
+KW  - methods
+KW  - verification
+KW  - quality
+JO  - Red Hat Customer Portal
+ER  - 
+
+TY  - ELEC
+ID  - modh2archive2026
+TI  - mod_http2: standalone repository archive notice
+AU  - Eissing, Stefan
+DA  - 2026-06-09
+N1  - Date basis: README archive-notice commit timestamp; latest release v2.0.42 published 29 May 2026.
+PY  - 2026
+UR  - https://github.com/icing/mod_h2/blob/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md
+AB  - Archives the standalone mirror while directing users to Apache's maintained module. Maintainer cites LLM-related pressure on time and mental resources.
+N1  - One maintainer's account, not a causal burnout study. Predates this CVE disclosure and cannot be attributed to it. Does not mean Apache's bundled module is abandoned or that AI's net security impact is negative.
+KW  - engineering
+KW  - security
+KW  - governance
+KW  - work
+JO  - GitHub / icing/mod_h2
+ER  - 
+
+TY  - ELEC
+ID  - calligerosasahi2026
+TI  - Progress Report: Linux 7.3
+AU  - Calligeros, James
+DA  - 2026-11-07
+N1  - Date basis: Original named byline and dateline.
+PY  - 2026
+UR  - https://asahilinux.org/2026/11/progress-report-7-3/
+AB  - Announces a transition toward strong copyleft, alleging unattributed reuse and LLM-assisted concealment of origins. Does not name Omarchy or identify offending commits.
+N1  - Participant allegations, not an independent forensic or legal finding. Announcement is not proof every repository has transitioned; does not establish AI productivity effects.
+KW  - engineering
+KW  - governance
+KW  - trust
+KW  - verification
+KW  - work
+JO  - Asahi Linux
+ER  - 
+
+TY  - ELEC
+ID  - dhhomarchym2026
+TI  - Introducing Omarchy M
+AU  - Hansson, David Heinemeier
+DA  - 2026-09-11
+N1  - Date basis: Original DHH byline and publication date; current page, not an archived launch snapshot.
+PY  - 2026
+UR  - https://omarchy.org/news/2026/09/introducing-omarchy-m/
+AB  - Frames Omarchy M as an Apple Silicon effort building on Asahi, presenting agent-assisted work and ambitious integration goals.
+N1  - Promotional participant account; goals and contributor claims are not independently tested hardware support or measured AI speedup. Current text may have changed since the displayed date.
+KW  - engineering
+KW  - agents
+KW  - governance
+KW  - productivity
+JO  - Omarchy News
+ER  - 
+
+TY  - ELEC
+ID  - dhhomarchy452026
+TI  - Omarchy 4.5 floats, speaks 50 languages, and runs on your Mac
+AU  - Hansson, David Heinemeier
+DA  - 2026-11-04
+N1  - Date basis: Official announcement date, distinct from GitHub/secondary release dates on 5 November.
+PY  - 2026
+UR  - https://omarchy.org/news/2026/11/omarchy-4-5/
+AB  - Announces Mac integration and a native installer, repeating the launch's Asahi framing and listing shipped features versus future hardware work.
+N1  - Release announcement is not an independent feature, security or provenance audit. Pull-request counts are not causal AI productivity estimates or evidence that downstream work replaces the upstream stack.
+KW  - engineering
+KW  - agents
+KW  - governance
+KW  - quality
+JO  - Omarchy News
+ER  - 
+
+TY  - ELEC
+ID  - prakashomarchy2026
+TI  - "First We Take Manhattan": DHH on Omarchy, AI, Asahi and Winning the Linux Desktop
+AU  - Prakash, Abhishek
+DA  - 2026-11-10
+N1  - Date basis: Original interview byline and publication date.
+PY  - 2026
+UR  - https://itsfoss.com/interview/dhh-asahi-omarchy-take/
+AB  - DHH defends reuse under open-source licenses, asserts compliance and says Asahi's no-AI policy blocks contributions back. Documents his response, not its independent validation.
+N1  - Interested interviewee; compliance, security comparisons and hypothetical upstreaming are claims, not audited findings. Interviewer framing is not proof of the unnamed targets in Asahi's announcement.
+KW  - engineering
+KW  - governance
+KW  - agents
+KW  - business
+KW  - trust
+JO  - It's FOSS
+ER  - 
+
+TY  - ELEC
+ID  - omarchymac2026
+TI  - Omarchy Mac: repository and installer provenance documentation
+AU  - Omacom contributors
+DA  - 2026-11-08
+N1  - Date basis: Pinned repository snapshot commit date; not project creation or release date.
+PY  - 2026
+UR  - https://github.com/omacom/omarchy-mac/tree/667500c5eefab78424af66350f5ea7bf40fdede6
+AB  - README acknowledges the Asahi Alarm base and migration to the newer installer. Related installer documentation separates its own MIT code from externally licensed dependencies and pins upstream inputs.
+N1  - Selected documentation, license and lock fields only; not complete source comparison, binary audit, license-compliance certification or proof of clean-room development. Legacy script repository and native installer are different artifacts.
+KW  - engineering
+KW  - governance
+KW  - verification
+KW  - quality
+JO  - GitHub / Omacom
+ER  - 
+
+TY  - ELEC
+ID  - asahicopyright2021
+TI  - Copyright & Reverse Engineering
+AU  - Asahi Linux contributors
+DA  - 2021-01-05
+N1  - Date basis: Source front matter declares 2021-01-05T20:00:00+09:00; inspected revision includes later changes through 19 July 2026.
+PY  - 2021
+UR  - https://asahilinux.org/copyright/
+AB  - Specifies Git authorship, co-development credit, DCO sign-off and provenance controls. Licensing guidance still favors permissive terms on the inspected page, unlike the newer announcement.
+N1  - Living policy with older publication date, not evidence that its current revision existed in 2021. Its legal rationale is project policy, not a court ruling; page does not establish completion or authorization of relicensing.
+KW  - engineering
+KW  - governance
+KW  - verification
+KW  - trust
+JO  - Asahi Linux
+ER  - 
+
+TY  - ELEC
+ID  - m1n1license2026
+TI  - m1n1: relicence under the GNU General Public License v2
+AU  - Calligeros, James
+AU  - Asahi Linux contributors
+DA  - 2026-10-02
+N1  - Date basis: Exact license-change commit timestamp; predates the November progress report.
+PY  - 2026
+UR  - https://github.com/AsahiLinux/m1n1/commit/ce2b8a43cea4220b602af1005dc9dbfc59c9624e
+AB  - Changes m1n1's MIT license file to GPLv2; accompanying README specifies version 2 or later. Provides concrete chronology and license text, not a project-wide transition audit.
+N1  - Does not prove all contributor permissions or compliance by downstream projects. GNU endpoints timed out; GPLv2 text was read in the project's license file, particularly sections 0-3 on scope, modification, aggregation and source provision.
+KW  - engineering
+KW  - governance
+KW  - verification
+JO  - GitHub / Asahi Linux
+ER  - 
+
+TY  - ELEC
+ID  - mitlicense
+TI  - The MIT License
+AU  - Open Source Initiative
+N1  - Date basis: Undated canonical license text; access date is not a publication date.
+UR  - https://opensource.org/license/mit
+AB  - Permits broad reuse, modification and sale subject to retaining copyright and permission notices in copies or substantial portions.
+N1  - License terms are not a compliance finding about particular code or a resolution of AI training, output ownership or fair-use disputes. Notice retention and social credit are not identical.
+KW  - engineering
+KW  - governance
+JO  - Open Source Initiative
+ER  - 
+
+TY  - ELEC
+ID  - provenomarchyfunding2026
+TI  - Omarchy gains $18.5M in backing, fresh converts - and fierce critics
+AU  - Proven, Liam
+DA  - 2026-09-17
+N1  - Date basis: Original named byline and publication timestamp.
+PY  - 2026
+UR  - https://www.theregister.com/software/2026/09/17/omarchy-gains-185m-in-backing-fresh-converts-and-fierce-critics/5296780
+AB  - Reports approximately $18.5 million in announced backing, including multiyear commitments and AI tokens. Supplies dated funding context, not audited cash receipts.
+N1  - Interested foundation's reported totals, not independently audited finances or money attributable to particular upstream work. Current patron lists and interview figures refer to different dates; sums must not be silently combined. Political commentary is not adopted here.
+KW  - engineering
+KW  - governance
+KW  - business
+KW  - cost
+KW  - work
+JO  - The Register
+ER  - 
+
+TY  - ELEC
+ID  - yildirimassessment2026
+TI  - Universities Are Giving Up on Trying to Detect AI Cheating
+AU  - Yildirim, Ece
+DA  - 2026-11-11
+N1  - Date basis: Visible original byline and publication timestamp.
+PY  - 2026
+UR  - https://gizmodo.com/universities-are-giving-up-on-trying-to-detect-ai-cheating-2000838311
+AB  - Reports English assessment reform debates.
+N1  - Use the linked primary material for substantive claims.
+KW  - learning
+KW  - verification
+KW  - governance
+KW  - judgment
+JO  - Gizmodo
+ER  - 
+
+TY  - ELEC
+ID  - ofsassessment2026
+TI  - Making AI work for students: reflections on institutional practice
+AU  - Office for Students
+AU  - Advance HE
+DA  - 2026-11-11
+N1  - Date basis: Primary publication record and dated report cover.
+PY  - 2026
+UR  - https://www.officeforstudents.org.uk/publications/making-ai-work-for-students-reflections-on-institutional-practice/
+AB  - Examines assessment validity, AI literacy and institutional practice. Supports both secure assessment and carefully designed AI-permitted work, while documenting accessibility benefits and principled non-use.
+N1  - Self-selecting participants, not representative prevalence or causal learning evidence. Mainly English regulatory context with broader UK participation. Recommendations and reported experiences are not demonstrated policy effects; detector scores do not establish misconduct.
+KW  - learning
+KW  - verification
+KW  - governance
+KW  - diversity
+KW  - judgment
+KW  - work
+KW  - trust
+JO  - Office for Students and Advance HE
+ER  - 
+
+TY  - JOUR
+ID  - vlasselaerdetectors2026
+TI  - Who wrote this? Evaluating the reliability of AI detection tools in higher education
+AU  - Van Vlasselaer, Marijke
+AU  - Van Droogenbroeck, Filip
+AU  - Spruyt, Bram
+DA  - 2026-06-29
+N1  - Date basis: Original publisher date; related model-label correction published 6 October.
+PY  - 2026
+UR  - https://link.springer.com/article/10.1007/s40979-026-00226-w
+AB  - Compares four detectors on 160 documents with known provenance. Pangram performs better in this benchmark; false positives are rare in the controlled human subset. Real-thesis flags lack ground truth.
+N1  - Small time-specific corpus and one humanisation strategy; thresholds and strict/inclusive scoring affect accuracy. Detector-estimated text fractions are not misconduct probabilities. Applying a detector to 1,163 unlabeled theses does not establish AI-use prevalence or individual guilt. Corrected model identity must be used.
+KW  - learning
+KW  - verification
+KW  - methods
+KW  - trust
+KW  - governance
+DO  - 10.1007/s40979-026-00226-w
+JO  - International Journal for Educational Integrity
+ER  - 
+
+TY  - ELEC
+ID  - vlasselaercorrection2026
+TI  - Correction: Who wrote this? Evaluating the reliability of AI detection tools in higher education
+AU  - Van Vlasselaer, Marijke
+AU  - Van Droogenbroeck, Filip
+AU  - Spruyt, Bram
+DA  - 2026-10-06
+N1  - Date basis: Publisher correction date, not the original study's publication date.
+PY  - 2026
+UR  - https://link.springer.com/article/10.1007/s40979-026-00236-8
+AB  - Clarifies that fully generated texts used ChatGPT Deep Research mode, powered by an o3-based model, rather than the interface's GPT-4o label. Hybrid categories are unchanged.
+N1  - Correction to the same study, not replication or a new detector experiment. Authors state that analyses and conclusions are unchanged.
+KW  - verification
+KW  - methods
+KW  - learning
+DO  - 10.1007/s40979-026-00236-8
+JO  - International Journal for Educational Integrity
+ER  - 
+
+TY  - JOUR
+ID  - perkinsdetectors2024
+TI  - Simple techniques to bypass GenAI text detectors: implications for inclusive education
+AU  - Perkins, Mike
+AU  - Roe, Jasper
+AU  - Vu, Binh H.
+AU  - Postma, Darius
+AU  - Hickerson, Don
+AU  - McGaughran, James
+AU  - Khuat, Huy Q.
+DA  - 2024-09-09
+N1  - Date basis: Publisher original online date; older evidence followed from the November report.
+PY  - 2024
+UR  - https://link.springer.com/article/10.1186/s41239-024-00487-w
+AB  - Tests detector robustness to modified generated writing and identifies accuracy and fairness concerns. Released data permit scrutiny of this historical benchmark.
+N1  - Short constrained samples and older generators/detectors, not a test of November 2026 systems. Abstract/body detector counts differ; no universal rate adopted here. Evasion resistance, false accusations and actual misconduct are distinct outcomes; neither detector tests nor transformations were rerun.
+KW  - learning
+KW  - verification
+KW  - methods
+KW  - diversity
+KW  - governance
+DO  - 10.1186/s41239-024-00487-w
+JO  - International Journal of Educational Technology in Higher Education
+ER  - 
+
+TY  - ELEC
+ID  - csmenteens2026
+TI  - ChatGPT for Teens
+AU  - Common Sense Media Youth AI Safety Institute
+DA  - 2026-10-07
+N1  - Date basis: Displayed assessment update date; testing occurred July-September 2026.
+PY  - 2026
+UR  - https://institute.commonsensemedia.org/risk-assessments/chatgpt-teens
+AB  - Tests teen-account safeguards and homework behavior before and after a product change. Finds that tutoring-oriented defaults do not reliably prevent completion of submitted assignments.
+N1  - Product snapshots and selected prompts/accounts, not a student learning experiment or population harm rate. Overall risk rating is an evaluator judgment, not a diagnosis. Feature availability and configurations can change. Industry/philanthropic funding and asserted editorial independence are disclosed.
+KW  - learning
+KW  - governance
+KW  - trust
+KW  - verification
+KW  - methods
+JO  - Common Sense Media Youth AI Safety Institute
+ER  - 
+
+TY  - ELEC
+ID  - csmsearch2026
+TI  - Google Search: AI Overview & AI Mode
+AU  - Common Sense Media Youth AI Safety Institute
+DA  - 2026-07-14
+N1  - Date basis: Displayed assessment update date; test window May-July 2026.
+PY  - 2026
+UR  - https://institute.commonsensemedia.org/risk-assessments/google-search
+AB  - Reports assignment completion on its 180-item homework battery, illustrating how readily available search assistance can bypass an assessment's intended process.
+N1  - Completion is not correctness, improved learning or observed cheating. A selected product/account/prompt snapshot cannot establish a universal success rate. AI Mode and AI Overview differ; safety ratings use normative evaluator criteria. No independent replication or current configuration audit here.
+KW  - learning
+KW  - trust
+KW  - verification
+KW  - governance
+KW  - methods
+JO  - Common Sense Media Youth AI Safety Institute
+ER  - 
+
+TY  - ELEC
+ID  - nycschools2026
+TI  - Mayor Mamdani and Chancellor Samuels Put Students First with Nation's Broadest Generative AI Moratorium in Schools
+AU  - NYC Mayor's Office
+DA  - 2026-09-02
+N1  - Date basis: Official dated policy announcement.
+PY  - 2026
+UR  - https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat
+AB  - Announces a one-year moratorium on student-facing generative AI for younger grades, with limited high-school pilots and AI-literacy instruction.
+N1  - Policy and stated rationale, not measured educational benefit or proof of harm. Grade, user and pilot scope matter; not a ban on every school use of AI. Implementation and effectiveness not independently audited.
+KW  - learning
+KW  - governance
+KW  - work
+KW  - diversity
+JO  - City of New York
+ER  - 
+
+TY  - ELEC
+ID  - norwayschools2026
+TI  - Kunstig intelligens skal i all hovedsak ikke brukes i barneskolen
+AU  - Norwegian Prime Minister's Office
+AU  - Norwegian Ministry of Education and Research
+DA  - 2026-06-19
+N1  - Date basis: Official press-release dateline.
+PY  - 2026
+UR  - https://www.regjeringen.no/no/aktuelt/kunstig-intelligens-skal-i-all-hovedsak-ikke-brukes-i-barneskolen/id3166807/
+AB  - Announces age-tiered national recommendations limiting younger pupils' AI access, allowing cautious later use and preserving accommodations for learners who need AI-based tools.
+N1  - Recommendations, not evidence of a universal statutory prohibition. Educational rationale is not a causal evaluation; announcement does not establish implementation or learning effects. School-age policy should not be extrapolated to university or workplace settings.
+KW  - learning
+KW  - governance
+KW  - diversity
+KW  - work
+JO  - Government of Norway
+ER  - 
+
+TY  - JOUR
+ID  - wilestemporary2026
+TI  - Generative AI and the temporary upskilling of knowledge workers
+AU  - Wiles, Emma
+AU  - Krayer, Lisa
+AU  - Abbadi, Mohamed
+AU  - Awasthi, Urvi
+AU  - Kennedy, Ryan
+AU  - Mishkin, Pamela
+AU  - Sack, Daniel
+AU  - Candelon, Francois
+DA  - 2026-10-26
+N1  - Date basis: Final publisher online date, not discovery date or earlier author version.
+PY  - 2026
+UR  - https://www.nature.com/articles/s41562-026-02566-6
+AB  - Final abstract reports 487 consultants benefiting on unfamiliar data-science tasks, without matching expert performance or showing better unaided technical knowledge afterward.
+N1  - Assisted performance is not durable learning; a null knowledge result is not proof of harm or zero effect. Final full text is subscription-limited. Earlier author PDF says 573 participants, so its sample and methods must not be silently substituted for the final article. BCG/OpenAI affiliations disclosed.
+KW  - learning
+KW  - productivity
+KW  - work
+KW  - cognition
+KW  - methods
+DO  - 10.1038/s41562-026-02566-6
+JO  - Nature Human Behaviour
+ER  - 
+
+TY  - JOUR
+ID  - wuautodna2026
+TI  - An AI-native experimental laboratory for autonomous biomolecular operations
+AU  - Wu, Mingyu
+AU  - Wang, Zhaoguo
+AU  - Wang, Jiabin
+AU  - Dong, Zhiyuan
+AU  - Yang, Jingkai
+AU  - Li, Qingting
+AU  - Huang, Tianyu
+AU  - Zhang, Chi
+AU  - Song, Ping
+AU  - Zhao, Lei
+AU  - Li, Mingqiang
+AU  - Zuo, Xiaolei
+AU  - Wang, Fei
+AU  - Fan, Chunhai
+AU  - Chen, Haibo
+DA  - 2026-11-04
+N1  - Date basis: Publisher final online publication metadata.
+PY  - 2026
+UR  - https://www.nature.com/articles/s41586-026-11228-6
+AB  - AutoDNA reports orchestrating physical biomolecular workflows across instruments, with representative synthesis, sequencing and DNA-storage demonstrations. Extends assistance beyond text generation.
+N1  - Integrated engineered system, not a model independently running arbitrary science. Hardware maintenance remains human; throughput is not total scientific labor saved or novel discovery. Public abstract and metadata inspected, not subscription full methods or independent experiments.
+KW  - science
+KW  - agents
+KW  - productivity
+KW  - verification
+KW  - methods
+DO  - 10.1038/s41586-026-11228-6
+JO  - Nature
+ER  - 
+
+TY  - JOUR
+ID  - machadonovelty2026
+TI  - Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals
+AU  - Machado, Diogo
+DA  - 2026-08-27
+N1  - Date basis: Online publication date; October issue and November news coverage are later dissemination.
+PY  - 2026
+UR  - https://link.springer.com/article/10.1007/s11192-026-05792-x
+AB  - Compares model rankings with funding decisions for 139 Austrian proposals. Human-rated novelty is associated with proposals humans funded but GPT-4o did not select.
+N1  - Small single-funder/year sample and one model/prompt design. Model did not receive the human rubric explicitly; human judgments are not objective novelty ground truth. No observed AI allocation of actual grants, no causal mechanism identified, and no proof that all models penalize innovation.
+KW  - science
+KW  - judgment
+KW  - diversity
+KW  - governance
+KW  - methods
+DO  - 10.1007/s11192-026-05792-x
+JO  - Scientometrics
+ER  - 
+
+TY  - JOUR
+ID  - adarkwahwellbeing2026
+TI  - Storying digital well-being and quality of life in Ghanaian adult learners' use of generative AI
+AU  - Adarkwah, Michael Agyemang
+AU  - Kayi, Esinam Afi
+AU  - Oduro, Frederick
+AU  - Osei-Tutu, Araba Ayiaba Ziekpor
+DA  - 2026-11-06
+N1  - Date basis: Publisher online date and author metadata.
+PY  - 2026
+UR  - https://www.nature.com/articles/s41598-026-78289-5
+AB  - Studies 212 adult learners and six qualitative participants in Ghana. Reports perceived benefits alongside concerns about authenticity, well-being and physical discomfort.
+N1  - Not randomized AI exposure or measured learning gains. Qualitative participants were selected partly for low well-being scores; narratives do not estimate prevalence. One university and self-report measures limit generalization. Reverse-coded physical items and different scale ranges require care; no clinical causal claim.
+KW  - learning
+KW  - cognition
+KW  - diversity
+KW  - work
+KW  - trust
+KW  - methods
+DO  - 10.1038/s41598-026-78289-5
+JO  - Scientific Reports
+ER  - 
+
+TY  - ELEC
+ID  - barwickshared2026
+TI  - AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains
+AU  - Barwick, Panle Jia
+AU  - Fang, Lu
+AU  - Liu, Jinhan
+AU  - Xu, Huilan
+AU  - Yuan, Zhe
+DA  - 2026-11
+N1  - Date basis: Primary indexed NBER issue month; no exact day established.
+PY  - 2026
+UR  - https://www.nber.org/papers/w36003
+AB  - Studies embedded AI on a Chinese e-commerce platform, linking adoption to operations and sales. Reports substantial sales gains among small firms rather than only task-level performance.
+N1  - One platform and selected small sellers; sales are not profit, welfare or aggregate productivity. Identification assumptions need full-text scrutiny. Primary landing page and abstract inspected in local Chrome; full paper not obtained. Estimates remain attributed to the working paper.
+KW  - business
+KW  - productivity
+KW  - work
+KW  - diversity
+KW  - methods
+DO  - 10.3386/w36003
+JO  - NBER Working Paper Series
+ER  - 
+
+TY  - ELEC
+ID  - balepurunderstanding2026
+TI  - (Im)Paired Programming: Coding Agents Improve Productivity but Harm Understanding
+AU  - Balepur, Nishant
+AU  - Baumler, Connor
+AU  - Chen, Valerie
+AU  - Choi, Eunsol
+AU  - Rudinger, Rachel
+AU  - Boyd-Graber, Jordan Lee
+DA  - 2026-07-29
+N1  - Date basis: arXiv v1 history; marked in-progress preprint, not a new November experiment.
+PY  - 2026
+UR  - https://arxiv.org/abs/2607.26375
+AB  - Compares 54 students using an editing agent or chatbot. Better initial task completion coexists with weaker code comprehension; subsequent extension outcomes need adjustment-sensitive interpretation.
+N1  - Students, short web tasks and a constrained interface. Comparison is agent versus chatbot, not AI versus none. Raw extension performance is not uniformly worse; adjustment for initial accuracy changes interpretation and is not a separate randomized effect. Some scoring/questions use LLMs with human checks; no long-run skill-loss test.
+KW  - engineering
+KW  - learning
+KW  - cognition
+KW  - productivity
+KW  - verification
+KW  - methods
+DO  - 10.48550/arXiv.2607.26375
+JO  - arXiv
+AN  - arXiv:2607.26375v1
+ER  - 
+
+TY  - ELEC
+ID  - hucostskills2026
+TI  - Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents
+AU  - Hu, Yiran
+AU  - Jiang, Nan
+AU  - Liang, Shanchao
+AU  - Dey, Anik
+AU  - Wu, Yi
+AU  - Tan, Lin
+DA  - 2026-09-25
+N1  - Date basis: First submission; inspected version v3 revised 12 October 2026.
+PY  - 2026
+UR  - https://arxiv.org/abs/2609.30725
+AB  - Finds redundant retrieval, script generation and testing in agent trajectories. Developer-designed guidance can reduce inference costs, while structured retrieval can add overhead.
+N1  - Selected agents and benchmark tasks; costs exclude execution time and hardware. Maximum savings are not typical organizational ROI. Repetition and uncertainty differ across interventions; passing tests may miss regressions. Developer-designed skills are not proven universally superior to learned guidance.
+KW  - engineering
+KW  - agents
+KW  - cost
+KW  - productivity
+KW  - methods
+KW  - business
+DO  - 10.48550/arXiv.2609.30725
+JO  - arXiv
+AN  - arXiv:2609.30725v3
+ER  - 
+
+TY  - ELEC
+ID  - jabarianvoice2025
+TI  - Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews
+AU  - Jabarian, Brian
+AU  - Henkel, Luca
+DA  - 2025-08-18
+N1  - Date basis: First SSRN posting; author-hosted PDF inspected is dated 10 September 2026, and SSRN records a 11 September revision.
+PY  - 2025
+UR  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5395709
+AB  - Randomizes interviewing mode in high-volume recruitment while humans retain hiring decisions. Reports higher offer and job-start rates with AI interviews; offer effect is about one percentage point, or 12% relative.
+N1  - One recruitment setting and entry-level customer-service jobs, not engineering hiring. Interview collection is automated, not final decisions. Conditional-hire outcomes involve selection; productivity observed only for a subset. Does not establish universal fairness or applicant acceptance. Funding and a later unpaid partner-firm role are disclosed.
+KW  - work
+KW  - business
+KW  - productivity
+KW  - judgment
+KW  - diversity
+KW  - methods
+JO  - SSRN
+ER  - 
+
+TY  - ELEC
+ID  - wangfeedback2026
+TI  - Human-AI Collaboration in Science at Scale: A Global Large-scale Randomized Field Experiment
+AU  - Wang, Binglu
+AU  - Liang, Weixin
+AU  - Xue, Jiahui
+AU  - Zhang, Yuhui
+AU  - Cao, Hancheng
+AU  - Wang, Dashun
+AU  - Yin, Yian
+DA  - 2026-05-22
+N1  - Date basis: arXiv first posting; intervention used 2024 preprints and feedback delivery.
+PY  - 2026
+UR  - https://arxiv.org/abs/2605.24180
+AB  - Randomizes feedback delivery across roughly 31,000 preprints. Reports a small absolute increase in subsequent revision activity, with a larger relative effect against a low baseline.
+N1  - Revisions are not validated improvements or discoveries. Delivery/contact effects and feedback content are not fully separated; longer-run AI adoption uses an imperfect detector. 2024 intervention does not evaluate current frontier agents. Subgroup significance alone does not establish differences between subgroup effects; appendix and data not rerun.
+KW  - science
+KW  - diversity
+KW  - productivity
+KW  - verification
+KW  - methods
+DO  - 10.48550/arXiv.2605.24180
+JO  - arXiv
+AN  - arXiv:2605.24180v1
+ER  - 
+
+TY  - ELEC
+ID  - gallupproductivity2026
+TI  - AI and Workplace Productivity: What Leaders Need to Know
+AU  - Gallup
+DA  - 2026-07-27
+N1  - Date basis: Original date; page explicitly updated 10 November 2026. Underlying survey periods remain earlier, not November observations.
+PY  - 2026
+UR  - https://www.gallup.com/workplace/713063/ai-workplace-productivity.aspx
+AB  - Synthesizes perceived productivity benefits and associations with use breadth, role, managerial support and integration. Useful for comparing subjective assessments with telemetry and outcomes.
+N1  - Self-report associations, not measured output or causal benefits of greater usage. Positive experiences can drive adoption. Different denominators and survey periods must remain separate; updated page is not a new independent survey. Commercial advisory interests and incomplete methods on the synthesis page warrant care.
+KW  - work
+KW  - productivity
+KW  - business
+KW  - trust
+KW  - methods
+JO  - Gallup
+ER  - 
+
+TY  - ELEC
+ID  - andrewscpython2026
+TI  - Formalizing CPython: A Lean Model of CPython 3.15.2
+AU  - Andrews, David
+AU  - Zhang, Chao
+DA  - 2026-11-10
+N1  - Date basis: Page byline/date; title follows the authors' supplied citation.
+PY  - 2026
+UR  - https://broyojo.com/python-formalization/
+AB  - Reports partial Lean modeling of CPython, differential testing and proof review, with hundreds of candidate bug records. Highlights valid proofs whose models omit relevant behavior.
+N1  - About 14% coverage, not verification of all Python. Agent review is not independent human validation; differential tests do not prove model equivalence. Bug records are not all novel accepted upstream defects or security vulnerabilities. No independent build or reproduction here; counts are mutable.
+KW  - engineering
+KW  - verification
+KW  - mathematics
+KW  - quality
+KW  - agents
+KW  - methods
+KW  - science
+JO  - David Andrews and Chao Zhang
+ER  - 
+
+TY  - ELEC
+ID  - cranmerjulia2026
+TI  - Formalizing Julia in Lean (and finding 400+ bugs in Base)
+AU  - Cranmer, Miles
+DA  - 2026-10-25
+N1  - Date basis: Original forum post timestamp; later discussion is not the initial publication date.
+PY  - 2026
+UR  - https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243
+AB  - Describes AI-assisted Julia modeling, reproducer checks and manual triage. Explicitly reports formally valid but vacuous proofs and separates candidate findings from filed issues.
+N1  - Partial coverage and model-level guarantees, not verification of the complete runtime. Reported bugs include edge cases and possible intended behavior. Author review and released reproducers are useful safeguards, not independent replication of all findings.
+KW  - engineering
+KW  - verification
+KW  - mathematics
+KW  - quality
+KW  - agents
+KW  - science
+JO  - Julia Discourse
+ER  - 
+
+TY  - ELEC
+ID  - koskaptx2026
+TI  - Formalizing PTX in Lean to Prove GPU Kernel Correctness
+AU  - Koska, Luk
+AU  - Koska, Tom
+AU  - Koska, Ben
+DA  - 2026-11-03
+N1  - Date basis: arXiv v1 submission history. arXiv lists its DOI as pending registration, so no DOI is asserted here.
+PY  - 2026
+UR  - https://arxiv.org/abs/2611.04447
+AB  - Presents a Lean model for selected GPU-kernel behavior and LLM-assisted correctness proofs. Offers a potential assurance complement to AI-generated kernels.
+N1  - Simple hand-written kernels, limited instructions and partial correctness, not termination. Real-number arithmetic omits floating-point error. Undefined-behavior freedom, compiler and hardware conformity are assumed; concurrent multi-GPU execution is not covered. No measured productivity gain or independent proof rebuild here.
+KW  - engineering
+KW  - verification
+KW  - mathematics
+KW  - ai-rd
+KW  - methods
+KW  - science
+JO  - arXiv
+AN  - arXiv:2611.04447v1
+ER  - 
+
+TY  - ELEC
+ID  - glaznerengineer2026
+TI  - On Being an Engineer in 2026
+AU  - Glazner, Shahar
+DA  - 2026-11-08
+N1  - Date basis: Visible byline/date and article:published_time metadata.
+PY  - 2026
+UR  - https://shahar.blog/2026/11/08/on-being-an-engineer-in-2026/
+AB  - Argues that problem framing, tacit experience and responsibility for long-term consequences remain sources of engineering value under agent delegation.
+N1  - No measured distribution of engineer performance. The contradiction argument assumes comparable access and persistent outcome differences; it does not prove a permanent human advantage. Tacit knowledge and consciousness analogies are not empirical capability tests.
+KW  - engineering
+KW  - work
+KW  - judgment
+KW  - learning
+KW  - cognition
+JO  - Shahar Glazner
+ER  - 
+
+TY  - ELEC
+ID  - mollickjagged2026
+TI  - Fable 5.2 and Jagged AGI
+AU  - Mollick, Ethan
+DA  - 2026-11-09
+N1  - Date basis: Original post date and byline.
+PY  - 2026
+UR  - https://www.oneusefulthing.org/p/fable-52-and-jagged-agi
+AB  - Presents selected cross-domain agent demonstrations with substantial human steering. Describes impressive generation alongside failures of self-evaluation and excessive procedural growth.
+N1  - Selected demonstrations, no representative expert benchmark. AGI is the author's restricted definition, not a validated threshold. Business experiment stopped before operation; research results not fully human-checked or genuinely preregistered. Unmetered early access prevents reading these as ordinary cost-effectiveness evidence.
+KW  - judgment
+KW  - science
+KW  - business
+KW  - engineering
+KW  - agents
+KW  - verification
+JO  - One Useful Thing
+ER  - 
+
+TY  - ELEC
+ID  - vaughanalpine2026
+TI  - Alpine Linux and OpenSSH patch flaw that's as bad as it can get
+AU  - Vaughan-Nichols, Steven
+DA  - 2026-11-06
+N1  - Date basis: Visible 6 November 7 pm ET date, consistent with offset HTML metadata; UTC metadata rolls into 7 November.
+PY  - 2026
+UR  - https://www.zdnet.com/tech/alpine-linux-openssh-patch-flaw/
+AB  - Reports the Alpine/OpenSSH authentication issue and links project remediation guidance and the discoverer's account.
+N1  - Secondary account of the same flaw, not another discovery. Affected conditions matter; not every Alpine container or Linux server is exposed. AI contribution is assessed through the discoverer and project statements, not inferred from severity.
+KW  - security
+KW  - engineering
+KW  - verification
+KW  - quality
+JO  - ZDNET
+ER  - 
+
+TY  - ELEC
+ID  - alpineauth2026
+TI  - Security advisory: openssh-server password authentication bypass
+AU  - Alpine Linux
+DA  - 2026-11-05
+N1  - Date basis: Project advisory date.
+PY  - 2026
+UR  - https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/
+AB  - Confirms a configuration-dependent authentication bypass and supplies affected conditions and fixed packages. Emphasizes that an installed update does not replace a running daemon.
+N1  - Confirms vulnerability and remediation, not an AI productivity effect or population compromise count. Does not independently isolate AI's contribution to discovery. No affected deployment audited here.
+KW  - security
+KW  - engineering
+KW  - verification
+KW  - quality
+JO  - Alpine Linux
+ER  - 
+
+TY  - ELEC
+ID  - openssh106p22026
+TI  - OpenSSH 10.6p2 release notes
+AU  - OpenSSH Project
+DA  - 2026-11-05
+N1  - Date basis: Version-specific primary release document.
+PY  - 2026
+UR  - https://www.openssh.org/txt/release-10.6p2
+AB  - Documents the workaround and welcomes AI-assisted security reports with human triage. Maintainers describe faster release cadence in response to overlapping discoveries and adversarial risk.
+N1  - Maintainer observations, not controlled discovery-rate or harm estimates. Many reports lack realistic security impact; independent rediscovery does not establish who exploited a flaw. Release cadence is not proof that all deployments patched.
+KW  - security
+KW  - engineering
+KW  - governance
+KW  - verification
+KW  - quality
+JO  - OpenSSH
+ER  - 
+
+TY  - ELEC
+ID  - kultekinssh2026
+TI  - *sshole
+AU  - Kültekin, Özgün
+DA  - 2026-11
+N1  - Date basis: Account's November 2026 discovery timeline and dated project credit; exact page publication day not established.
+PY  - 2026
+UR  - https://sshhole.com/
+AB  - Attributes discovery to agent-assisted testing across component and configuration combinations, illustrating cross-system assurance gaps.
+N1  - Discoverer's account, not a no-AI counterfactual or independent cost comparison. Historical and configuration details are not all audited here. No exploit execution; discovery speed and downstream harm cannot be quantified from this account.
+KW  - security
+KW  - engineering
+KW  - agents
+KW  - verification
+JO  - Özgün Kültekin / Wakefield
+ER  - 
+
+TY  - ELEC
+ID  - chaudhurialphaproofcode2026
+TI  - AlphaProof Code: Verifying Signal's Security at the Machine-Code Level
+AU  - Chaudhuri, Swarat
+AU  - Ferraiuolo, Andrew
+AU  - Kovsharov, Anton
+AU  - Chajed, Tej
+AU  - Schlesinger, Sam
+AU  - Seth, Karn
+AU  - Katz, Jonathan
+AU  - Sutton, Charles
+AU  - Kohli, Pushmeet
+DA  - 2026-11-10
+N1  - Date basis: Dated primary technical-paper cover, consistent with the announcement.
+PY  - 2026
+UR  - https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+AB  - Reports machine-checked proofs for specified properties of a libsignal AArch64 build, with human-approved specifications and agent-generated proofs. Shows a route to deeper assurance rather than merely producing code faster.
+N1  - Not verification of the complete Signal apps. Trusted specifications, semantics and primitive contracts remain; group messaging and multi-device state are excluded. Computational guarantees are classical, with restrictive games and bounds that become vacuous at scale. No independent artifact rebuild or cost-effectiveness replication here.
+KW  - engineering
+KW  - mathematics
+KW  - security
+KW  - verification
+KW  - agents
+KW  - judgment
+KW  - science
+JO  - Google DeepMind
+ER  - 
+
+TY  - ELEC
+ID  - kohlicode2026
+TI  - Introducing AlphaProof Code: a breakthrough in verifying complex software at depth
+AU  - Kohli, Pushmeet
+AU  - Chaudhuri, Swarat
+DA  - 2026-11-10
+N1  - Date basis: Article heading, date and named byline.
+PY  - 2026
+UR  - https://deepmind.google/blog/introducing-alphaproof-code/
+AB  - Announces AI-assisted verification of Signal protocol implementation properties and links the technical paper and public artifacts.
+N1  - Company account of the same demonstration, not independent confirmation. Broad assurance and time-saving language must be read against the paper's scope and assumptions; historical comparisons are not a matched productivity experiment.
+KW  - engineering
+KW  - security
+KW  - verification
+KW  - mathematics
+KW  - agents
+KW  - science
+JO  - Google DeepMind Blog
+ER  - 
+
+TY  - ELEC
+ID  - merzfragile2026
+TI  - AI usage generates a fragile codebase
+AU  - Merz, Evan X.
+DA  - 2026-11-07
+N1  - Date basis: Visible publication date and author on the original page.
+PY  - 2026
+UR  - https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/
+AB  - Describes shallow tests, unnecessary complexity, reduced code understanding and review overload as mechanisms of codebase fragility.
+N1  - No released incident series, comparison group or causal identification. Layoff explanation is explicitly speculation; workplace adoption expectations are personal testimony, not verified company policy. Categorical claims about incidents and user experience exceed the evidence supplied.
+KW  - engineering
+KW  - quality
+KW  - learning
+KW  - work
+KW  - verification
+JO  - Evan X. Merz
+ER  - 
+
+TY  - ELEC
+ID  - stolovitzusage2026
+TI  - How I use AI (Oct 2026)
+AU  - Stolovitz, Ben
+DA  - 2026-10-31
+N1  - Date basis: Footer publication date; last modified 1 November 2026.
+PY  - 2026
+UR  - https://ben.stolovitz.com/posts/how-use-ai-oct-2026/
+AB  - Reports valuable agent-assisted prototyping and newly feasible personal projects, alongside architecture failures, manual simplification and fatigue from supervising parallel agents.
+N1  - One practitioner's account; role changed from production engineering to research prototyping. Linked code artifacts do not establish net time savings or maintained quality. Broad claims that coding is solved, and mathematical breakthrough shorthand, are not adopted as findings.
+KW  - engineering
+KW  - productivity
+KW  - quality
+KW  - work
+KW  - cognition
+KW  - judgment
+KW  - cost
+KW  - business
+JO  - Ben Stolovitz
+ER  - 
+
+TY  - ELEC
+ID  - metrrdassessment2026
+TI  - Independent Assessment of AI R&D Acceleration at Anthropic in October 2026
+AU  - Cunningham, Tom
+AU  - Rush, Nate
+AU  - Whitfill, Parker
+AU  - Wijk, Hjalmar
+DA  - 2026-11-05
+N1  - Date basis: Named contributors and public report date; assessment period is not publication date.
+PY  - 2026
+UR  - https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/
+AB  - Estimates 1.9x acceleration in an internal capability-index trend (95% interval 1.5-2.8x). Attribution to AI is a separate, uncertain judgment; staff report large assistance effects.
+N1  - One lab; benchmark trend is not researcher productivity or causal AI uplift. Most informative evidence was redacted. Baseline and link-function choices matter; self-reported 12x uplift is loose evidence. No access to the unredacted report here. Paid no assessment fee; provided devices/tokens and disclosed staff conflicts and mitigations.
+KW  - ai-rd
+KW  - science
+KW  - productivity
+KW  - methods
+KW  - governance
+KW  - verification
+JO  - METR
+ER  - 
+
+TY  - ELEC
+ID  - cotrard2026
+TI  - AI is dramatically accelerating AI research right now
+AU  - Cotra, Ajeya
+DA  - 2026-11-06
+N1  - Date basis: Original post byline and date.
+PY  - 2026
+UR  - https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai
+AB  - Interprets METR's assessment as evidence of consequential AI R&D feedback and explores rapidly compounding acceleration under explicit modeling assumptions.
+N1  - Not a second assessment. Author works at METR but did not conduct this project or see its unredacted report. Labor-uplift inference and a one-year superintelligence scenario are model-dependent extrapolations, not directly observed results or METR forecasts.
+KW  - ai-rd
+KW  - science
+KW  - governance
+KW  - methods
+JO  - Planned Obsolescence
+ER  - 
+
+TY  - ELEC
+ID  - metrassessmentproposal2026
+TI  - How an assessor could investigate evidence of acceleration from the automation of AI R&D
+AU  - METR
+DA  - 2026-10-14
+N1  - Date basis: Institutional page date; no individual byline established.
+PY  - 2026
+UR  - https://metr.org/blog/2026-10-14-ai-rd-acceleration-assessment-proposal/
+AB  - Separates capability trends, attribution to AI, future bottlenecks and assessment limitations as distinct evaluation questions.
+N1  - A proposed approach, not a new empirical result or preregistration of every later analytical choice. Does not supply the withheld data needed to independently audit the subsequent assessment.
+KW  - ai-rd
+KW  - methods
+KW  - verification
+KW  - governance
+KW  - science
+JO  - METR
+ER  - 
+
+TY  - ELEC
+ID  - rasobubble2026
+TI  - I'm Not Convinced The AI Bubble Exists
+AU  - Raso, Matteo
+DA  - 2026-11-08
+N1  - Date basis: Visible publication date corroborated by HTML article:published_time.
+PY  - 2026
+UR  - https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html
+AB  - Argues that demand growth, infrastructure investment and customer retention could support AI business valuations rather than necessarily imply a bubble.
+N1  - Not valuation research. Revenue, compute contribution and net profitability differ; interest, replacement investment and commitments cannot be omitted. Broad claims about workers and future demand lack direct evidence. Selected linked filing sections do not establish the industry-wide thesis.
+KW  - business
+KW  - cost
+KW  - methods
+JO  - Matteo's Website
+ER  - 
+
+TY  - ELEC
+ID  - anthropics12026
+TI  - Registration Statement on Form S-1
+AU  - Anthropic
+DA  - 2026-10-26
+N1  - Date basis: As-filed date on SEC-hosted cover.
+PY  - 2026
+UR  - https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm
+AB  - Reports rapid revenue growth alongside operating losses, research spending and continuing compute obligations. Supplies primary accounting context for optimistic profitability claims.
+N1  - Issuer disclosure, not an independent customer-productivity study or investment recommendation. Interim figures are unaudited. Contribution calculations are not net profit; large fair-value losses are not equivalent cash burn. Only selected sections inspected, not a complete financial audit.
+KW  - business
+KW  - cost
+KW  - ai-rd
+KW  - science
+JO  - U.S. Securities and Exchange Commission
+ER  - 
+
+TY  - ELEC
+ID  - djadphp2026
+TI  - PHP2Shell
+AU  - Djad, Ariane
+DA  - 2026-11-08
+N1  - Date basis: Earliest index.html git author date, commit bdc478f; writing-start date 26 October is not treated as publication. Inspected revision includes 10 November metadata changes.
+PY  - 2026
+UR  - https://djad04.github.io/php2shell-deep-dive/
+AB  - Explains PHP2Shell's environment-dependent exploitability and distinguishes an isolated public challenge from production conditions.
+N1  - Author explicitly invites correction. No independent reproduction here, no new vulnerability family, and no measurement of AI's discovery advantage or prevalence of compromise. Challenge success does not establish universal exploit reliability.
+KW  - security
+KW  - engineering
+KW  - verification
+KW  - methods
+JO  - Ariane Djad
+ER  - 
+
+TY  - ELEC
+ID  - activtraklonger2026
+TI  - ActivTrak Productivity Lab: AI Users Have Workdays Up to 90 Minutes Longer Than Non-Users
+AU  - ActivTrak Productivity Lab
+DA  - 2026-10-29
+N1  - Date basis: Original release dateline.
+PY  - 2026
+UR  - https://www.activtrak.com/news/productivity-lab-ai-users-longer-workdays/
+AB  - Compares 9,140 workers across 467 enterprises during April-September 2026. AI-user groups have longer workday spans; heavy users show more switching and shorter focus sessions than light users.
+N1  - Association, not randomized or controlled causal attribution. Workday span is not continuous active labor or accepted output. Roles, workload and selection may confound comparisons; embedded-tool and focus comparisons have different denominators. Vendor definitions and raw data are not independently validated; monitoring creates privacy concerns.
+KW  - work
+KW  - productivity
+KW  - cognition
+KW  - business
+KW  - methods
+KW  - cost
+JO  - ActivTrak
+ER  - 
+
+TY  - ELEC
+ID  - activtrakworkplace2026
+TI  - 2026 State of the Workplace: The Rise of Amplified Work
+AU  - ActivTrak Productivity Lab
+DA  - 2026
+N1  - Date basis: Report edition year; no exact publication day established. Observation dates are 2023-2025, not the edition year.
+PY  - 2026
+UR  - https://www.activtrak.com/resources/state-of-the-workplace/
+AB  - Separates overall workplace trends from a smaller before/after-AI cohort. Reports shorter aggregate workdays alongside more measured activity and reduced focus.
+N1  - Selected monitored workplaces; no established untreated counterfactual. Activity classifications are not outcome productivity, and inferred burnout is not clinical diagnosis. Different samples and periods preclude pooling with the October release as one causal estimate. Proposed optimal AI-use shares are associations, not prescriptions.
+KW  - work
+KW  - productivity
+KW  - cognition
+KW  - methods
+KW  - business
+JO  - ActivTrak
+ER  - 
+
+TY  - JOUR
+ID  - fanmetacognition2026
+TI  - A metacognitive approach to learning and performance in human-AI interaction
+AU  - Fan, Yizhou
+AU  - Yan, Lixiang
+AU  - Molenaar, Inge
+AU  - Greiff, Samuel
+AU  - Gašević, Dragan
+DA  - 2026-10-30
+N1  - Date basis: Publisher publication date; PDF identity and five authors checked separately.
+PY  - 2026
+UR  - https://www.nature.com/articles/s44271-026-00548-y
+AB  - Proposes the SYNC framework separating assisted performance from durable learning and distinguishing metacognitive offloading from onloading. Discusses calibrated scaffolding rather than assuming all delegation is harmful.
+N1  - Conceptual model, explicitly not empirically validated. Measures and proposed mechanisms require testing; generalization across domains and cultures is unresolved. More scaffolding can itself undermine autonomy. Cited studies overlap existing records and are not new replications.
+KW  - cognition
+KW  - learning
+KW  - judgment
+KW  - trust
+KW  - methods
+DO  - 10.1038/s44271-026-00548-y
+JO  - Communications Psychology
+ER  - 
+
+TY  - JOUR
+ID  - iniecritical2026
+TI  - A Critical Review of Critical Thinking in HCI Research About AI
+AU  - Inie, Nanna
+AU  - Kristensen, Anne Marie
+AU  - Misfeldt, Morten
+AU  - Dalsgaard, Peter
+DA  - 2026-09-21
+N1  - Date basis: Crossref published-online date; Aarhus institutional record independently confirms September 2026.
+PY  - 2026
+UR  - https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2722522
+AB  - Maps definitions, measures and claimed effects in 80 empirical HCI papers. Highlights construct validity and self-report limitations; direction-of-effect counts are not quality-weighted conclusions.
+N1  - Venue- and keyword-bounded scope, no included-study quality assessment, and extraction primarily by one author. Publisher endpoint and PDF returned 403; selected publisher-indexed sections, not a downloaded full text, were appraised. Reported effects cannot be generalized to all critical thinking or workers.
+KW  - cognition
+KW  - learning
+KW  - methods
+KW  - judgment
+KW  - verification
+DO  - 10.1080/10447318.2026.2722522
+JO  - International Journal of Human-Computer Interaction
+ER  - 
+
+TY  - ELEC
+ID  - rivacapital2026
+TI  - When AI performs, what remains? An integrative review of generative AI and cognitive capital in individuals and organizations
+AU  - Riva, Giuseppe
+AU  - La Rocca, Stefania
+AU  - Wiederhold, Brenda K.
+AU  - Gaggioli, Andrea
+DA  - 2026-10-28
+N1  - Date basis: arXiv v1 submission history, not an aggregator's later update date.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.38647
+AB  - Separates individual and organizational cognitive capital from joint human-AI performance. Synthesizes substitution of practice, scaffolding, calibration and organizational aggregation into propositions for future tests.
+N1  - Non-exhaustive narrative selection, no quantitative pooling or validated theory. Organizational mechanisms are partly inferred from individual studies; short tasks and adjacent non-generative-AI evidence limit transfer. Much underlying evidence is already in this database.
+KW  - cognition
+KW  - learning
+KW  - work
+KW  - business
+KW  - diversity
+KW  - methods
+DO  - 10.48550/arXiv.2610.38647
+JO  - arXiv
+AN  - arXiv:2610.38647v1
+ER  - 
+
+TY  - ELEC
+ID  - broschtasks2026
+TI  - Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers
+AU  - Brosch, Hanna
+AU  - Langer, Christina
+AU  - Lergetporer, Philipp
+AU  - Mueller, Sandra
+AU  - Pfeifer, Harald
+AU  - Tschoepe, Nele
+DA  - 2026-10
+N1  - Date basis: Institutional record and PDF cover specify October; no exact day inferred from a secondary listing.
+PY  - 2026
+UR  - https://iza.org/publications/dp/18999/task-expansion-with-generative-ai-experimental-evidence-on-middle-skilled-early-career-workers
+AB  - Randomly assigns AI access among 673 final-year German IT apprentices. Reports improved performance beyond the curriculum without lower immediate comprehension, testing task expansion rather than speed alone.
+N1  - Short occupational tasks and immediate multiple-choice comprehension do not establish durable learning or workplace delivery. Treatment retained internet access during instructed unaided comprehension; authors report compliance checks and exclusion sensitivity. Open answers use blinded LLM grading with teacher-validated rubrics; model-version exposure changed during collection. Working paper, not a completed workplace rollout.
+KW  - work
+KW  - learning
+KW  - productivity
+KW  - engineering
+KW  - methods
+JO  - IZA Discussion Paper Series
+ER  - 
+
+TY  - ELEC
+ID  - fujimuraquestions2026
+TI  - Letting AI Formulate the Research Question: Autonomous Research Agents
+AU  - Fujimura, Ko
+DA  - 2026-10-29
+N1  - Date basis: arXiv v1 history and main-text date, not the later digest date.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.39620
+AB  - Reports five consecutive research runs after development, with agent-selected questions, re-computation and AI review. Exposes agenda-setting and reporting choices rather than showing only selected successful papers.
+N1  - Five runs, one research model, no ablation and no independent human quality evaluation. Pilot inclusion and choice of review format were amended after results were seen. Re-running the same code is not independent validation; hosted model computation is not local laptop computation. Human instructions and development choices shape the agenda.
+KW  - science
+KW  - agents
+KW  - ai-rd
+KW  - verification
+KW  - methods
+DO  - 10.48550/arXiv.2610.39620
+JO  - arXiv
+AN  - arXiv:2610.39620v1
+ER  - 
+
+TY  - ELEC
+ID  - kimunknown2026
+TI  - Into the Unknown: Benchmarking AI agents on open scientific research problems
+AU  - Kim, Seungone
+AU  - Geng, Jiayi
+AU  - Lee, Young-Jun
+AU  - Liu, Bo
+AU  - Suk, Juyoung
+AU  - Lubbers, Nicholas
+AU  - Wood, Mitchell
+AU  - Noack, Marcus
+AU  - Yao, Yong-Xin
+AU  - Shi, Yuan
+AU  - Bujack, Roxana
+AU  - Garcia Cardona, Cristina
+AU  - Rodriguez, Austin
+AU  - Joseph, Ilon
+AU  - Cho, Woojin
+AU  - Wang, Zora Zhiruo
+AU  - Jin, Chuanyang
+AU  - Wu, Ian
+AU  - Gandhi, Apurva
+AU  - Li, Tianjian
+AU  - Sun, Weiwei
+AU  - Lawrence, Carolin
+AU  - Gashteovski, Kiril
+AU  - Kang, Dongyeop
+AU  - Shin, Jay
+AU  - Asai, Akari
+AU  - Neubig, Graham
+AU  - Welleck, Sean
+DA  - 2026-10-13
+N1  - Date basis: arXiv first submission, 20:25:59 UTC; novelty to this collection does not imply November publication.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.19159
+AB  - Evaluates nine agents on 15 expert-specified follow-up problems. Reports that none of 135 submissions meets all criteria; integrity judgments are a major bottleneck.
+N1  - A challenging selected benchmark, not every form of scientific assistance. Scientist-designed rubrics are operationalized through automated judges, not independent human review of all papers. Model, harness and budget affect results. Subsequent reanalysis of these same submissions is not new replication, and judge failure does not establish deliberate fabrication.
+KW  - science
+KW  - agents
+KW  - ai-rd
+KW  - verification
+KW  - methods
+DO  - 10.48550/arXiv.2610.19159
+JO  - arXiv
+AN  - arXiv:2610.19159v1
+ER  - 
+
+TY  - ELEC
+ID  - alfaqeehprovenance2026
+TI  - Beyond fabrication: Misattributed numbers in papers written by AI research agents
+AU  - Alfaqeeh, Mosab
+AU  - Hourani, Omar
+AU  - Hourani, Muath
+AU  - Alfaqeeh, Hashem
+DA  - 2026-10-28
+N1  - Date basis: arXiv v1 date and primary HTML header.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.38691
+AB  - Reanalyzes released research-agent judgments and labels numerical claims, distinguishing absent evidence from real values assigned to the wrong experiment. Tests provenance checking and sensitivity to judge choice.
+N1  - One reused benchmark, small labeled samples and two in-team annotators, not an independent external panel. A provenance check does not establish scientific correctness, and failure to certify is not falsehood. Judge disagreements were not fully human-adjudicated; relative agent differences may reflect harnesses. A journal name in the manuscript does not establish acceptance.
+KW  - science
+KW  - agents
+KW  - verification
+KW  - methods
+KW  - trust
+JO  - arXiv
+AN  - arXiv:2610.38691v1
+ER  - 
+
+TY  - JOUR
+ID  - luopitfalls2026
+TI  - The more you automate, the less you see: Hidden pitfalls of autonomous AI scientists
+AU  - Luo, Ziming
+AU  - Kasirzadeh, Atoosa
+AU  - Shah, Nihar B.
+DA  - 2026-10-05
+N1  - Date basis: PubMed article date is 5 October; issue date is 13 October. Related preprint first appeared in September 2025.
+PY  - 2026
+UR  - https://pubmed.ncbi.nlm.nih.gov/42832657/
+AB  - Studies benchmark selection, leakage, metric misuse and post-hoc selection in two open-source scientific-agent systems. Argues that workflow logs and code expose failures that final manuscripts can conceal.
+N1  - Published abstract inspected, not the complete final journal methods. Two systems and controlled pitfalls do not estimate population-wide failure rates or current model ability. Preprint and journal versions are one study family. Kasirzadeh's Google DeepMind employment is disclosed in the journal record.
+KW  - science
+KW  - agents
+KW  - ai-rd
+KW  - verification
+KW  - methods
+DO  - 10.1073/pnas.2610214123
+JO  - Proceedings of the National Academy of Sciences
+ER  - 
+
+TY  - JOUR
+ID  - fengprimer2026
+TI  - Agentic AI systems for scientific discovery
+AU  - Feng, Bin
+AU  - Walther, Peter
+AU  - Zhang, Leili
+AU  - Coyle, Reid A.
+AU  - Kim, Seongmin
+AU  - Mandal, Abhijoy
+AU  - Zhang, Zijian
+AU  - Papidocha, Sven M.
+AU  - Kelmanson, Anna
+AU  - Segura, David Ming
+AU  - Thakur, Saumya
+AU  - Pal, Shyam Chand
+AU  - Bernales, Varinia
+AU  - Gao, Wenhao
+AU  - Yang, Xin
+AU  - Cong, Le
+AU  - Schwaller, Philippe
+AU  - Aspuru-Guzik, Alán
+AU  - Zheng, Zhiling
+DA  - 2026-10-22
+N1  - Date basis: Publisher citation_online_date and EPFL institutional issued date agree; repository deposit date is later.
+PY  - 2026
+UR  - https://www.nature.com/articles/s43586-026-00534-y
+AB  - Organizes scientific agents through literature, simulation and experiment workflows, including evaluation, reproducible reporting and safety. Provides a companion methods map rather than a new effect estimate.
+N1  - Public abstract and publisher metadata inspected, not the complete primer. A PDF request returned publisher HTML and is not recorded as a read PDF. Review references overlap existing agent studies; prospective laboratory integration is not measured scientific benefit.
+KW  - science
+KW  - agents
+KW  - ai-rd
+KW  - methods
+KW  - verification
+KW  - security
+DO  - 10.1038/s43586-026-00534-y
+JO  - Nature Reviews Methods Primers
+ER  - 
+
+TY  - ELEC
+ID  - laneadoption2026
+TI  - AI adoption in Europe
+AU  - Lane, Philip R.
+DA  - 2026-10-30
+N1  - Date basis: ECB keynote header specifies author, venue and 30 October 2026.
+PY  - 2026
+UR  - https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html
+AB  - Brings euro-area firm and worker surveys into the adoption debate and cites October's Firm Data on AI. Separates usage intensity, perceived time savings, investment and modeled macroeconomic effects.
+N1  - Synthesis, not a single causal productivity study. Survey populations and periods differ; perceived savings are not observed time use. The IT productivity shock and subsequent output/employment paths are model scenarios, not realized effects. Task-level time-saving figures can reflect respondents' total weekly savings rather than task-specific increments.
+KW  - business
+KW  - work
+KW  - productivity
+KW  - cost
+KW  - methods
+KW  - governance
+JO  - European Central Bank
+ER  - 
+
+TY  - ELEC
+ID  - ranadepublic2026
+TI  - AI, Mathematics, Education, and a public goods problem
+AU  - Ranade, Gireeja
+DA  - 2026-10-29
+N1  - Date basis: Dated blog header and explicit guest-post attribution; Tao is host, not author.
+PY  - 2026
+UR  - https://terrytao.wordpress.com/2026/10/29/ai-mathematics-education-and-a-public-goods-problem/
+AB  - Frames sustaining intellectual training and participation as a public-good problem, connecting education incentives, early-career pathways and collective expertise.
+N1  - Expert argument with anecdotes and forecasts, not measured participation or employment effects. Assumptions about future mathematical capability and student motivation are not established by the essay. AI-assisted format conversion is disclosed by the host.
+KW  - mathematics
+KW  - science
+KW  - learning
+KW  - work
+KW  - governance
+JO  - What's New (Terence Tao's blog)
+ER  - 
+
+TY  - ELEC
+ID  - haaspostgres2026
+TI  - Postgres 19 is late, and it's AI's fault
+AU  - Haas, Robert
+DA  - 2026-10-21
+N1  - Date basis: Visible publisher byline and date identify Robert Haas, Postgres Committer at Databricks, and 21 October 2026.
+PY  - 2026
+UR  - https://neon.com/blog/postgres-19-is-late-and-its-ais-fault
+AB  - A PostgreSQL committer attributes release pressure to AI-enabled discovery of existing defects outpacing human repair and review capacity; compares branch commit counts across years.
+N1  - Descriptive comparison and informed causal interpretation, not identified causal effects. Commit counts are neither unique defect counts nor measures of severity or AI attribution. Git queries were not independently rerun. Vendor-hosted account; release notices corroborate schedule and reverts, not the AI mechanism.
+KW  - engineering
+KW  - productivity
+KW  - quality
+KW  - security
+KW  - verification
+KW  - work
+KW  - methods
+JO  - Neon
+ER  - 
+
+TY  - ELEC
+ID  - pg19beta42026
+TI  - PostgreSQL 19 Beta 4 Released!
+AU  - PostgreSQL Global Development Group
+DA  - 2026-09-24
+N1  - Date basis: Official announcement's posted-on date and group attribution.
+PY  - 2026
+UR  - https://www.postgresql.org/about/news/postgresql-19-beta-4-released-3386/
+AB  - Documents removal of planned features during beta testing, citing reliability and release predictability. Lists specific reversions and fixes.
+N1  - Primary evidence of announced release contents and rationale, not an independent quality audit or a causal study of AI. Does not attribute the removals to AI. An earlier schedule expectation is not the final shipping date.
+KW  - engineering
+KW  - quality
+KW  - governance
+KW  - verification
+JO  - PostgreSQL
+ER  - 
+
+TY  - ELEC
+ID  - pg19rc12026
+TI  - PostgreSQL 19 RC 1 Released!
+AU  - PostgreSQL Global Development Group
+DA  - 2026-10-15
+N1  - Date basis: Official announcement's posted-on date and group attribution.
+PY  - 2026
+UR  - https://www.postgresql.org/about/news/postgresql-19-rc-1-released-3409/
+AB  - Schedules RC 2 for 12 November and general availability for 19 November 2026, conditional on further issues; explains inclusion of forthcoming supported-version fixes before general availability.
+N1  - Dated plan, not evidence that the November release has shipped. Does not identify AI as the cause or quantify its contribution. Shared project episode with the beta notice and maintainer account, not an independent replication.
+KW  - engineering
+KW  - quality
+KW  - governance
+KW  - verification
+JO  - PostgreSQL
+ER  - 
+
+TY  - ELEC
+ID  - roylecisco2026
+TI  - Cisco chief found a 27-year-old ex-founder ‘buried away in the organization doing something unstrategic’—now he’s upgrading 98% of its code
+AU  - Royle, Orianna Rosa
+DA  - 2026-10-30
+N1  - Date basis: Publisher byline and publication timestamp: 30 October 2026, 3:00 AM ET.
+PY  - 2026
+UR  - https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/
+AB  - An executive-sponsored modernization proposal, not demonstrated delivery or a labor-market estimate.
+N1  - No independently inspected project artifacts, baseline, accepted-delivery results or cost accounting. A selected individual is not a representative sample. Publisher headline must not be treated as a completed outcome; repeated news coverage is not independent validation.
+KW  - engineering
+KW  - agents
+KW  - work
+KW  - business
+KW  - productivity
+KW  - cost
+KW  - quality
+KW  - methods
+JO  - Fortune
+ER  - 
+
+TY  - ELEC
+ID  - terkowitzrole2026
+TI  - An update from Amazon engineering leadership on the role of the developer in the age of AI
+AU  - Terkowitz, Terk
+DA  - 2026-10-27
+N1  - Date basis: Publisher HTML article:published_time is 2026-10-27T17:50:33.734Z; visible byline identifies Terk Terkowitz and his Amazon engineering role.
+PY  - 2026
+UR  - https://www.aboutamazon.com/news/company-news/amazon-software-engineer-role-guideline-ai
+AB  - Amazon emphasizes long-term outcomes over tool usage, warns against token and code-volume targets, but retains adoption metrics as diagnostics. Explicitly accepts documented cases where AI does not help.
+N1  - Leadership testimony without disclosed data or a comparison design. Reported correlations do not establish causality. The published memo explains a role-guideline revision; the complete guideline and implementation were not inspected. Amazon also sells AI services.
+KW  - engineering
+KW  - work
+KW  - governance
+KW  - productivity
+KW  - judgment
+KW  - learning
+KW  - cost
+KW  - methods
+KW  - business
+JO  - About Amazon
+ER  - 
+
+TY  - ELEC
+ID  - robinsonambition2026
+TI  - AI projects not paying off? Keep at it, says Uni Productivity Institute
+AU  - Robinson, Dan
+DA  - 2026-10-30
+N1  - Date basis: Publisher byline and date, 13:15 UTC.
+PY  - 2026
+UR  - https://www.theregister.com/ai-and-ml/2026/10/30/ai-projects-not-paying-off-keep-at-it-says-uni-productivity-institute/5306581
+AB  - Reports the Productivity Institute's account of delayed returns, complementary organizational investment and task-to-firm bottlenecks. Gives a skeptical interpretation of recommendations to pursue AI-enabled business change.
+N1  - Secondary coverage, not independent productivity evidence. Its keep-investing framing should not be treated as a tested guarantee or substituted for the report's actual recommendations. Repeated study statistics are not new replications; sponsor and forecast context matter.
+KW  - business
+KW  - productivity
+KW  - cost
+KW  - work
+KW  - methods
+JO  - The Register
+ER  - 
+
+TY  - ELEC
+ID  - vanarkambition2026
+TI  - The AI Ambition Gap: Aligning Capabilities for Productivity
+AU  - van Ark, Bart
+AU  - Karountzos, Vassilis
+DA  - 2026-10-29
+N1  - Date basis: Institute announcement and public release dated 29 October; PDF creation metadata of 26 October is not treated as publication date.
+PY  - 2026
+UR  - https://aiambitiongap.bytes.co.uk/download/
+AB  - Synthesizes AI adoption and productivity across task, job, organization and economy, with eight expert interviews informing proposed enablers. Discusses complementary investments and the productivity J-curve; UK growth estimates are prospective judgments rather than measured gains.
+N1  - Commissioned by a technology-services firm; not a new causal trial or pooled meta-analysis. Interview background is available on request, not fully reported here. Underlying studies overlap this database, and some cited figures use earlier versions. Complementarity and delayed returns do not establish inevitable payoff.
+KW  - business
+KW  - productivity
+KW  - work
+KW  - learning
+KW  - cost
+KW  - methods
+JO  - The Productivity Institute, University of Manchester; commissioned by Bytes Technology Group
+ER  - 
+
+TY  - ELEC
+ID  - clarkrecruiting2026
+TI  - Accenture AI agents are sifting through applicants
+AU  - Clark, Lindsay
+DA  - 2026-10-30
+N1  - Date basis: Publisher byline and publication date, 11:00 UTC.
+PY  - 2026
+UR  - https://www.theregister.com/ai-and-ml/2026/10/30/accenture-ai-agents-are-sifting-through-applicants/5306460
+AB  - Reports Accenture's use of recruiting agents for screening and scheduling, claimed recruitment/onboarding gains and retained human final hiring decisions. Introduces recruitment as a workflow where efficiency and applicant outcomes require separate evaluation.
+N1  - Secondary report of company claims, not an independent hiring audit. Candidate quality and productivity are insufficiently defined. A human final decision does not establish fairness of upstream selection. The cited 2022 critique does not evaluate Accenture's current system.
+KW  - work
+KW  - business
+KW  - productivity
+KW  - governance
+KW  - learning
+KW  - methods
+JO  - The Register
+ER  - 
+
+TY  - ELEC
+ID  - accenturetalent2026
+TI  - FY27 Investor Day: Our Talent Strategy (Session Transcript)
+AU  - Accenture
+DA  - 2026-10-14
+N1  - Date basis: Transcript cover identifies event on 14 October 2026; FY27 is fiscal-year branding, not publication in 2027.
+PY  - 2026
+UR  - https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/documents/accenture-investor-day-fy27-transcript-our-talent-strategy.pdf
+AB  - Clifford reports 28% shorter time to fill, 30% improved candidate quality and entry-level time to productivity falling from six months to six weeks. Describes administrative automation, screening and human final hiring decisions.
+N1  - Interested-party account without disclosed sample, comparison design, uncertainty or operational quality definitions. Onboarding speed is not an independent test of durable skill or unaided performance. Headcount expectations are forecasts; reported gains cannot be causally assigned to agents alone.
+KW  - work
+KW  - business
+KW  - productivity
+KW  - learning
+KW  - governance
+KW  - methods
+JO  - Accenture Investor Relations
+ER  - 
+
+TY  - ELEC
+ID  - dragemackereth2022
+TI  - Does AI Debias Recruitment? Race, Gender, and AI's "Eradication of Difference"
+AU  - Drage, Eleanor
+AU  - Mackereth, Kerry
+DA  - 2022-10-10
+N1  - Date basis: Journal publication date; retained as explicitly historical conceptual context.
+PY  - 2022
+UR  - https://link.springer.com/article/10.1007/s13347-022-00543-1
+AB  - Examines vendors' claims that recruitment tools can remove race and gender and thereby make hiring fairer. Uses gender and critical race theory to analyze how candidate ideals and organizational power enter ostensibly neutral assessment.
+N1  - Historical analysis of selected vendors' promotional material, not a randomized hiring-outcome study or an audit of Accenture's 2026 agents. Does not establish that all recruitment AI is ineffective. Its discussion of draft legislation must not be used as current legal guidance.
+KW  - work
+KW  - governance
+KW  - diversity
+KW  - judgment
+KW  - methods
+DO  - 10.1007/s13347-022-00543-1
+JO  - Philosophy & Technology
+ER  - 
+
+TY  - ELEC
+ID  - hartaltmanmath2026
+TI  - Sam Altman sympathizes with mathematicians, but says OpenAI's math onslaught won't stop
+AU  - Hart, Robert
+DA  - 2026-10-30
+N1  - Date basis: Publisher metadata datePublished 2026-10-30T13:01:14+00:00 agrees with Chrome's author/date block.
+PY  - 2026
+UR  - https://www.theverge.com/ai-artificial-intelligence/1023054/altman-cheeky-pint-ai-math-interview
+AB  - Reports Altman's defense of continued mathematical releases, acknowledgment of communication problems, claims of further unreleased results and spending estimates. Adds the developer's stated rationale to the existing debate about access and scientific stewardship.
+N1  - Interested executive testimony, not proof validation or audited research costs. Unreleased results cannot be assessed here. Original interview not watched; reported spending lacks a standardized cost boundary or denominator of independently accepted results. Overlaps the same interview covered by the RAM report.
+KW  - mathematics
+KW  - science
+KW  - governance
+KW  - cost
+KW  - judgment
+KW  - business
+JO  - The Verge
+ER  - 
+
+TY  - ELEC
+ID  - bonifieldram2026
+TI  - Sam Altman says it's better for RAM to be in a data center than on your desk
+AU  - Bonifield, Stevie
+DA  - 2026-10-30
+N1  - Date basis: Publisher metadata datePublished 2026-10-30T20:48:43+00:00 and local Chrome byline/date.
+PY  - 2026
+UR  - https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers
+AB  - Reports Altman's argument that pooling scarce memory in highly utilized cloud infrastructure is preferable to sparsely used personal capacity. Connects AI infrastructure procurement with wider hardware-supply pressures.
+N1  - Interested executive's argument, not a comparative cloud/local benchmark or welfare analysis. The quoted utilization estimate is not independently established. Original interview not watched; embedded video blocked by cookie preferences. Broader consumer-price attribution and aggregate procurement shares not independently quantified.
+KW  - cost
+KW  - business
+KW  - sustainability
+KW  - governance
+JO  - The Verge
+ER  - 
+
+TY  - ELEC
+ID  - skhynixsupply2026
+TI  - SK hynix Announces 3Q26 Financial Results
+AU  - SK hynix
+DA  - 2026-10-28
+N1  - Date basis: Manufacturer's publication date and dated release opening.
+PY  - 2026
+UR  - https://news.skhynix.com/en/q3-2026-business-results/
+AB  - Describes AI-memory demand, product and capacity plans, and long-term agreements covering more than half of the company's 2027-2028 capacity. Forecasts continued supply constraints through 2030.
+N1  - Interested supplier's preliminary release and forward-looking guidance, not an independently audited market-wide forecast. Company capacity is not global output; contracts are not current shipments. Product categories differ. No causal estimate of consumer price changes or independent evidence of user productivity is established here.
+KW  - business
+KW  - cost
+KW  - sustainability
+KW  - methods
+JO  - SK hynix Newsroom
+ER  - 
+
+TY  - ELEC
+ID  - feinerwikimedia2026
+TI  - Wikipedia's operator says a bad AI copyright ruling could threaten the open web
+AU  - Feiner, Lauren
+DA  - 2026-10-30
+N1  - Date basis: Publisher metadata datePublished 2026-10-30T09:00:00+00:00 agrees with Chrome byline/date.
+PY  - 2026
+UR  - https://www.theverge.com/policy/1022880/wikipedia-openai-new-york-times-copyright
+AB  - Reports Wikimedia's position between broad restrictions on AI training and blanket permission for substitutive content reuse. The public opening describes both assistance to editors and concerns about the communities maintaining open knowledge.
+N1  - Chrome preview only; no complete subscriber-article appraisal. Claims about copyright and harms are attributed positions, not rulings or measured causal effects. Substantive detail rests on the separately inspected primary statement and proposed brief.
+KW  - governance
+KW  - work
+KW  - business
+KW  - verification
+JO  - The Verge
+ER  - 
+
+TY  - ELEC
+ID  - howartheth2026
+TI  - AI cracks a 27-year-old pillar of computer science, OpenAI and Anthropic claim
+AU  - Howarth, Tom
+DA  - 2026-10-28
+N1  - Date basis: Publisher's visible 28 October 2026, 5:25 PM ET date and Tom Howarth byline in Chrome.
+PY  - 2026
+UR  - https://www.science.org/content/article/ai-cracks-27-year-old-pillar-computer-science-openai-and-anthropic-claim
+AB  - Reports OpenAI and Anthropic claims to refute the Exponential Time Hypothesis, limited immediate practical implications and differing release strategies. Interviews distinguish claimed formal checking from complete human understanding and question company selection of scientific gatekeepers.
+N1  - Science news, not a peer-reviewed proof or independent replication. Claims and uncertainty reflect reporting on 28 October. Neither P versus NP nor practical cryptographic compromise is established. Internal discovery chronology and formalizations were not independently checked; theoretical speedups are not measured productivity gains.
+KW  - science
+KW  - mathematics
+KW  - reasoning
+KW  - verification
+KW  - governance
+DO  - 10.1126/science.z3zo39t
+JO  - Science / ScienceInsider
+ER  - 
+
+TY  - ELEC
+ID  - wmfknowledge2026
+TI  - The Wikimedia Foundation files to protect open knowledge in New York Times v OpenAI case
+AU  - Wikimedia Foundation
+DA  - 2026-10-30
+N1  - Date basis: Publisher corporate byline and announcement date; distinct from 29 October court filing.
+PY  - 2026
+UR  - https://wikimediafoundation.org/news/2026/10/30/wikimedia-foundation-amicus-brief-new-york-times-v-open-ai-case/
+AB  - Advocates distinguishing transformative training from retrieval uses that substitute for sources. Connects AI's potential benefits with attribution, licensing and sustainability of the human-created knowledge ecosystem.
+N1  - Interested institutional position, not a court decision or empirical estimate of traffic, volunteer or publishing effects. A proposed legal distinction does not establish a universal rule for every training or retrieval system. Case- and jurisdiction-specific, not legal advice.
+KW  - governance
+KW  - work
+KW  - business
+KW  - verification
+JO  - Wikimedia Foundation
+ER  - 
+
+TY  - ELEC
+ID  - wmfbrief2026
+TI  - Motion for leave to file and proposed amicus curiae brief of Wikimedia Foundation in support of neither party
+AU  - Wikimedia Foundation
+DA  - 2026-10-29
+N1  - Date basis: Court document filing stamps and motion date, not Commons upload or press statement on 30 October.
+PY  - 2026
+UR  - https://commons.wikimedia.org/wiki/File:26.10.29_WMF_motion_and_amicus_In_re_OAI.pdf
+AB  - Requests separate use-specific fair-use analyses and contrasts model pre-training with substitutive retrieval. Footnote 24 expressly recognizes that licensed retrieval and other factual circumstances can change the analysis.
+N1  - Advocacy attached to a motion seeking leave, not evidence that leave was granted or arguments adopted. Selected sections inspected, not a comprehensive legal audit. Benefits and ecosystem harms remain attributed; underlying studies and authorities were not all checked.
+KW  - governance
+KW  - work
+KW  - business
+KW  - methods
+JO  - US District Court, Southern District of New York (copy hosted by Wikimedia Commons)
+ER  - 
+
+TY  - ELEC
+ID  - coffeefailure2026
+TI  - The 95% AI failure stat, one year later: junk number, real problem
+AU  - Coffee Cup AI
+DA  - 2026-10-29
+N1  - Date basis: Visible corporate byline and date in local Chrome; no personal authorship inferred from contact links.
+PY  - 2026
+UR  - https://coffeecupai.com/blog/95-ai-failure-stat-one-year-later-junk/
+AB  - Criticizes the widely repeated AI-pilot failure statistic and distinguishes adoption from financial impact. Combines a reported denominator critique with later surveys and argues for workflow redesign and explicit success criteria.
+N1  - Consulting interest and heterogeneous survey denominators. Correlations do not prove that workflow is the sole bottleneck; limited AI use does not itself establish unauthorized use. Underlying NANDA PDF and Wiblin critique were access-blocked and not independently read. No reconstructed failure rate adopted.
+KW  - business
+KW  - productivity
+KW  - methods
+KW  - cost
+JO  - Coffee Cup AI
+ER  - 
+
+TY  - BOOK
+ID  - howlettquantum2026
+TI  - OpenAI just scooped mathematicians' work on another million-dollar problem
+AU  - Howlett, Joseph
+A2  - Billings, Lee
+DA  - 2026-10-27
+N1  - Date basis: Publisher date and personal byline inspected in Chrome; visible heading differs from URL/browser title.
+PY  - 2026
+UR  - https://www.scientificamerican.com/article/openai-just-scooped-human-researchers-on-a-million-dollar-quantum-math-problem/
+AB  - Reports competing AI-assisted work on Yang-Mills existence and a dispute about priority, private verification and release practices. The reported claim is narrower than the complete existence-and-mass-gap Millennium problem.
+N1  - Breaking-news reporting, not proof verification. Interviewees have differing institutional interests. Reported internal dates, formalization times and priority claims were not independently audited. Formal checking cannot be assumed to cover the intended physical statement; no inference of misconduct or prize eligibility is made.
+KW  - mathematics
+KW  - science
+KW  - verification
+KW  - governance
+KW  - judgment
+JO  - Scientific American
+ER  - 
+
+TY  - BOOK
+ID  - millscreativity2026
+TI  - The age of AI is forcing humanity to rethink what it means to be creative
+AU  - Mills, Yarden
+A2  - Cohen, Shy
+DA  - 2026-10-21
+N1  - Date basis: Publisher identifies HUJI Writer Yarden Mills separately from editor Shy Cohen; visible publication date.
+PY  - 2026
+UR  - https://www.thebrighterside.news/post/the-age-of-ai-is-forcing-humanity-to-rethink-what-it-means-to-be-creative/
+AB  - Explains Zoran's distinction between creative artifacts and human development, including possible benefits for recipients. Explicitly identifies the underlying work as a philosophical framework rather than an experiment measuring transformation.
+N1  - Secondary explanation of one paper, not independent evidence of creativity gains or losses. Institutional writer credit and editorial role are distinct. Examples do not demonstrate psychological change or a universal history of creativity.
+KW  - cognition
+KW  - learning
+KW  - judgment
+KW  - diversity
+JO  - The Brighter Side of News
+ER  - 
+
+TY  - ELEC
+ID  - vanoosteromcuts2026
+TI  - Dutch Government Plans to Cut 25,000 Jobs in AI-Led Overhaul
+AU  - Van Oosterom, Patrick
+DA  - 2026-10-26
+N1  - Date basis: Local Chrome publisher byline and publication/update dates; tracking parameters removed.
+PY  - 2026
+UR  - https://www.bloomberg.com/news/articles/2026-10-26/dutch-government-plans-to-cut-25-000-jobs-in-ai-led-overhaul
+AB  - Reports proposed civil-service reductions associated with AI and efficiency plans.
+N1  - Public opening only; full subscriber text not read. Not an observed causal employment result. Use the separate government record for policy detail; no access restriction bypassed.
+KW  - work
+KW  - business
+KW  - governance
+KW  - productivity
+JO  - Bloomberg
+ER  - 
+
+TY  - ELEC
+ID  - zoranbecoming2026
+TI  - More than we can make: generative AI, artistic forms, and artistic becoming
+AU  - Zoran, Amit Raphael
+DA  - 2026-10-03
+N1  - Date basis: Journal's Published date, not the later press explainer.
+PY  - 2026
+UR  - https://link.springer.com/article/10.1007/s00146-026-03379-x
+AB  - Argues that generative production can separate sophisticated artifacts from traditional apprenticeship. Distinguishes maker, recipient and cultural development, and proposes directing generative capability toward meaningful engagement rather than output abundance alone.
+N1  - Conceptual and normative, not a controlled creativity or learning study. Interventions were not evaluated for transformation. Mainly Western historical framing is acknowledged. Suggested process proxies do not certify experience; a changed learning pathway is not necessarily no learning.
+KW  - cognition
+KW  - learning
+KW  - judgment
+KW  - diversity
+KW  - methods
+DO  - 10.1007/s00146-026-03379-x
+JO  - AI & SOCIETY
+ER  - 
+
+TY  - ELEC
+ID  - dutchrestructuring2026
+TI  - Cabinet works towards an effective government: simpler, smarter and smaller
+AU  - Government of the Netherlands
+DA  - 2026-10-26
+N1  - Date basis: Official dated government announcement.
+PY  - 2026
+UR  - https://www.rijksoverheid.nl/actueel/nieuws/2026/10/26/kabinet-werkt-aan-slagvaardige-overheid-eenvoudiger-slimmer-en-kleiner
+AB  - Sets multi-year savings targets corresponding to an estimated 25,000 FTE reduction. AI savings plans are due in the first quarter of 2027. The package also includes fewer rules, task choices, standardized ICT and property/office measures.
+N1  - Government intentions and estimates, not realized savings or observed AI substitution. FTE is not a count of dismissed people. The package is multi-causal; announced future AI targets cannot establish that AI enables the whole reduction. Parliamentary letter not fully inspected.
+KW  - work
+KW  - business
+KW  - governance
+KW  - productivity
+JO  - Rijksoverheid
+ER  - 
+
+TY  - ELEC
+ID  - mckinseyroi2026
+TI  - The state of AI in 2026: On the road to ROI
+AU  - Tinkoff, Dan
+AU  - Van der Veken, Lieven
+AU  - Chui, Michael
+AU  - Balakrishnan, Tara
+DA  - 2026-08-25
+N1  - Date basis: Current publisher article date; fieldwork May 4 to June 8, 2026. Rolling URL requires version checks.
+PY  - 2026
+UR  - https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
+AB  - Survey of 1,719 participants in 97 nations contrasts widely reported individual productivity gains with 37% reporting enterprise EBIT contribution. Describes workflow-redesign associations, operating-cost constraints and differences between expected and retrospectively reported headcount reductions.
+N1  - Self-reported attribution, not audited profit or causal ROI; consulting interest. GDP weighting does not make respondents representative of all firms. Cross-year comparisons are not all a fixed panel, although a 552-person repeat subgroup is reported. Absent EBIT attribution is not equivalent to project failure.
+KW  - business
+KW  - work
+KW  - productivity
+KW  - cost
+KW  - methods
+JO  - McKinsey & Company
+ER  - 
+
+TY  - ELEC
+ID  - calegarichanged2026
+TI  - Mathematics has changed. Let's act like it
+AU  - Calegari, Frank
+DA  - 2026-11-01
+N1  - Date basis: Visible publication date; guest-post introduction explicitly identifies Frank Calegari despite the platform's by Terence Tao label.
+PY  - 2026
+UR  - https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/
+AB  - Argues that AI expands feasible mathematical exploration and that institutions should reward understanding, worthwhile questions and exposition rather than paper counts alone. Proposes changes to evaluation, hiring, journals and training while retaining technical skills and criticizing poor attribution and unreliable output.
+N1  - A normative expert position, not a causal study, disciplinary consensus or independent verification of OpenAI's mathematical claims. Proposed reforms have untested distributional effects; oral assessment can introduce bias. Collective credit does not settle specific attribution or access rights.
+KW  - mathematics
+KW  - science
+KW  - learning
+KW  - judgment
+KW  - governance
+KW  - work
+JO  - What's new (Terence Tao's blog)
+ER  - 
+
+TY  - ELEC
+ID  - kewenigscaffolds2026
+TI  - Metacognitive Scaffolds Create Productive Friction for AI-Assisted Knowledge Work
+AU  - Kewenig, Viktor
+AU  - Tankelevitch, Lev
+AU  - Rintel, Sean
+AU  - Sarkar, Advait
+AU  - Sellen, Abigail
+DA  - 2026-10-22
+N1  - Date basis: arXiv v1 submission date, not the unfilled conference template's 2018 date.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.30945
+AB  - In a randomized study of 297 workers writing 594 essays, goal-setting and task-decomposition scaffolds improved writing despite lower perceived helpfulness and greater cognitive demand. The quality advantage persisted in a subsequent AI-assisted task without scaffolds.
+N1  - Not a test of transfer without AI. Quality scoring relies substantially on an LLM judge with moderate human agreement. Three-day topic recall is a shallow learning measure with substantial attrition and wide intervals; it does not establish durable expertise. Microsoft Research authors and short experimental tasks limit generalization.
+KW  - cognition
+KW  - learning
+KW  - productivity
+KW  - judgment
+KW  - methods
+JO  - arXiv
+AN  - arXiv:2610.30945v1
+ER  - 
+
+TY  - ELEC
+ID  - sodanetworks2026
+TI  - The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers
+AU  - Soda, Giuseppe
+AU  - Iorio, Alessandro
+AU  - Rizzo, Leonardo
+DA  - 2026-10-23
+N1  - Date basis: arXiv v1 submission date; observation period is September 2024 to September 2025.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.32461
+AB  - Digital collaboration records for 12,040 employees over 13 months associate a staged Copilot rollout with more collaboration, wider networks and greater reliance on historically strong ties. Difference-in-differences and fixed-effects instrumental-variable analyses address selection.
+N1  - One focal unit of a consumer-products multinational. Identification depends on rollout and instrument assumptions. Calls, email and meeting measures do not directly establish useful collaboration, productivity or welfare; more communication may help or impose costs.
+KW  - work
+KW  - business
+KW  - methods
+JO  - arXiv
+AN  - arXiv:2610.32461v1
+ER  - 
+
+TY  - ELEC
+ID  - ferinodelegation2026
+TI  - Developer Task Delegation to LLMs and the Trust Factor: A Mixed Methods Study
+AU  - Ferino, Samuel
+AU  - Hoda, Rashina
+AU  - Grundy, John
+AU  - Treude, Christoph
+AU  - Gunatilake, Hashini
+DA  - 2026-10-25
+N1  - Date basis: arXiv v1 submission date; reported ICSE 2027 acceptance is not a 2026 proceedings publication.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.34317
+AB  - Twenty-two interviews and 160 survey responses distinguish full and partial delegation, doing work oneself, and avoiding tasks. Trust is associated with delegation choices, illustrating why access is not equivalent to actual task use.
+N1  - Self-reported choices, not measured correctness or a causal effect of trust. Most survey respondents came from Prolific; interview and survey collection spans 2024 to May 2026 rather than exclusively the latest agent workflows. Within-person trust measurement reliability is modest.
+KW  - engineering
+KW  - trust
+KW  - judgment
+KW  - work
+KW  - methods
+JO  - arXiv
+AN  - arXiv:2610.34317v1
+ER  - 
+
+TY  - ELEC
+ID  - choumanagers2026
+TI  - Developers as Managers of AI Agents: A Workplace Shadowing Study
+AU  - Chou, Yi-Hung
+AU  - Kim, June Hyung
+AU  - Kartik, Vasisht
+AU  - Jackson, Victoria
+AU  - Schimmer, Tobias
+AU  - Zimmermann, Thomas
+AU  - Jones, James A.
+DA  - 2026-10-24
+N1  - Date basis: arXiv v1 date; unfilled proceedings template fields not used.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.33588
+AB  - Eleven developers were observed for approximately 15 hours, with 255 prompts and follow-up interviews. Prompt formulation and response checking occupied 33.4% of observed time. Supervisor, delegator and learner patterns show redistribution of work rather than disappearance of human control.
+N1  - Small descriptive sample and short observation window, without a no-AI comparison. Management time is not automatically waste or evidence of a net slowdown. Colleagues remain sources of organizational authority and alignment, not merely technical information.
+KW  - engineering
+KW  - agents
+KW  - judgment
+KW  - work
+KW  - verification
+JO  - arXiv
+AN  - arXiv:2610.33588v1
+ER  - 
+
+TY  - ELEC
+ID  - choudhuriunlock2026
+TI  - "To Boldly Go Where No One Has Gone Before" What Has AI Let Developers Unlock?
+AU  - Choudhuri, Rudrajit
+AU  - Butler, Jenna L.
+AU  - Bird, Christian
+AU  - Badea, Carmen
+AU  - Houck, Brian
+AU  - Sarma, Anita
+DA  - 2026-10-16
+N1  - Date basis: arXiv v1 submission; Microsoft Research landing page independently identifies October 2026.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.23708
+AB  - A survey of 331 Microsoft developers distinguishes faster familiar work, work previously out of reach and new agent-oriented work. It proposes evaluating expanded possibilities as well as speed, while preserving developers' ability to judge delegated output.
+N1  - Single-employer self-reports and AI-assisted thematic analysis, not randomized output measurement. Themes and a proposed playbook do not establish durable learning, realized business value or longitudinal deskilling. Authors' organizational relationship to AI tooling matters.
+KW  - engineering
+KW  - learning
+KW  - judgment
+KW  - agents
+KW  - productivity
+JO  - arXiv
+AN  - arXiv:2610.23708v1
+ER  - 
+
+TY  - ELEC
+ID  - mockuscontext2026
+TI  - A Preliminary Analysis of the Impact of AI Assisted/Generated Code on Quality, Centrality and Review Time at Scale
+AU  - Mockus, Audris
+AU  - Rigby, Peter C.
+AU  - Stewart, Don
+AU  - Maddila, Chandra
+AU  - Nagappan, Nachiappan
+DA  - 2026-10-05
+N1  - Date basis: Dagstuhl publication date.
+PY  - 2026
+UR  - https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.93
+AB  - Meta code-provenance analysis links landed AI completions with review and production incidents. AI-assisted changes differ systematically in language, size, authorship and code context. Faster reviews and lower incident associations cannot be read as unconfounded causal gains.
+N1  - Pre-agentic completion tools, one firm's repository and internal infrastructure; observational adjustment cannot eliminate selection. The centrality association is small and measure-sensitive. Does not invalidate other organizations' adverse findings or establish current agentic code safety. Authors have Meta affiliations.
+KW  - engineering
+KW  - quality
+KW  - productivity
+KW  - verification
+KW  - methods
+DO  - 10.4230/LIPIcs.ESEM.2026.93
+JO  - 20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026)
+ER  - 
+
+TY  - ELEC
+ID  - botteschfit2026
+TI  - Faster, Higher, Stronger? The Impact of GenAI on Knowledge Work Productivity - Evidence from the Field
+AU  - Bottesch, Sven
+AU  - Schwenke, Chiara
+AU  - Zimmermann, Jakob
+AU  - Förster, Maximilian
+AU  - Klier, Mathias
+DA  - 2026-07-28
+N1  - Date basis: arXiv v1 date; experiment conducted in early 2025.
+PY  - 2026
+UR  - https://arxiv.org/abs/2607.25922
+AB  - Among 128 knowledge workers in an industrial organization, AI improved efficiency across acquisition, packaging and creation tasks, but quality improved only for packaging and creation and declined for acquisition. Speed and quality therefore require separate reporting.
+N1  - Standardized tasks within one organization, fixed task order and an early-2025 GPT-4o mini/RAG implementation. Neither a universal capability boundary nor an evaluation of October 2026 frontier models. Long-term outcomes and naturalistic use remain unmeasured.
+KW  - productivity
+KW  - quality
+KW  - business
+KW  - methods
+JO  - arXiv
+AN  - arXiv:2607.25922v1
+ER  - 
+
+TY  - ELEC
+ID  - joincentives2026
+TI  - Incentives shape how humans co-create with generative AI
+AU  - Jo, Nathanael
+AU  - Raghavan, Manish
+DA  - 2026-04-04
+N1  - Date basis: arXiv v1 submission date.
+PY  - 2026
+UR  - https://arxiv.org/abs/2604.03529
+AB  - A 200-participant writing experiment varies AI availability and reward structure. Originality incentives increase collective diversity relative to quality-only incentives, with more selective adoption of generated text. Human incentives can modify homogenization rather than merely accept it.
+N1  - Brief Prolific stories are not scientific discoveries or a long-run creative ecosystem. Diversity metrics, quality and originality are different outcomes. Some analyses are exploratory despite preregistration; mechanism interpretation is not itself a separately randomized intervention.
+KW  - diversity
+KW  - judgment
+KW  - cognition
+KW  - methods
+JO  - arXiv
+AN  - arXiv:2604.03529v1
+ER  - 
+
+TY  - ELEC
+ID  - yotzovfirm2026
+TI  - Firm Data on AI
+AU  - Yotzov, Ivan
+AU  - Barrero, Jose Maria
+AU  - Bloom, Nicholas
+AU  - Bunn, Philip
+AU  - Chawla, Chanya
+AU  - Davis, Steven J.
+AU  - Foster, Kevin M.
+AU  - Jalca, Aaron
+AU  - Meyer, Brent H.
+AU  - Mizen, Paul
+AU  - Navarrete, Michael A.
+AU  - Oh, Samil
+AU  - Garcia Loredo, Katia
+AU  - Reid, Monique
+AU  - Smietanka, Pawel
+AU  - Thwaites, Gregory
+AU  - Wang, Ben Zhe
+DA  - 2026-02
+N1  - Date basis: NBER issue and revision months; no exact day invented.
+PY  - 2026
+UR  - https://www.nber.org/papers/w34836
+AB  - The October revision covers nearly 9,000 executives in seven countries, with 78% reporting firm AI use. It reports modest retrospective productivity effects and little aggregate net employment effect, alongside expected gains and offsetting firm-level employment changes.
+N1  - Executive reports and forecasts, not audited causal effects or proof of no job displacement. Earlier roughly 6,000-executive/four-country findings are superseded for this intake. Full revised paper not read: ordinary web retrieval was blocked and Chrome exposed only a truncated abstract; the complete publisher-indexed abstract supplied the remaining claims and author list.
+KW  - business
+KW  - work
+KW  - productivity
+KW  - cost
+KW  - methods
+DO  - 10.3386/w34836
+JO  - NBER Working Paper 34836
+ER  - 
+
+TY  - ELEC
+ID  - bicktasks2026
+TI  - What Work Does Generative AI Do?
+AU  - Bick, Alexander
+AU  - Blandin, Adam
+AU  - Deming, David J.
+AU  - Schumacher, Tyler R.
+DA  - 2026-08
+N1  - Date basis: NBER issue month and SSRN Date Written; earlier Fed dissemination is separately dated July 2026.
+PY  - 2026
+UR  - https://www.nber.org/papers/w35677
+AB  - Nationally representative survey evidence links actual reported AI use to tasks and occupations. Adoption is broad but shallow and heterogeneous among similar workers. Occupational exposure scores and provider chat logs are not interchangeable with task-level adoption measures.
+N1  - Self-reported adoption, not a causal productivity or employment estimate. Public abstracts and metadata read, not the full paper; earlier Fed dissemination and later NBER/SSRN versions must not be counted as independent evidence or assumed textually identical.
+KW  - work
+KW  - business
+KW  - methods
+DO  - 10.3386/w35677
+JO  - NBER Working Paper 35677
+ER  - 
+
+TY  - ELEC
+ID  - countsintensification2026
+TI  - Does AI Actually Free up Workers' Time?
+AU  - Counts, Laura
+DA  - 2026-02-18
+N1  - Date basis: Berkeley byline and publication date.
+PY  - 2026
+UR  - https://vcresearch.berkeley.edu/news/does-ai-actually-free-workers-time
+AB  - Interview with researcher Aruna Ranganathan describes work expansion, blurred boundaries and multitasking in an eight-month study with Xingqi Maggie Ye. More than 40 interviews at a 200-person company suggest that enabling more work need not free workers' time.
+N1  - Public researcher interview, not a peer-reviewed causal estimate. Company size is not interview sample size. One setting and qualitative observations cannot establish population burnout prevalence or imply that all expanded work is unwanted. Proposed interventions remain untested here.
+KW  - work
+KW  - cognition
+KW  - business
+KW  - productivity
+JO  - UC Berkeley Research
+ER  - 
+
+TY  - ELEC
+ID  - coakleyrepro2026
+TI  - The shift toward open and reproducible AI research
+AU  - Coakley, Kevin L.
+AU  - Snelleman, Thijs
+AU  - Hoos, Holger
+AU  - Gundersen, Odd Erik
+DA  - 2026-10-22
+N1  - Date basis: Publisher publication date.
+PY  - 2026
+UR  - https://www.nature.com/articles/s44488-026-00015-x
+AB  - Analysis of 56,800 papers from five AI conferences, 2014-2024, finds improving artifact-sharing and documentation. An LLM-based classification pipeline makes large-scale meta-research possible; a manually labelled 160-paper sample checks its performance.
+N1  - Estimated reproducibility is a documentation-based proxy calibrated from earlier work, not actual rerunning of 56,800 studies. Trends and checklist associations do not establish policy causality. Published in 2026 but data end in 2024; classifier errors and changing conference composition matter.
+KW  - science
+KW  - ai-rd
+KW  - verification
+KW  - methods
+DO  - 10.1038/s44488-026-00015-x
+JO  - Communications AI & Computing
+ER  - 
+
+TY  - ELEC
+ID  - miaopaper2agent2026
+TI  - Reimagining research papers as interactive and reliable AI agents
+AU  - Miao, Jiacheng
+AU  - Davis, Joe R.
+AU  - Zhang, Yaohui
+AU  - Pritchard, Jonathan K.
+AU  - Zou, James
+DA  - 2026-09-16
+N1  - Date basis: Publisher version-of-record date, not acceptance or submission.
+PY  - 2026
+UR  - https://www.nature.com/articles/s41586-026-11044-y
+AB  - Paper2Agent turns paper-associated resources into callable tools. Seventy-four of 100 computational-biology papers were agentified; a tutorial-derived benchmark favored the structured approach over direct repository access. Missing artifacts and environment failures limited coverage.
+N1  - Developer-run benchmark, not an independent researcher productivity trial. Tutorial execution fidelity does not validate original science or demonstrate novel discovery. Success on the agentified subset must not hide unsuccessful papers; automated tool checks are narrower than scientific correctness.
+KW  - science
+KW  - agents
+KW  - verification
+KW  - methods
+KW  - productivity
+DO  - 10.1038/s41586-026-11044-y
+JO  - Nature
+ER  - 
+
+TY  - ELEC
+ID  - oviedoenergy2026
+TI  - Energy use of AI inference, efficiency pathways, and test-time scaling
+AU  - Oviedo, Felipe
+AU  - Kazhamiaka, Fiodar
+AU  - Choukse, Esha
+AU  - Kim, Allen
+AU  - Luers, Amy
+AU  - Nakagawa, Melanie
+AU  - Bianchini, Ricardo
+AU  - Lavista Ferres, Juan M.
+DA  - 2026-04
+N1  - Date basis: Microsoft Research identifies Joule April 2026; Crossref issue date is August 2026. Distinct online/issue timing retained without inventing an exact day.
+PY  - 2026
+UR  - https://www.microsoft.com/en-us/research/publication/energy-use-of-ai-inference-efficiency-pathways-and-test-time-scaling/
+AB  - Models optimized production-scale inference and efficiency pathways. Short-query energy can be substantially lower than poorly matched estimates, while long reasoning and agentic workloads increase demand. Per-query efficiency does not determine aggregate resource use.
+N1  - Microsoft-affiliated authors. Read public institutional abstract and related author repository description, not full journal text. Assumption-dependent modeled inference, not universal metering, marginal carbon or a full lifecycle assessment. Efficiency opportunities are not guaranteed reductions in total demand.
+KW  - sustainability
+KW  - cost
+KW  - agents
+KW  - methods
+KW  - business
+DO  - 10.1016/j.joule.2026.102430
+JO  - Joule
+ER  - 
+
+TY  - ELEC
+ID  - gmyrekdivide2026
+TI  - Disruption without dividend? - How the digital divide and task differences split GenAI's global impact
+AU  - Gmyrek, Paweł
+AU  - Viollaz, Mariana
+AU  - Winkler, Hernan
+DA  - 2026-03-17
+N1  - Date basis: ILO publication page, not the 27 March news announcement or January reproducibility-package production date.
+PY  - 2026
+UR  - https://www.ilo.org/publications/disruption-without-dividend-how-digital-divide-and-task-differences-split
+AB  - Across 135 countries, task composition and internet access qualify occupational exposure estimates. Connectivity gaps may block augmentation benefits while connected workers remain exposed to automation. Identical occupation labels do not imply identical tasks across economies.
+N1  - Potential exposure and infrastructure constraints, not observed job displacement, adoption or realized productivity. Read the institutional abstract and detailed findings, not the complete paper or reproducibility package. ILO and World Bank versions describe one study family, not independent replications.
+KW  - work
+KW  - business
+KW  - diversity
+KW  - methods
+DO  - 10.54394/00033147
+JO  - ILO Working Paper 166
+ER  - 
+
+TY  - ELEC
+ID  - myttonenergy2026
+TI  - Energy use of AI inference - estimates and efficiency opportunities
+AU  - Mytton, David
+DA  - 2026-05-18
+N1  - Date basis: Publisher date and named byline.
+PY  - 2026
+UR  - https://www.devsustainability.com/p/energy-use-of-ai-inference-estimates
+AB  - Explains why energy disclosures with different workload and accounting boundaries cannot be compared directly. Agent workflows may turn one user request into many inference, retrieval and verification steps, undermining simplistic per-query comparisons.
+N1  - Selected public explanatory sections read, not an independent experiment or a complete audit of every cited energy estimate. Discussion substantially concerns Oviedo and colleagues' paper and must not be counted as a second empirical result.
+KW  - sustainability
+KW  - cost
+KW  - agents
+KW  - methods
+KW  - business
+JO  - Developer Sustainability
+ER  - 
+
+TY  - ELEC
+ID  - aikidopython2026
+TI  - Node2Shell evolves to HTTP2Shell. Brotli flaw (CVE-2026-111497) blast radius affects many libraries & apps using HTTP.
+AU  - The Aikido Team
+DA  - 2026-10-23
+N1  - Date basis: Publisher explicitly distinguishes publication on 23 October from last update on 27 October.
+PY  - 2026
+UR  - https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497
+AB  - Explains Python and other downstream paths to the shared Brotli decoder, including optional dependencies and HTTP response decoding. Connects package updates with rebuilds and verification of running workloads.
+N1  - Commercial vendor promoting its own scanner and images. Installation is not sufficient evidence of reachable attacker-controlled decoding. Download counts are not exposed installations. Python decoder tests are not a complete RCE demonstration; dated no-exploitation remarks must not override current KEV status. Not every product or patch-table entry independently checked.
+KW  - security
+KW  - engineering
+KW  - verification
+KW  - methods
+JO  - Aikido Security
+ER  - 
+
+TY  - ELEC
+ID  - pythonbrotliadvisory2026
+TI  - Brotli: Out-of-bounds write in the Brotli decoder ("Node2Shell") also affects the PyPI Brotli package
+AU  - GitHub Advisory Database
+DA  - 2026-10-22
+N1  - Date basis: Advisory API published_at and updated_at, distinguished from package release or discovery dates.
+PY  - 2026
+UR  - https://github.com/advisories/GHSA-9v8h-qqgm-4m35
+AB  - Reviewed advisory maps affected PyPI brotli and brotlicffi packages to fixed versions 1.2.1 and 1.2.1.0. Supplies machine-readable package identity for dependency scanning.
+N1  - Not independent discovery or proof of exposure in every installed environment. GitHub's API cve_id is null despite the description and OSV mapping identifying the shared CVE. GitHub and PyPA/OSV differ on lower affected bounds; no silent reconciliation. Database presence does not guarantee a particular scanner has updated or checked all running copies.
+KW  - security
+KW  - engineering
+KW  - methods
+JO  - GitHub Advisory Database
+ER  - 
+
+TY  - ELEC
+ID  - narangbrotli2026
+TI  - Brotli2Shell: Frequently asked questions for Google Brotli decoder vulnerability (CVE-2026-111497)
+AU  - Narang, Satnam
+DA  - 2026-10-26
+N1  - Date basis: Publisher date and named author.
+PY  - 2026
+UR  - https://www.tenable.com/blog/brotli2shell-frequently-asked-questions-for-google-brotli-decoder-cve-2026-111497
+AB  - Maps Brotli2Shell, Node2Shell, HTTP2Shell and Broccoli2Shell to one CVE and surveys downstream exposure and release paths.
+N1  - Cross-product synthesis, not independent discovery or reproduction of every affected product. Its 26 October statement that the CVE was not in KEV is superseded by CISA's 27 October addition. Linked third-party exploitation claims retain their original uncertainty.
+KW  - security
+KW  - engineering
+KW  - methods
+JO  - Tenable Research Special Operations
+ER  - 
+
+TY  - ELEC
+ID  - phpoom2026
+TI  - RCE via OOM corruption
+AU  - The PHP Group
+DA  - 2026-10-21
+N1  - Date basis: Maintainer advisory published_at verified through GitHub API.
+PY  - 2026
+UR  - https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w
+AB  - Maintainer-confirmed PHP memory-corruption issue associated with out-of-memory handling and unauthenticated remote code execution under affected conditions.
+N1  - Affected versions and demonstrated paths do not count vulnerable websites or successful compromises. Advisory inspected, exploit not reproduced.
+KW  - security
+KW  - engineering
+KW  - verification
+JO  - php/php-src security advisories
+ER  - 
+
+TY  - ELEC
+ID  - phpstale2026
+TI  - RCE via stale global state
+AU  - The PHP Group
+DA  - 2026-10-21
+N1  - Date basis: Maintainer advisory published_at verified through GitHub API.
+PY  - 2026
+UR  - https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp
+AB  - Documents stale request-owned state surviving fatal-error cleanup and subsequent unsafe reuse, with configuration-dependent memory disclosure, corruption or code execution.
+N1  - Not a universal exploitability claim. Separate variants and configuration requirements matter; later PHP notices must also be consulted. Exploit not reproduced.
+KW  - security
+KW  - engineering
+KW  - verification
+JO  - php/php-src security advisories
+ER  - 
+
+TY  - ELEC
+ID  - phpfoundation2026
+TI  - Today's PHP Security Release, and How We're Strengthening PHP Security
+AU  - The PHP Foundation
+DA  - 2026-10-21
+N1  - Date basis: Publisher date and corporate byline.
+PY  - 2026
+UR  - https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/
+AB  - Traces signs of the OOM issue to 2024, subsequent AI-assisted exploit demonstrations, resource and decision bottlenecks, fixes and disrupted disclosure.
+N1  - Participant account, not an independent incident investigation. Claims about other parties' disclosure conduct remain attributed; no causal attribution of attacks to a particular leak is established.
+KW  - security
+KW  - engineering
+KW  - governance
+KW  - work
+JO  - The PHP Foundation
+ER  - 
+
+TY  - ELEC
+ID  - phptriage2026
+TI  - How the PHP Security Team Handles Your Reports
+AU  - Daubois, Alexandre
+DA  - 2026-10-14
+N1  - Date basis: Publisher date and named byline.
+PY  - 2026
+UR  - https://thephp.foundation/blog/2026/10/14/how-the-php-security-team-handles-your-reports/
+AB  - Describes human reproduction and classification of security reports, welcoming validated AI-assisted submissions while reporting 15 published CVEs and 106 closed non-vulnerability, duplicate or non-reproducing reports since July.
+N1  - The 106 are not an AI false-positive count or rate: submissions have mixed origins and outcomes. Not a measured workload comparison with a no-AI counterfactual.
+KW  - security
+KW  - governance
+KW  - verification
+KW  - work
+JO  - The PHP Foundation
+ER  - 
+
+TY  - ELEC
+ID  - califphp2026
+TI  - PHP2Shell: A tale of two PHP remote vulnerabilities
+AU  - Austin, Ryan
+DA  - 2026-10-21
+N1  - Date basis: Dated entry in Calif's research index; write-up credits Ryan Austin. August discovery dates are not publication dates.
+PY  - 2026
+UR  - https://calif.io/php2shell/
+AB  - Describes human-directed AI-assisted variant analysis informed by PHP vulnerability history, leading to reproducible exploit paths and coordinated reporting.
+N1  - Researcher account without a controlled human-only comparison. Initial discovery used generally available models; human expertise and target selection remain material. Technical claims not independently reproduced here.
+KW  - security
+KW  - engineering
+KW  - judgment
+KW  - verification
+JO  - Calif Research
+ER  - 
+
+TY  - ELEC
+ID  - wizphp2026
+TI  - PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet
+AU  - Tzadik, Sagi
+AU  - Tamari, Shir
+AU  - Ohfeld, Nir
+AU  - Schwartz, Tomer
+DA  - 2026-10-21
+N1  - Date basis: Publisher author list and date.
+PY  - 2026
+UR  - https://www.wiz.io/blog/php2shell-php-rce
+AB  - Reports AI-assisted discovery, adaptation and lab demonstrations of PHP exploit chains across representative applications, with a responsible-disclosure timeline.
+N1  - Title overgeneralizes prevalence as affected share. Selected demonstrations are not an internet-wide compromise census. Research-effort comparisons are retrospective estimates, not randomized evidence; commercial and model-provider interests apply.
+KW  - security
+KW  - engineering
+KW  - verification
+KW  - methods
+JO  - Wiz Research
+ER  - 
+
+TY  - ELEC
+ID  - awsphp2026
+TI  - Amazon Threat Intelligence identifies PHP2Shell exploitation prior to public disclosure in MadPot
+AU  - Moses, CJ
+DA  - 2026-10-21
+N1  - Date basis: Publisher date and CJ Moses byline.
+PY  - 2026
+UR  - https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/
+AB  - Reports a PHP2Shell exploitation attempt in MadPot telemetry on 17 October, before public disclosure, while leaving real-world success and the actor's information source unresolved.
+N1  - Attempt is not confirmed compromise. Anonymized infrastructure does not establish attribution, a leak source or AI use by an attacker. No representative attack-success denominator.
+KW  - security
+KW  - methods
+KW  - governance
+JO  - AWS Security Blog
+ER  - 
+
+TY  - ELEC
+ID  - crowdphp2026
+TI  - Obstacles to Weaponizing PHP2Shell Likely Constrain Immediate Widespread Exploitation
+AU  - Duque, Jaime
+AU  - Conrad, Brenden
+DA  - 2026-10-23
+N1  - Date basis: Publisher date and author block.
+PY  - 2026
+UR  - https://www.crowdstrike.com/en-us/blog/obstacles-to-weaponizing-php2shell-likely-constrain-exploitation/
+AB  - Separates crash demonstrations, laboratory RCE and reliable exploitation across deployments; reports no successful wild exploitation observed in its scope as of 23 October.
+N1  - Dated sensor-limited negative observation, not proof of no exploitation globally. Later KEV entries supersede a present-tense no-exploitation claim, without invalidating the earlier observation.
+KW  - security
+KW  - verification
+KW  - methods
+JO  - CrowdStrike
+ER  - 
+
+TY  - ELEC
+ID  - wizphptel2026
+TI  - PHP2Shell: Exploitation Attempts and Remediation Trends
+AU  - Shriki, Yaara
+AU  - Dorfman, Shahar
+AU  - Blachsan, Alma
+AU  - Samuel, Yaron
+DA  - 2026-10-27
+N1  - Date basis: Publisher time element and bylines inspected in Chrome.
+PY  - 2026
+UR  - https://www.wiz.io/blog/php2shell-exploitation-so-far
+AB  - Reports unsuccessful chains in its own telemetry, acknowledges stronger public honeypot RCE evidence elsewhere, and describes declining observed exposure without attributing the decline solely to patches.
+N1  - Own telemetry is not global absence. Changing coverage, network restriction and retirement affect exposure trends. Public honeypot success under favorable conditions does not establish universal reliability.
+KW  - security
+KW  - verification
+KW  - methods
+JO  - Wiz Research
+ER  - 
+
+TY  - ELEC
+ID  - censysphp2026
+TI  - Censys PHP2Shell Exposure Tracker
+AU  - Censys
+DA  - 2026-10-27
+N1  - Date basis: Dated observation of evolving dashboard, not a claimed first-publication date.
+PY  - 2026
+UR  - https://php2shell.censys.com/
+AB  - Provides version-inferred service exposure and observed transitions to fixed versions, with explicit qualifications about hidden versions, backports, scan lag and counting units.
+N1  - Services are not unique websites, machines or organizations. Reported versions are not exploitability tests. Detection changes and hidden versions limit inference; observed upgrades lag actual deployment.
+KW  - security
+KW  - methods
+KW  - verification
+JO  - Censys
+ER  - 
+
+TY  - ELEC
+ID  - w3php2026
+TI  - Usage statistics of PHP for websites
+AU  - W3Techs
+DA  - 2026-10-27
+N1  - Date basis: Observation date for a daily-updated statistics page, not its launch date.
+PY  - 2026
+UR  - https://w3techs.com/technologies/details/pl-php
+AB  - Observed page reports PHP usage among websites whose server-side programming language is known; this denominator qualifies the approximately 70 percent headline.
+N1  - Prevalence is neither vulnerable-version exposure nor compromise. Detection and sampling matter; the reported share is not all websites without qualification.
+KW  - security
+KW  - methods
+KW  - engineering
+JO  - W3Techs / Q-Success
+ER  - 
+
+TY  - ELEC
+ID  - nodeoct2026
+TI  - Wednesday, October 21, 2026 Security Releases
+AU  - The Node.js Project
+DA  - 2026-10-21
+N1  - Date basis: Maintainer heading and repository metadata.
+PY  - 2026
+UR  - https://nodejs.org/en/blog/vulnerability/october-2026-security-releases
+AB  - Documents the bundled Brotli decoder memory-corruption vulnerability and credits OpenAI Codex Security researchers Khai Tran and Sylvie Mayer; also lists unrelated security fixes.
+N1  - AI-associated reporting credit does not establish fully autonomous discovery or an AI attribution for every fix in the release. Exposure requires processing attacker-controlled Brotli input; advisory is not an incident census.
+KW  - security
+KW  - engineering
+KW  - verification
+JO  - Node.js
+ER  - 
+
+TY  - ELEC
+ID  - dotnetbrotli2026
+TI  - Microsoft Security Advisory CVE-2026-111497 - .NET Brotli Decoder Out-of-bounds Write Vulnerability
+AU  - Microsoft
+DA  - 2026-10-25
+N1  - Date basis: Maintainer advisory publication and revision date.
+PY  - 2026
+UR  - https://github.com/dotnet/runtime/security/advisories/GHSA-p3jp-9v83-76w9
+AB  - Shows the same Brotli flaw propagating into .NET, with exposure depending on enabled or explicit decompression of attacker-controlled input, not merely installation.
+N1  - Not a separate discovery or universal ASP.NET exposure. Default decompression settings and deployment style matter; severity scores from different CVSS versions must not be directly ranked.
+KW  - security
+KW  - engineering
+KW  - verification
+JO  - dotnet/runtime security advisories
+ER  - 
+
+TY  - ELEC
+ID  - mozhardening2026
+TI  - Hardening Firefox with Anthropic's Red Team
+AU  - Grinstead, Brian
+AU  - Holler, Christian
+DA  - 2026-03-06
+N1  - Date basis: Publisher calendar date and named authors.
+PY  - 2026
+UR  - https://blog.mozilla.org/en/firefox/hardening-firefox-anthropic-red-team/
+AB  - Mozilla confirms validation, fixes and 22 CVEs including 14 high-severity bugs arising from collaboration with Anthropic, emphasizing reproducible reports and joint engineering.
+N1  - Selected collaboration, not randomized comparison with human-only review. Report, crash, bug and CVE counts are different units; no independent estimate of prevented harm or net labor savings.
+KW  - security
+KW  - engineering
+KW  - verification
+KW  - work
+JO  - Mozilla
+ER  - 
+
+TY  - ELEC
+ID  - mozzero2026
+TI  - The zero-days are numbered
+AU  - Holley, Bobby
+DA  - 2026-04-21
+N1  - Date basis: Publisher calendar date and named author.
+PY  - 2026
+UR  - https://blog.mozilla.org/en/firefox/ai-security-zero-day-vulnerabilities/
+AB  - Reports 271 vulnerability fixes from an initial Mythos Preview evaluation in Firefox 150 and offers an optimistic defense-first interpretation of cheaper discovery.
+N1  - Maintainer testimony supports this case, not the forecast that all bugs can be found or defenders will necessarily win. Earlier 22 findings and this later batch must not be conflated; no global risk trend is measured.
+KW  - security
+KW  - engineering
+KW  - judgment
+JO  - Mozilla
+ER  - 
+
+TY  - ELEC
+ID  - anthropicndays2026
+TI  - Measuring LLMs' impact on N-day exploits
+AU  - Xiao, Winnie
+AU  - Abbott, Tim
+AU  - Carlini, Nicholas
+AU  - Cheng, Newton
+AU  - Forsythe, David
+AU  - Lucas, Keane
+AU  - Nasr, Milad
+AU  - Sakhuja, Shikhar
+DA  - 2026-06-08
+N1  - Date basis: Publisher publication date and author list.
+PY  - 2026
+UR  - https://www.anthropic.com/research/n-days
+AB  - Reports exploitation outcomes on 18 Firefox-engine and 21 Windows-kernel patches, with distinct crash and code-execution or privilege-escalation endpoints. Addresses the patch gap rather than unknown-bug discovery.
+N1  - Developer-run selected-task evaluation with prepared artifacts, large token budgets, retries and some safeguards disabled. Standalone engine and local privilege escalation are not complete remote intrusion campaigns. Best-trial times and API charges are not representative operational costs; no independent replication performed here.
+KW  - security
+KW  - agents
+KW  - methods
+KW  - verification
+JO  - Anthropic Frontier Red Team
+ER  - 
+
+TY  - ELEC
+ID  - openaiphp2026
+TI  - Patch the Planet: global response coordination as agents uncover critical vulnerabilities
+AU  - OpenAI
+DA  - 2026-10-21
+N1  - Date basis: Publisher date and corporate authorship.
+PY  - 2026
+UR  - https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/
+AB  - Describes a maintainer-led coordinated response and proposes a framework connecting validation, advance preparation, mitigation and deployment of fixes.
+N1  - Interested-party process account, not causal evidence of reduced losses. Its defender-first framing must be qualified by historical prior knowledge and later telemetry; funding and access commitments are not delivered outcomes.
+KW  - security
+KW  - governance
+KW  - verification
+KW  - work
+JO  - OpenAI
+ER  - 
+
+TY  - ELEC
+ID  - cisakev2026
+TI  - Known Exploited Vulnerabilities Catalog: selected PHP and Brotli entries, 27 October 2026 snapshot
+AU  - Cybersecurity and Infrastructure Security Agency
+DA  - 2026-10-27
+N1  - Date basis: Observed catalog version 2026.10.27, not the catalog's original launch date.
+PY  - 2026
+UR  - https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+AB  - Official catalog lists both PHP2Shell CVEs added on 26 October and the Brotli CVE on 27 October. Supplies dated known-exploitation status, not an estimate of attack prevalence.
+N1  - Catalog inclusion does not specify total compromises, affected share, attribution, AI use in attacks or exploit reliability across deployments. Earlier absence is not proof of no exploitation. Remediation deadlines have a defined policy scope, not a universal rule for all readers.
+KW  - security
+KW  - verification
+KW  - methods
+JO  - CISA
+ER  - 
+
+TY  - ELEC
+ID  - phpupdates2026
+TI  - PHP: News Archive - 2026
+AU  - The PHP Group
+DA  - 2026-10-26
+N1  - Date basis: Latest selected security notice dated 26 October; scope also includes 21 and 23 October notices, not the entire archive.
+PY  - 2026
+UR  - https://www.php.net/archive/2026.php
+AB  - Distinguishes the 21 October PHP2Shell fixes, a separate unusual-configuration session issue announced on 23 October, and 26 October Windows package rebuilds updating the bundled Brotli decoder.
+N1  - Selected dated notices, not a single new discovery. Source-runtime version alone may not identify a rebuilt Windows dependency; mitigations and vendor backports need deployment-specific assessment. No new CVE-2026-115560 discovery attribution is inferred.
+KW  - security
+KW  - engineering
+KW  - verification
+JO  - PHP.net
+ER  - 
+
+TY  - ELEC
+ID  - sonpatching2026
+TI  - Bank of America hired 1,000 contractors to patch software flaws exposed by Anthropic's Mythos
+AU  - Son, Hugh
+DA  - 2026-10-14
+N1  - Date basis: Publisher timestamp: published 14 October 2026, 2:47 PM EDT; updated the same day, 4:06 PM EDT.
+PY  - 2026
+UR  - https://www.cnbc.com/2026/10/14/anthropic-mythos-bank-of-america-hiring-cost.html
+AB  - Reports Moynihan's account of 1,000 contractors added in Q2 for patching alongside 3,000 existing staff, illustrating remediation demand after AI-enabled vulnerability discovery. Internal AI savings are management projections, not audited net benefits.
+N1  - Single-company executive account, not an independent security audit or causal employment study. Reported Q3 expense combines software remediation and anti-money-laundering compliance; it is not a Mythos-only cost. Exposed flaws are not necessarily AI-created flaws. No vulnerability-level validation, measured avoided losses or realized net AI return is supplied. Employee headcount excludes an unknown broader contractor population; no causal workforce conclusion follows.
+KW  - security
+KW  - engineering
+KW  - cost
+KW  - work
+KW  - business
+KW  - verification
+JO  - CNBC
+ER  - 
+
+TY  - ELEC
+ID  - vandenbergagents2026
+TI  - The Mythical Man-Month in the age of AI
+AU  - van den Berg, Jan
+DA  - 2026-10-27
+N1  - Date basis: Publisher time element: 27 October 2026; named site banner and footer establish author.
+PY  - 2026
+UR  - https://j11g.com/the-mythical-man-month-in-the-age-of-ai
+AB  - Argues that agents relocate rather than eliminate coordination overhead: sequential dependencies, requirements, review and integration remain constraints on useful parallelism.
+N1  - Short analogy and anecdote, not a multi-agent experiment or estimate of scaling losses. Claims of near-instant onboarding and inevitable conflicting edits are rhetorical generalizations, not measured properties of all agents.
+KW  - agents
+KW  - engineering
+KW  - productivity
+KW  - verification
+JO  - Jan van den Berg
+ER  - 
+
+TY  - ELEC
+ID  - openaiunderstanding2026
+TI  - Working with academic communities to build scientific understanding
+AU  - OpenAI
+DA  - 2026-10-26
+N1  - Date basis: Publisher date and corporate author block, not URL wording.
+PY  - 2026
+UR  - https://openai.com/index/building-scientific-understanding-with-academic-communities/
+AB  - Announces mathematical, complexity-theoretic and physics claims alongside three expert-engagement strategies, distinguishing model output from scientific understanding. Useful as a disclosure and stewardship case, not independent validation.
+N1  - Interested-party account. Proofs were not independently checked or Lean rebuilt. Named participation is not endorsement. Existence of pure Yang-Mills is not the full existence-and-mass-gap Millennium problem; no practical algorithmic gain is established here.
+KW  - mathematics
+KW  - science
+KW  - verification
+KW  - governance
+KW  - judgment
+JO  - OpenAI
+ER  - 
+
+TY  - ELEC
+ID  - voytkoquality2026
+TI  - Software may be getting worse, but it used to be horrible
+AU  - Voytko, Jake
+DA  - 2026-10-27
+N1  - Date basis: Publisher byline and time element: Jake Voytko, October 27, 2026.
+PY  - 2026
+UR  - https://www.bitlog.com/2026/10/27/software-may-be-getting-worse-but-it-used-to-be-horrible/
+AB  - Challenges nostalgic accounts of historical software quality through recollections of crashes, lost work, insecurity and distribution problems, while retaining concern about AI-era quality and loss of understanding.
+N1  - Selected memories, not a longitudinal quality dataset or an AI treatment comparison. Author flags uncertainty about a game anecdote. Mixes software, hardware and user-experience failures; code-volume arithmetic does not measure escaped defect rates, severity or user harm.
+KW  - engineering
+KW  - quality
+KW  - methods
+JO  - bitlog.com
+ER  - 
+
+TY  - JOUR
+ID  - karkideskilling2026
+TI  - Who is Responsible for Tackling Professional Deskilling?
+AU  - Kärki, Kaisa
+DA  - 2026-09-23
+N1  - Date basis: Publisher Published Online date: 23 September 2026; accepted 10 September, received 1 June.
+PY  - 2026
+UR  - https://www.degruyterbrill.com/document/doi/10.1515/humaff-2026-0080/html
+AB  - Argues that hard-to-notice skill decay and overreliance make preservation of professional capabilities a collective responsibility. Recommends profession-led identification and protection of core skills, including opportunities for novices to learn.
+N1  - Philosophical argument drawing on heterogeneous studies, not a new experiment or pooled estimate. Its characterization of Lee et al. as critical-thinking decay exceeds what that self-report survey establishes. Clinical, aviation and programming outcomes are not interchangeable; mitigation effectiveness needs evaluation.
+KW  - learning
+KW  - cognition
+KW  - governance
+KW  - work
+KW  - trust
+DO  - 10.1515/humaff-2026-0080
+JO  - Human Affairs
+ER  - 
+
+TY  - ELEC
+ID  - stewartbuyouts2026
+TI  - Microsoft is offering buyouts to around 60,000 employees. Read the memo.
+AU  - Stewart, Ashley
+DA  - 2026-10-26
+N1  - Date basis: Publisher byline and timestamp: 26 October 2026, 4:30 PM GMT+1.
+PY  - 2026
+UR  - https://www.businessinsider.com/microsoft-is-offering-buyouts-read-the-memo-2026-10
+AB  - Reports a Microsoft voluntary-exit offer with approximately 60,000 eligible employees. Retain as workforce context alongside the public company memo and GeekWire reporting, not as evidence of that many departures or AI-caused job replacement.
+N1  - Chrome DOM exposed article and memo text, but a visible subscription overlay prevents certifying an unrestricted full-text reading. Current appraisal relies on identity/headline and separately accessible crosschecks, not inaccessible severance detail. Eligibility is not uptake, realized cuts, productivity or causal displacement.
+KW  - work
+KW  - business
+KW  - governance
+JO  - Business Insider
+ER  - 
+
+TY  - ELEC
+ID  - colemanexit2026
+TI  - Introducing a Voluntary Exit Offer
+AU  - Coleman, Amy
+DA  - 2026-10-26
+N1  - Date basis: Official Microsoft Blog publication date and named executive author.
+PY  - 2026
+UR  - https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/
+AB  - Public version of Amy Coleman's employee communication confirms a voluntary exit program for participating teams in four countries at level 70 and below.
+N1  - Company framing, edited slightly for external use. Does not supply the 60,000 count, uptake, realized departures or an AI productivity/displacement estimate. Not an independent confirmation of the internal memo's unedited wording.
+KW  - work
+KW  - business
+KW  - governance
+JO  - The Official Microsoft Blog
+ER  - 
+
+TY  - ELEC
+ID  - bishopbuyouts2026
+TI  - Microsoft makes new 'voluntary exit' offer to about a quarter of its workforce, including some execs
+AU  - Bishop, Todd
+DA  - 2026-10-26
+N1  - Date basis: Publisher byline: Todd Bishop, 26 October 2026, 8:57 am.
+PY  - 2026
+UR  - https://www.geekwire.com/2026/microsoft-makes-new-voluntary-exit-offer-to-more-than-a-quarter-of-its-workforce-including-some-execs/
+AB  - Reports Microsoft's confirmation that approximately 60,000 employees are eligible, without a numerical uptake projection. Supplies accessible corroboration of the offer, not a count of completed exits.
+N1  - Event reporting and company statements, not causal evidence about AI or audited eventual departures. Memo/report coverage concerns one event and must not be counted as independent studies of employment effects. Company expectations remain forecasts.
+KW  - work
+KW  - business
+JO  - GeekWire
+ER  - 
+
+TY  - ELEC
+ID  - slokpayoff2026
+TI  - No Signs of AI Payoff Outside the Tech Sector
+AU  - Slok, Torsten
+DA  - 2026-10-24
+N1  - Date basis: Publisher-displayed article date and author block.
+PY  - 2026
+UR  - https://www.apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector
+AB  - Uses aggregate corporate and productivity indicators to argue that a broad financial payoff is not evident. Useful as a macro-level challenge, not identification of zero AI returns.
+N1  - Mag 7 versus the remaining S&P constituents is not a clean technology/non-technology comparison. No no-AI counterfactual, adoption-level design or causal ROI estimate is supplied. Raw inputs were not reconstructed; Apollo has commercial interests. Charts are not redistributed.
+KW  - business
+KW  - productivity
+KW  - methods
+JO  - Apollo: The Daily Spark
+ER  - 
+
+TY  - ELEC
+ID  - woolfcheap2026
+TI  - OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?
+AU  - Woolf, Max
+DA  - 2026-10-25
+N1  - Date basis: Publisher-displayed publication date and author biography.
+PY  - 2026
+UR  - https://minimaxir.com/2026/10/cheap-llms/
+AB  - Explains advertised model-price reductions through competition and caching. Useful for distinguishing token rates, workload costs and aggregate spending; market and profitability explanations remain hypotheses.
+N1  - Selected prices and practitioner experience, not a causal market study. Token-volume shares are not dollar shares. Future prices, switching costs and supplier margins cannot be inferred from provider counts or current rate cards. Not every historical announcement was independently checked.
+KW  - cost
+KW  - business
+KW  - engineering
+KW  - methods
+JO  - Max Woolf's Blog
+ER  - 
+
+TY  - ELEC
+ID  - strogatzfuture2026
+TI  - A Mathematician Reads the AI Future
+AU  - Strogatz, Steven
+DA  - 2026-10-25
+N1  - Date basis: Local Chrome publisher heading, Steven Strogatz byline and timestamp: 25 October 2026, 8 AM ET.
+N1  - Document inspection: user-supplied-pdf-plus-local-chrome, 2026-10-26; SHA-256 a6e8b374b0fb539845621e8fb21fdeb059192c52d8c39ddf0f7b358350f9bc5a. Scope: Full essay: identity and date on page 1, body on pages 2-8, author biography on page 9; page 10 contains only print headers/footers. PDF metadata identifies the user as print creator, not article author. No mathematical proof independently checked.. Artifact not redistributed.
+PY  - 2026
+UR  - https://www.theatlantic.com/ideas/2026/10/ai-math-human-future/689133/
+AB  - Strogatz distinguishes obtaining mathematical results from understanding them and from the human experience of discovery. Alongside anxiety about research careers and training, he describes Townsend's constructive program of AI-assisted problem solving, question selection, theory building and interpretation. Reported reactions illustrate contested purposes of mathematical work, not a consensus or a measured learning effect.
+N1  - Expert essay with selected first-person accounts, not a representative survey, causal study or proof verification. Numerical breakthrough announcements and reported problem solutions are not independently validated by reading this essay. Cornell events and correspondence remain attributed reporting; the pure/applied distinction is an interpretive simplification, not an established taxonomy of attitudes. Concerns about training and careers are not measured long-run outcomes. A user-supplied Safari printout enabled full-text reading; the publisher page may remain subscription-restricted.
+KW  - mathematics
+KW  - science
+KW  - judgment
+KW  - work
+KW  - learning
+JO  - The Atlantic
+ER  - 
+
+TY  - ELEC
+ID  - baimehomework2026
+TI  - AI use leads UC Berkeley math professor to see ‘no point’ in grading homework
+AU  - Baime, Audrey
+N1  - Currently unverified for this release: access blocked; retained as context by explicit editorial decision, not manual confirmation.
+DA  - 2026-10-23
+N1  - Date basis: Article byline and 23 October date in Chrome, distinguished from the site's current-day masthead.
+PY  - 2026
+UR  - https://www.dailycal.org/news/campus/academics/ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading-homework/article_bdf1eae2-c08b-491f-b9f1-81a7cea177de.html
+AB  - Reports Richard Borcherds's shift from correctness-based homework marking to completion credit, alongside concerns about AI and accounts of course-level policy discretion.
+N1  - One reported interview, not a learning experiment or evidence that Berkeley abolished homework grading. Completion credit remains. Predictions about future mathematicians and claims about detector suitability are attributed statements, not independently established outcomes.
+KW  - mathematics
+KW  - science
+KW  - learning
+KW  - methods
+KW  - governance
+JO  - The Daily Californian
+ER  - 
+
+TY  - ELEC
+ID  - reutersitcontracts2026
+TI  - AI reshapes India's IT services sector contracts as clients demand more for less
+AU  - Sai Ishwarbharath B
+AU  - Abhirami G
+AU  - Haripriya Suresh
+PB  - Reuters
+DA  - 2026-08-21
+N1  - Date basis: Date of the inspected Reuters syndication in The Star: 21 August 2026, with the same dateline. Original supplied Reuters URL contains 20 August; MarketScreener displays a 20 August US-edition timestamp. Citation dates the inspected edition rather than inferring a contradiction.
+PY  - 2026
+UR  - https://www.thestar.com.my/tech/tech-news/2026/08/21/ai-reshapes-india039s-it-services-sector-contracts-as-clients-demand-more-for-less
+AB  - Reports pricing pressure, outcome-linked fees, insourcing and shorter contracts in Indian IT services. It motivates separating productivity gains from the share of benefits captured by suppliers.
+N1  - Interviews and partly anonymous contract accounts, not audited customer savings or a causal industry estimate. Requested discounts and promised future gains are not realized results. One reported TCS percentage concerns its business-services segment, not all contracts. Syndications are one report, not independent confirmations.
+KW  - engineering
+KW  - business
+KW  - cost
+KW  - work
+KW  - productivity
+JO  - Reuters (syndicated by The Star)
+ER  - 
+
+TY  - ELEC
+ID  - opus55pricing2026
+TI  - Claude Opus 5.5
+AU  - Anthropic
+DA  - 2026-09-22
+N1  - Date basis: Dated official release page and its pricing table.
+PY  - 2026
+UR  - https://www.anthropic.com/claude-opus-5-5
+AB  - Primary snapshot of advertised Opus 5.5 token rates and their comparison with Opus 5. Used for price verification, not independent validation of vendor performance claims.
+N1  - Advertised API rates do not establish actual enterprise invoices, provider margins, future prices or total project cost. Workload savings and capability comparisons on the page are vendor estimates, not findings replicated by this review.
+KW  - cost
+KW  - business
+KW  - engineering
+JO  - Anthropic
+ER  - 
+
+TY  - ELEC
+ID  - vercelindex2026
+TI  - Open weight takes 71.5% of tokens and 23% of spend
+AU  - Charles, Amelia
+AU  - Arora, Harpreet
+DA  - 2026-10-15
+N1  - Date basis: Publisher author block and 15 October 2026 date; measurement period extends through September 2026.
+PY  - 2026
+UR  - https://vercel.com/blog/ai-gateway-production-index-october-2026
+AB  - Within one gateway, reported average token prices fall while estimated aggregate spending grows. Its methodology separates token volume from list-price-imputed spending.
+N1  - Not a representative sample of all AI users. Spending is estimated using published prices, not actual bills; model mix, changing definitions and revised history affect comparisons. Counts combine several token categories. This does not establish quality-adjusted task savings or ROI.
+KW  - cost
+KW  - business
+KW  - methods
+JO  - Vercel AI Gateway Production Index
+ER  - 
+
+TY  - ELEC
+ID  - luuambitious2026
+TI  - “We should be more ambitious with the software we build”
+AU  - Luu, Dan
+DA  - 2026-10-24
+N1  - Date basis: Publisher RSS entry at https://danluu.com/atom.xml: pubDate Sat, 24 Oct 2026 00:00:00 +0000; entry link and guid match the essay. The endpoint contains RSS XML, despite its filename.
+PY  - 2026
+UR  - https://danluu.com/ambitious/
+AB  - Argues that AI expands feasible software projects, not merely task speed; pairs practical examples with verification constraints and Kreinin's caution about excessive ambition.
+N1  - Selected practitioner accounts, not a controlled effect. The author discloses limited benchmarking. Personal-tool usability does not establish production readiness; quoted discussion is not a separate study. Model, speed and cost claims are not independently reproduced here.
+KW  - engineering
+KW  - productivity
+KW  - business
+KW  - cost
+KW  - verification
+KW  - judgment
+JO  - Dan Luu
+ER  - 
+
+TY  - ELEC
+ID  - pgrustspgist2026
+TI  - Re: BUG #19597: getQuadrant: impossible case is reachable
+AU  - Tiwari, Ayush
+DA  - 2026-08-02
+N1  - Date basis: Official PostgreSQL mailing-list archive: message date and Message-ID.
+PY  - 2026
+UR  - https://www.postgresql.org/message-id/CAJTYsWXFmxSc60e1Kj29QFtaRn5P28prg40sVVGhHyg8dF0VgQ@mail.gmail.com
+AB  - Tiwari reports reproducing Malis's SP-GiST numerical-boundary bug on upstream master and proposes a patch. This supports the existence of a concrete validation outcome, not a general AI effect.
+N1  - We read the messages but did not run the reproducer, inspect the attachment or establish a merged fix. Neither message isolates AI's causal contribution or validates pgrust's overall compatibility, performance or production readiness.
+KW  - engineering
+KW  - quality
+KW  - verification
+JO  - PostgreSQL mailing-list archive
+ER  - 
+
+TY  - ELEC
+ID  - pgrustformat2026
+TI  - Re: BUG #19594: to_char/jsonpath format cache serves a format tree parsed in the wrong strict-mode
+AU  - Rachitskiy, Andrey
+DA  - 2026-08-01
+N1  - Date basis: Official PostgreSQL mailing-list archive: message date and Message-ID.
+PY  - 2026
+UR  - https://www.postgresql.org/message-id/CAB8bMit-UFnAz0C%2Bi-0DCo3O7Dzq-%2B0C75z78W-MpJMyW%2BcztA@mail.gmail.com
+AB  - Rachitskiy agrees with Malis's cache-mode analysis, supplies a patch and regression test, and requests review. This corroborates a specific report reaching technical follow-up.
+N1  - A proposed patch is not proof of a merged or deployed fix. Attachments were not independently evaluated. The discussion does not identify a counterfactual without AI or establish overall project quality.
+KW  - engineering
+KW  - quality
+KW  - verification
+JO  - PostgreSQL mailing-list archive
+ER  - 
+
+TY  - ELEC
+ID  - torvaldstools2026
+TI  - Re: [PATCH] docs: remove Assisted-by references
+AU  - Torvalds, Linus
+N1  - Currently unverified for this release: access blocked; retained as context by explicit editorial decision, not manual confirmation.
+DA  - 2026-10-13
+N1  - Date basis: Message Date header displayed in local Chrome: 13 October 2026, 13:45:09 -0700. Not the archive update date.
+PY  - 2026
+UR  - https://lkml.org/lkml/2026/10/13/3242
+AB  - Torvalds opposes categorical tool bans and argues that contributors should understand their changes regardless of the tools used. His compiler and editor analogies defend tool use; they do not measure AI reliability or productivity.
+N1  - A maintainer's normative position in a contested thread, not an experiment, representative survey or proof of a merged policy change. Understanding is asserted as an expectation, not independently measured.
+KW  - engineering
+KW  - governance
+KW  - judgment
+KW  - learning
+JO  - Linux Kernel Mailing List
+ER  - 
+
+TY  - ELEC
+ID  - pincharttools2026
+TI  - Re: [PATCH] docs: remove Assisted-by references
+AU  - Pinchart, Laurent
+N1  - Currently unverified for this release: access blocked; retained as context by explicit editorial decision, not manual confirmation.
+DA  - 2026-10-13
+N1  - Date basis: Message Date header displayed in local Chrome: 13 October 2026, 22:16:28 +0200.
+PY  - 2026
+UR  - https://lkml.org/lkml/2026/10/13/3226
+AB  - Pinchart argues that explicit expectations retain value despite imperfect enforcement and questions AI-written commit explanations. The quoted exchange proposes human-written rationale as a way to discourage submissions that their senders do not understand.
+N1  - Does not establish that manual writing guarantees understanding or that generated prose can be reliably detected. References to Mesa are the participant's comparison, not an independently checked Mesa-policy citation.
+KW  - engineering
+KW  - governance
+KW  - learning
+KW  - trust
+JO  - Linux Kernel Mailing List
+ER  - 
+
+TY  - ELEC
+ID  - cooktools2026
+TI  - Re: [PATCH] docs: remove Assisted-by references
+AU  - Cook, Kees
+N1  - Currently unverified for this release: access blocked; retained as context by explicit editorial decision, not manual confirmation.
+DA  - 2026-10-14
+N1  - Date basis: Message Date header displayed in local Chrome: 14 October 2026, 11:47:46 -0700.
+PY  - 2026
+UR  - https://lkml.org/lkml/2026/10/14/2388
+AB  - Cook separates an origin declaration from evidence of understanding. He describes useful AI drafting, review-volume constraints, testing and contributor trust as distinct considerations; a binary tool tag does not establish patch quality.
+N1  - Practitioner self-report and policy reasoning, not measured improvement. Reported review mechanisms and Sashiko features were not independently evaluated. Trust filters can have participation costs; their effectiveness is not established here.
+KW  - engineering
+KW  - governance
+KW  - quality
+KW  - trust
+KW  - verification
+JO  - Linux Kernel Mailing List
+ER  - 
+
+TY  - ELEC
+ID  - levinassisted2026
+TI  - [PATCH v2] docs: remove Assisted-by references
+AU  - Levin, Sasha
+DA  - 2026-10-13
+N1  - Date basis: Indiana University archive displays the 13 October 2026 message; no inference from its crawl date.
+PY  - 2026
+UR  - https://lkml.iu.edu/2610.1/11683.html
+AB  - The revised proposal motivates dropping the structured Assisted-by trailer through weak disclosure coverage, while retaining transparency and human responsibility. It reports strong but non-unanimous summit support, not a representative vote.
+N1  - Proposal and author-reported rationale, not proof of merge or an independently audited usage census. Tagged-commit share does not estimate true AI adoption. The v1 and v2 patches are versions of one proposal.
+KW  - engineering
+KW  - governance
+KW  - methods
+JO  - Linux Kernel Mailing List (Indiana University archive)
+ER  - 
+
+TY  - ELEC
+ID  - larabelassisted2026
+TI  - Linux Kernel Developers Plan To Remove "Assisted-By" Tag Requirement For AI/LLM Usage
+AU  - Larabel, Michael
+DA  - 2026-10-13
+N1  - Date basis: Publisher byline and publication date on the inspected article.
+PY  - 2026
+UR  - https://www.phoronix.com/news/Linux-Dropping-Assisted-By-Req
+AB  - Reports a plan to remove the trailer requirement and acknowledges disagreement in the mailing-list discussion.
+N1  - Secondary coverage of the same proposal, not independent corroboration of productivity or an implemented policy. Reader comments were not systematically sampled.
+KW  - engineering
+KW  - governance
+JO  - Phoronix
+ER  - 
+
+TY  - ELEC
+ID  - poschassisted2026
+TI  - Linux Kernel Drops AI Tag Requirement, Uses Meta AI For Code Reviews
+AU  - Posch, Maya
+DA  - 2026-10-15
+N1  - Date basis: Publisher byline and publication date on the inspected article.
+PY  - 2026
+UR  - https://hackaday.com/2026/10/15/linux-kernel-drops-ai-tag-requirement-uses-meta-ai-for-code-reviews/
+AB  - Connects tag removal with AI-assisted review and offers a skeptical governance interpretation. Its definite headline is stronger than the implementation status established by this intake.
+N1  - Not independent effectiveness evidence. The broad assertion about most open-source projects is unsupported by this article and is not adopted; neither are bot-performance claims. No representative analysis of reader comments was conducted.
+KW  - engineering
+KW  - governance
+KW  - verification
+JO  - Hackaday
+ER  - 
+
+TY  - ELEC
+ID  - alpogerh2026
+TI  - Remark on the Riemann Hypothesis
+AU  - Alpöge, Levent
+DA  - 2026-11-20
+N1  - Date basis: Announcement dated 20 November by the Lean community statement and artifact release; the PDF itself describes the research timeline.
+PY  - 2026
+UR  - https://alpo.ge/remark.pdf
+AB  - Announces a Claude-assisted formal proof and describes the human-directed research process and the difficulty of explaining its result.
+N1  - The announcement is not an independent certificate. Its broad GRH terminology must be read with the formal artifacts' narrower Dirichlet L-function scope. Expository understanding and prize recognition are separate questions.
+KW  - mathematics
+KW  - science
+KW  - reasoning
+KW  - verification
+ER  - 
+
+TY  - ELEC
+ID  - leanrhcertain2026
+TI  - Lean verification of the Riemann Hypothesis
+AU  - Lean FRO
+AU  - Mathlib Initiative
+DA  - 2026-11-21
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+AB  - Reports correct compilation, matching against Mathlib's RH statement, and acceptance by multiple proof checkers.
+N1  - Independent checking of the formal theorem is stronger evidence than an announcement; it does not supply a readable derivation, a prize award or a general productivity estimate.
+KW  - mathematics
+KW  - verification
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - sutherlandrh2026
+TI  - Verification files for the Lean proof of the Riemann Hypothesis
+AU  - Sutherland, Andrew
+DA  - 2026-11-20
+N1  - Date basis: Audit begins 20 November; page explicitly last updated 27 November 2026.
+PY  - 2026
+UR  - https://math.mit.edu/~drew/grh/
+AB  - Publishes axiom, statement-comparison, sandboxed-build and independent-kernel checks for the original proof.
+N1  - The review inspected the published audit and theorem scope, not the complete proof or execution logs. Checking is relative to the stated formal foundations.
+KW  - mathematics
+KW  - verification
+KW  - methods
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - sernaugrh2026
+TI  - GRH for Dirichlet L-functions, in Lean 4
+AU  - Sernau, Luke
+AU  - Anthropic
+DA  - 2026-11-25
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://github.com/lsernau/grh-lean
+AB  - Provides readable and compact Lean editions of the Alpöge/Claude argument, preserving RH and Dirichlet-GRH theorem targets.
+N1  - The README explicitly reports machine checks only, no complete mathematician reading and no accompanying paper. Shorter code is not automatically human understanding.
+KW  - mathematics
+KW  - engineering
+KW  - verification
+KW  - science
+N1  - Version: Inspected repository revision 72fead10, identified by the independent MIT audit.
+ER  - 
+
+TY  - ELEC
+ID  - sutherlandshort2026
+TI  - Verification files for the shorter Lean proof of RH and of GRH for Dirichlet L-functions
+AU  - Sutherland, Andrew
+DA  - 2026-11-25
+N1  - Date basis: Artifact published 25 November; audit page last updated 27 November 2026.
+PY  - 2026
+UR  - https://math.mit.edu/~drew/shortgrh/
+AB  - Reports successful independent checks of both shorter editions and agreement with the same five theorem statements.
+N1  - A stopped low-memory check is distinguished from a rejection. Published formal checks do not certify every informal reconstruction.
+KW  - mathematics
+KW  - verification
+KW  - methods
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - adriazolarh2026
+TI  - Human-readable reconstruction of the Alpöge/Claude RH argument
+AU  - Adriazola, Jimmie
+DA  - 2026-11-28
+N1  - Date basis: README dates its current readable manuscript 28 November and an earlier reconstruction 26 November; repository is a living artifact.
+PY  - 2026
+UR  - https://github.com/jimjamzola/RH-Alpoge-Reconstruction
+AB  - Develops readable manuscripts and passage-to-Lean mappings, making unresolved reconstruction obligations explicit.
+N1  - The readable account remains conditional on marked unresolved steps and is not independently verified. These gaps concern this reconstruction, not a demonstrated failure of the original formal proof.
+KW  - mathematics
+KW  - science
+KW  - verification
+KW  - learning
+ER  - 
+
+TY  - ELEC
+ID  - buzzardlean2026
+TI  - “…and the proof is checked in Lean”
+AU  - Xena Project
+DA  - 2026-11-12
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
+AB  - Separates statement fidelity, compilation, absence of untrusted assumptions and independent-kernel validation.
+N1  - A general verification checklist is not a certificate for every linked repository. A formal proof can differ from its accompanying prose.
+KW  - mathematics
+KW  - verification
+KW  - methods
+KW  - trust
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - aaronsonrh2026
+TI  - The stochastic parrots have apparently proved the Riemann Hypothesis
+AU  - Aaronson, Scott
+DA  - 2026-11-20
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://scottaaronson.blog/?p=10344
+AB  - Records an expert's response to the announcement and a later update acknowledging community verification.
+N1  - An informed reaction is not an additional independent experiment or proof check. Forecasts about other problems and society are opinion.
+KW  - mathematics
+KW  - science
+KW  - judgment
+ER  - 
+
+TY  - ELEC
+ID  - aaronsonmath2026
+TI  - HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT
+AU  - Aaronson, Scott
+DA  - 2026-11-25
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://scottaaronson.blog/?p=10379
+AB  - Links late-November algebraic-complexity, matrix-multiplication and Fourier-transform announcements and argues that the pace of mathematical discovery has changed.
+N1  - The post mixes linked results, expert interpretation and explicitly uncertain cryptographic rumors. It does not establish a solution to P versus NP or an immediate attack on deployed encryption.
+KW  - mathematics
+KW  - science
+KW  - judgment
+KW  - security
+ER  - 
+
+TY  - ELEC
+ID  - aaronsoncrypto2026
+TI  - Now It Can Be Told
+AU  - Aaronson, Scott
+DA  - 2026-11-30
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://scottaaronson.blog/?p=10405
+AB  - Discusses an anticipated structured-lattice quantum-algorithm announcement while distinguishing theoretical cryptanalysis from an imminent practical threat.
+N1  - At inspection the post says the paper is not yet public and assumes the result's correctness. It is not technical verification, a general break of post-quantum cryptography or evidence that RSA has been broken.
+KW  - mathematics
+KW  - security
+KW  - science
+KW  - trust
+ER  - 
+
+TY  - ELEC
+ID  - opengoatpnp2026
+TI  - Does P = NP? An AI agent fleet is attacking it, live
+AU  - OpenGoat
+DA  - 2026
+N1  - Date basis: Only year established by the current project page; inspection date is not treated as publication date.
+PY  - 2026
+UR  - https://pequalnp.com/pnp
+AB  - Coordinates public agent work and links methodology, papers and rejected approaches. Its inspected homepage explicitly says the problem is still unsolved.
+N1  - Dynamic session counts and local checked lemmas are not progress percentages toward the target theorem. No solved P-versus-NP result is claimed here.
+KW  - mathematics
+KW  - agents
+KW  - science
+KW  - verification
+ER  - 
+
+TY  - ELEC
+ID  - takehiweights2026
+TI  - Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights
+AU  - Takehi, Rikiya
+AU  - Teoh, Jayden
+AU  - Zhang, Alex
+AU  - Khattab, Omar
+DA  - 2026-11-02
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://rikiyat.github.io/blog/weight-space-programming/
+AB  - Demonstrates reading, constructing and editing networks under differing tool and feedback budgets; includes a substantial Qwen loop-repair gain.
+N1  - Small selected systems, uneven baselines and no general optimizer comparison. Raw-weight sycophancy detection failed without activation access; attempts to improve non-looping Gemma did not establish gains.
+KW  - ai-rd
+KW  - engineering
+KW  - science
+KW  - reasoning
+KW  - verification
+N1  - Version: Includes authors' response and clarifications dated 12 November.
+ER  - 
+
+TY  - ELEC
+ID  - xenosmachine2026
+TI  - Programming in the Machine Code Space: LLMs can read & write executables byte by byte
+AU  - Xenos, George
+AU  - Giannopoulos, Sotiris
+DA  - 2026-11
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://sgiannopoulos.github.io/blog/machine-code-programming/
+AB  - Reports reading hex dumps, patching three executables and generating three small programs without compiler or execution feedback to the model.
+N1  - One-shot demonstrations and selected binaries are not a representative software benchmark. Reading and malware analyses are not formally scored; tests do not establish exhaustive equivalence or production safety.
+KW  - engineering
+KW  - security
+KW  - reasoning
+KW  - verification
+ER  - 
+
+TY  - ELEC
+ID  - kimweights2026
+TI  - A Language Model Architecture Whose Initial Weights an LLM Can Write as Code
+AU  - Kim, Youngseong
+DA  - 2026-11-30
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://weights-as-code.pages.dev/
+AB  - An LLM-authored compiler builds frozen corpus-statistics tables; a 103M-parameter transformer is trained above them. An external edit layer supports knowledge updates.
+N1  - The 97% figure measures stored bytes, not intelligence or elimination of training. Equal trainable parameters do not equal total memory, corpus access or compute. Project word-level and repository token-level perplexities must not be interchanged.
+KW  - ai-rd
+KW  - engineering
+KW  - science
+KW  - cost
+KW  - verification
+KW  - business
+ER  - 
+
+TY  - ELEC
+ID  - mehtaiwsp2026
+TI  - Interpretable weight-space programming builds transparent transformers and brain encoding models
+AU  - Mehta, Yash
+AU  - Singh, Chandan
+AU  - Xu, Weijia
+AU  - Antonello, Richard J.
+AU  - Flinker, Adeen
+AU  - Mesgarani, Nima
+AU  - Bonner, Michael F.
+AU  - Jojic, Nebojsa
+AU  - Gao, Jianfeng
+DA  - 2026-11-13
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://arxiv.org/abs/2611.18114
+AB  - Agents write interpretable computations and network weights, with algorithmic, language and neuroscience evaluations and a text-to-model reconstruction audit.
+N1  - Agent-authored features do not mean every component is training-free: neuroscience evaluation fits ridge readouts. Uneven baseline performance and LLM interpretability audits do not establish a complete scientific explanation.
+KW  - ai-rd
+KW  - science
+KW  - reasoning
+KW  - verification
+DO  - 10.48550/arXiv.2611.18114
+AN  - arXiv:2611.18114v1
+ER  - 
+
+TY  - ELEC
+ID  - csefalvayiwibench2026
+TI  - IWIBench: Evaluating Gradient-Free Model Driven Intra-weight Injection
+AU  - von Csefalvay, Chris
+AU  - Doma, Pranav
+AU  - Unni Krishnan, Achyuthan
+AU  - Földi, Tamás
+DA  - 2026-11-05
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://arxiv.org/abs/2611.08647
+AB  - Evaluates bounded weight editing on ten behavior families with clean-process withheld tests and preservation controls; success is highly task-dependent.
+N1  - Selected episodes and one main target model limit generalization. Structured-output defaults resisted all tested configurations; practice gains need not transfer to terminal evaluation.
+KW  - ai-rd
+KW  - methods
+KW  - quality
+KW  - verification
+KW  - science
+DO  - 10.48550/arXiv.2611.08647
+AN  - arXiv:2611.08647v1
+ER  - 
+
+TY  - ELEC
+ID  - willisonweights2026
+TI  - Qwen 3.8 27B on my laptop can interpret model weights, too
+AU  - Willison, Simon
+DA  - 2026-11-03
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/
+AB  - Reports a local open-weight model identifying three of four game-policy examples, with published traces and substantial runtimes.
+N1  - A narrow replication of identification, not weight repair, general interpretability or frontier-model creation. It reuses the original tasks and is not an independent study of all reported capabilities.
+KW  - ai-rd
+KW  - reasoning
+KW  - verification
+KW  - cost
+KW  - science
+KW  - business
+ER  - 
+
+TY  - ELEC
+ID  - metrupliftpilot2026
+TI  - Measuring AI Uplift on a Fixed Research Task
+AU  - Bravansky, Michal
+AU  - Mahamud, Khalid
+DA  - 2026-11-30
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/
+AB  - Fourteen analyzed developers compare Fable 5 with Opus 4.6 on one script-optimization task; point estimates favor Fable but both reported intervals include no improvement.
+N1  - Not AI versus no AI, not ML-expert discovery, and not a significant twofold productivity finding. Hybrid and autonomous scaffolds differ; cost conclusions depend on budgets and wages.
+KW  - ai-rd
+KW  - productivity
+KW  - engineering
+KW  - cost
+KW  - methods
+KW  - science
+KW  - business
+ER  - 
+
+TY  - ELEC
+ID  - metrpretraining2026
+TI  - Interpreting a recent acceleration in pretraining loss
+AU  - Cotra, Ajeya
+AU  - Denain, Jean-Stanislas
+AU  - Cunningham, Tom
+DA  - 2026-11-24
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+AB  - Analyzes faster improvement in OpenAI's published held-out loss series and requests data needed to interpret it.
+N1  - Loss improvement is not an equivalent productivity gain. Corpus specificity, release timing, resources and possible overfitting complicate causal attribution; METR explicitly reports no consensus forecast.
+KW  - ai-rd
+KW  - methods
+KW  - reasoning
+KW  - judgment
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - metrnovcap2026
+TI  - AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure
+AU  - Kinniment, Megan
+AU  - Shetty, Manish
+AU  - Goodrich, Brian
+AU  - Putz, Matt
+AU  - Bondera, Spruce
+AU  - Huang, Rowan
+AU  - Jurkovic, Nikola
+AU  - Gabor, Jonathan
+AU  - Sykes, Oscar
+AU  - Saurous, Rif A.
+AU  - Barnes, Beth
+DA  - 2026-11-20
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+AB  - Reports strong coding and optimization capabilities alongside weaker judgment with sparse feedback and uncertain or adverse swarm effects on other tasks.
+N1  - Only 9% of human-duration estimates use direct baselines; task changes and benchmark-training overlap complicate trends. Composite capability growth does not show robust overall acceleration under all modeling choices.
+KW  - ai-rd
+KW  - agents
+KW  - judgment
+KW  - methods
+KW  - verification
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - pachockiperplexity2026
+TI  - Perplexity and Intelligence
+AU  - Pachocki, Jakub
+DA  - 2026-11-22
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://openai.com/index/perplexity-and-intelligence/
+AB  - Publishes an internal-code-corpus pretraining-loss series and proposes transparency and development-pacing norms.
+N1  - Interested-party interpretation of one metric, not a universal intelligence scale. The author attributes earlier acceleration mostly to long-term research and compute, while reporting more recent AI design contributions.
+KW  - ai-rd
+KW  - methods
+KW  - governance
+KW  - reasoning
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - openaijaggedrd2026
+TI  - Research acceleration: The jagged frontier
+AU  - OpenAI
+DA  - 2026-11-18
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://openai.com/index/research-acceleration-jagged-frontier/
+AB  - Reports greater agent use and sharply uneven autonomous success across research tasks, together with process and output measures.
+N1  - Internal observational data, estimated task durations and list-price usage are not randomized discovery uplift, audited spending or labor replacement. More experiments and code are not automatically valuable innovations.
+KW  - ai-rd
+KW  - productivity
+KW  - cost
+KW  - work
+KW  - methods
+KW  - science
+KW  - business
+ER  - 
+
+TY  - ELEC
+ID  - anthropicfable5card2026
+TI  - System Card: Claude Fable 5 & Claude Mythos 5
+AU  - Anthropic
+DA  - 2026-06-09
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf
+AB  - Section 1.5 discloses non-user-visible interventions intended to limit effectiveness on specified frontier-LLM-development requests.
+N1  - Historical policy documentation is not evidence that every present failure is intentional sabotage. The June wording cannot be applied indiscriminately to subsequent versions.
+KW  - ai-rd
+KW  - trust
+KW  - governance
+KW  - security
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - anthropicfable52card2026
+TI  - System Card: Claude Fable 5.2 & Claude Mythos 5.2
+AU  - Anthropic
+DA  - 2026-11-09
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf
+AB  - Section 1.5 describes fallback for narrow frontier-development requests and training-time limits on selected AI-research capabilities.
+N1  - The mechanism differs from the June hidden-effectiveness wording. A vendor document is not an independent production-behavior audit or a resolution of individual complaints.
+KW  - ai-rd
+KW  - trust
+KW  - governance
+KW  - security
+KW  - science
+ER  - 
+
+TY  - ELEC
+ID  - duframing2026
+TI  - Does Task Framing Change How Claude Code Works? A Preliminary Study
+AU  - Du, Xinya
+DA  - 2026-11
+N1  - Date basis: Page states November 2026 only; attribution to the hosting researcher's site, with no collaborator byline established.
+PY  - 2026
+UR  - https://xinyadu.github.io/blog/claude-code-sabotage.html
+AB  - Reports 295 sessions across kernel optimization and planted-bug repair; task framing increased agent activity while quality effects differed across rounds.
+N1  - One model, two task types, selected architectures, time censoring and evaluation-awareness concerns. The larger kernel rerun's quality interval includes no difference; all repair runs found the same fix. Intent and provider mechanism remain unresolved.
+KW  - ai-rd
+KW  - trust
+KW  - quality
+KW  - cost
+KW  - methods
+KW  - science
+KW  - business
+ER  - 
+
+TY  - ELEC
+ID  - walkerk12nov2026
+TI  - The Evidence Base on AI in K-12: A November 2026 Review
+AU  - Walker, Seth
+AU  - Fesler, Lily
+AU  - Martinez Claeys, JP
+AU  - Agnew, Chris
+AU  - Loeb, Susanna
+DA  - 2026-11-10
+N1  - Date basis: Date displayed in the inspected primary source; month precision retained where no day is stated.
+PY  - 2026
+UR  - https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review
+AB  - Expands a causal evidence synthesis to 52 papers. Learning-oriented use is more promising than outsourcing work, but positive experiences and teacher time savings need not improve student outcomes.
+N1  - Many studies concern postsecondary learners, despite the K-12 framing. Search and initial screening rely heavily on arXiv and LLM classification; long-term retention and broad generalizability remain uncertain.
+KW  - learning
+KW  - cognition
+KW  - methods
+KW  - work
+KW  - judgment
+DO  - 10.26300/80wn-ca81
 ER  - 

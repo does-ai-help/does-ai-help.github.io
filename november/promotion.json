@@ -1,0 +1,15 @@
+{
+  "version": "2026.11.0",
+  "release": "2026-11",
+  "release_date": "2026-11-30",
+  "cutoff": "2026-11-30",
+  "approved_by": "Witold Bołt",
+  "approval_basis": "Explicit request to promote November to the monthly release, make it the default, push and publish.",
+  "previous_default": "2026.10.15",
+  "october_archive": "https://does-ai-help.github.io/editions/2026-10/",
+  "source_records": 407,
+  "article_citations": 270,
+  "source_inspection_dates_preserved": true,
+  "retained_unverified_contextual_records": 4,
+  "scientific_reproduction_claimed": false
+}

@@ -2,7 +2,7 @@
 
 The publication is maintained through explicit, versioned editorial releases. Automated access checks do not approve claims or write the next article.
 
-The final October baseline is version `2026.10.14`, tagged `v2026.10.14` and `october-2026-final`, with cutoff 13 October 2026. Routine November work belongs on `codex/november-2026-preparation`. Only reviewed releases merged into `main` deploy to Pages. Preserve the final October artifacts; urgent corrections require a new version. Do not assign a future verification date or silently reuse October browser receipts for November.
+The default monthly release is November `2026.11.0`, published 30 November 2026 with the same evidence cutoff. October's final baseline and affiliation patch `2026.10.15` remain archived; never overwrite existing release snapshots. Only reviewed releases merged into `main` deploy the default site. The November preview publisher is retired. Urgent corrections require a new version. Never assign future inspection dates or silently renew older browser receipts for a new release month.
 
 **Required local Chrome stage:** follow [BROWSER-VERIFICATION.md](BROWSER-VERIFICATION.md). Generate the queue from the fresh automated audit, revisit every selected source for the new release month, append scoped browser receipts, and run `python3 scripts/browser_review.py --strict --audit build/reference-verification.json`. CI can validate the ledger but cannot visit the local Chrome profile. Missing, wrong-month or expired receipts block release validation; an access-blocked attempt does not clear unresolved identity.
 

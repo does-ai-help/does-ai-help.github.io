@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check deployed pages and downloads after CDN propagation, without credentials."""
 import json
+import hashlib
 import time
 import urllib.request
 from pathlib import Path
@@ -11,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 meta = json.loads((ROOT / "data/release.json").read_text())
 base = meta["canonical_url"]
 names = download_names(meta)
-paths = ["", "bibliography.html", "releases.html", 'cite.html', "downloads/"+names[f"does-ai-help-{meta['release']}.pdf"], "downloads/"+names['bibliography.csl.json'], "downloads/"+names['bibliography.bib'], "downloads/"+meta['archive_name']]
+paths = ["", "bibliography.html", "releases.html", 'cite.html', "downloads/"+names['release.json'], "downloads/"+names[f"does-ai-help-{meta['release']}.pdf"], "downloads/"+names['bibliography.csl.json'], "downloads/"+names['bibliography.bib'], "downloads/"+meta['archive_name']]
 if meta.get('github_url'):
     paths.append(f"{meta['github_url'].rstrip('/')}/releases/tag/v{meta['version']}")
 for path in paths:
@@ -28,8 +29,12 @@ for path in paths:
                 raise ValueError("Archive URL does not return a ZIP")
             if path.endswith(".json"):
                 json.loads(body)
-            if not path and meta["title"] not in body.decode("utf-8"):
-                raise ValueError("Homepage title does not match this publication")
+            if not path and (meta["title"] not in body.decode("utf-8") or meta['version'] not in body.decode('utf-8')):
+                raise ValueError("Homepage title or release version does not match this publication")
+            if path.startswith('downloads/') and (ROOT / 'site' / path).is_file():
+                expected = (ROOT / 'site' / path).read_bytes()
+                if hashlib.sha256(body).digest() != hashlib.sha256(expected).digest():
+                    raise ValueError('Deployed download differs from the committed release file')
             error = None
             break
         except (OSError, ValueError) as failure:

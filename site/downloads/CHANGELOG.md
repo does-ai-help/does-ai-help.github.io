@@ -1,3 +1,11 @@
+# November 2026 Monthly Release
+
+Version 2026.11.0; published 30 November 2026; evidence cutoff 30 November.
+
+407 evidence records, including 178 additions since October; 270 cited sources. The web release notes describe the substantive changes. Four contextual records remain explicitly unverified. October is preserved in the release history.
+
+## Earlier Published History
+
 # Release history
 
 ## 2026.10.15 - Author affiliation presentation

@@ -165,38 +165,131 @@ The managerial implication is to evaluate the whole change lifecycle. Useful mea
 
 
 
+\subsection*{A concentrated wave of high-impact security fixes}\phantomsection\addcontentsline{toc}{subsection}{A concentrated wave of high-impact security fixes}
+Apache's critical HTTP/2 flaw, CVE-2026-119618, adds to PHP2Shell, the shared Brotli issue reaching Node.js and other runtimes, and *sshole in OpenSSH/musl. Their public fix window spans 21 October to 11 November: several serious AI-assisted findings in widely deployed infrastructure within 22 days. Apache credits Anthropic's OSS Scanner and Google Cloud researchers; httpd 2.4.71 contains the fix. This is a cluster with potentially extensive reach, not merely an isolated coding demonstration. [\hyperlink{ref-apachehttp21196182026}{59}, \hyperlink{ref-cve1196182026}{60}, \hyperlink{ref-phpoom2026}{61}, \hyperlink{ref-phpstale2026}{62}, \hyperlink{ref-nodeoct2026}{63}, \hyperlink{ref-kultekinssh2026}{64}, \hyperlink{ref-alpineauth2026}{65}]
+
+
+The operational implication is overlapping remediation demand: inventory, dependency updates, rebuilds, regression testing and restarts across several layers. OpenSSH maintainers already describe moving to more frequent releases in response to AI-assisted reports and independent rediscoveries. Our synthesis is that organizations should prepare for a possible new norm of compressed high-impact patch cycles. The cluster does not by itself establish a historically unprecedented rate, a sustained trend or measured additional labor. [\hyperlink{ref-openssh106p22026}{66}]
+
+
+Potential reach is not universal exploitability: HTTP/2 configuration and distribution builds matter, and cloud-environment presence is not a breach count. Maintainer credit establishes a contribution without revealing the scanner's complete workflow. The standalone module's June archive notice supplies an earlier, separate example of LLM-related maintenance pressure, not a consequence of this CVE. The emerging question is whether remediation capacity can keep pace with successful discovery. [\hyperlink{ref-redhatapache2026}{67}, \hyperlink{ref-wizapache2026}{68}, \hyperlink{ref-modh2archive2026}{69}]
+
+
+
+\subsection*{What a machine-checked result does and does not establish}\phantomsection\addcontentsline{toc}{subsection}{What a machine-checked result does and does not establish}
+The CPython and Julia formalization projects combine source-mirroring models, differential tests and proof review. They make previously costly scrutiny more feasible, while documenting a serious failure mode: valid proofs can establish too little or describe an inaccurate model. Candidate bug counts, accepted upstream defects and exploitable vulnerabilities are different quantities. The linked PTX work likewise states conditional guarantees, not numerical stability, termination or universal correctness of production GPU kernels. [\hyperlink{ref-andrewscpython2026}{70}, \hyperlink{ref-cranmerjulia2026}{71}, \hyperlink{ref-koskaptx2026}{72}]
+
+
+The Alpine/OpenSSH case extends the security argument across component boundaries. Project advisories establish affected conditions and remediation, while the discoverer attributes testing to agents. OpenSSH maintainers welcome useful AI-assisted reports with human triage and describe a faster release cadence. These sources support a real assurance contribution and an operational burden, not a controlled estimate of discovery speed or a claim that every deployment was compromised. [\hyperlink{ref-alpineauth2026}{65}, \hyperlink{ref-openssh106p22026}{66}, \hyperlink{ref-kultekinssh2026}{64}, \hyperlink{ref-vaughanalpine2026}{73}]
+
+
+
+\subsection*{Verification can change the feasible scope of engineering}\phantomsection\addcontentsline{toc}{subsection}{Verification can change the feasible scope of engineering}
+AlphaProof Code supplies a concrete example of deeper assurance becoming feasible: agents produce proofs against human-approved specifications for a particular compiled libsignal build. This is not proof that the entire Signal application is secure. Specifications, environmental models and cryptographic assumptions remain trusted; the computational theorem has substantial scope and scale limits. The technical report and announcement describe one demonstration, not two replications. [\hyperlink{ref-chaudhurialphaproofcode2026}{74}, \hyperlink{ref-kohlicode2026}{75}]
+
+
+Practitioner accounts expose a different trust boundary. Merz describes shallow tests, complexity and lost understanding; Stolovitz reports useful prototypes and newly feasible projects alongside architecture failures and supervisory fatigue. These are hypotheses and situated experiences, not estimates of average incident rates or productivity. Their contrasting accounts support measuring maintenance and accepted outcomes rather than generated-code volume alone. [\hyperlink{ref-merzfragile2026}{76}, \hyperlink{ref-stolovitzusage2026}{77}]
+
+
+The PHP2Shell walkthrough adds an exploitability qualification to the existing security discussion: environment-specific challenge success does not imply reliable exploitation across production deployments. It is commentary on the same vulnerability family, not another AI discovery or a population breach estimate. [\hyperlink{ref-djadphp2026}{78}]
+
+
+
+\subsection*{New feasibility, delegation and maintenance capacity}\phantomsection\addcontentsline{toc}{subsection}{New feasibility, delegation and maintenance capacity}
+The opportunity is not confined to faster completion of familiar tasks. Dan Luu's account and a survey of 331 Microsoft developers describe work that people consider newly feasible. These practitioner reports motivate an option-value hypothesis, not an estimate of additional realized business value. A difficult project may become rational if assistance reduces its total cost sufficiently, even when verification remains demanding. [\hyperlink{ref-luuambitious2026}{79}, \hyperlink{ref-choudhuriunlock2026}{80}]
+
+
+Delegation changes where human attention goes. A small developer-shadowing study observes substantial management and checking activity; interview and survey research distinguishes different delegation choices. Such work can be productive judgment or costly friction. Its value cannot be inferred from the number of prompts or the mere fact that a person remains in the loop. [\hyperlink{ref-choumanagers2026}{81}, \hyperlink{ref-ferinodelegation2026}{82}]
+
+
+A favorable observational study at Meta also requires contextual interpretation: its completion-era results are not a general test of autonomous agents. Research on coordination costs and historical software baselines further cautions against attributing every contemporary difficulty to AI. Apply equivalent scrutiny to positive and adverse observational evidence. [\hyperlink{ref-mockuscontext2026}{83}, \hyperlink{ref-vandenbergagents2026}{84}, \hyperlink{ref-voytkoquality2026}{85}]
+
+
+PostgreSQL supplies a particularly useful counterexample to simple speed narratives. A maintainer attributes release pressure to AI-assisted discovery outpacing repair capacity. Official release notices confirm feature removals and a revised schedule, but not AI causality. More detected defects can expose latent work rather than demonstrate deteriorating code. Commits are not unique bugs, and delayed delivery may reflect a defensible quality decision while still imposing opportunity costs. [\hyperlink{ref-haaspostgres2026}{86}, \hyperlink{ref-pg19beta42026}{87}, \hyperlink{ref-pg19rc12026}{88}]
+
+
+The PHP2Shell and shared Brotli cases extend this distinction into security. Separate finding an existing flaw, introducing a flaw, demonstrating exploitability and observing exploitation. Advisories across affected components can describe one shared vulnerability, not independent discoveries. PHP's prevalence among identifiable server-side technologies is not the fraction of websites compromised; service exposure and package downloads are not breach counts. Discovery can be beneficial while creating urgent remediation costs. [\hyperlink{ref-phpoom2026}{61}, \hyperlink{ref-phpstale2026}{62}, \hyperlink{ref-nodeoct2026}{63}, \hyperlink{ref-dotnetbrotli2026}{89}, \hyperlink{ref-aikidopython2026}{90}, \hyperlink{ref-cisakev2026}{91}]
+
+
+Open-source disagreements also concern the allocation of scrutiny. The Linux discussion contrasts tool neutrality, disclosure and contributor understanding. A proposed removal of a structured attribution trailer is not proof of implementation or abandonment of accountability. The inspected upstream snapshot and proposal are recorded separately; a release-time status check remains necessary. [\hyperlink{ref-torvaldstools2026}{92}, \hyperlink{ref-pincharttools2026}{93}, \hyperlink{ref-cooktools2026}{94}, \hyperlink{ref-levinassisted2026}{95}]
+
+
+
 \section*{6. Assisted performance and human development}\phantomsection\addcontentsline{toc}{section}{6. Assisted performance and human development}
 For a professional completing a task, outsourcing intermediate work may be rational. For a learner, that intermediate work can be the mechanism through which competence develops. The same intervention can therefore help immediate performance and weaken the preparation needed for future supervision.
 
 
-Bastani and colleagues' mathematics trial distinguishes practice with AI from later unaided performance, and shows that instructional guardrails matter. Shen and Tamkin's programming-library experiments similarly examine conceptual understanding and debugging rather than just the delivered artifact. These studies support concern about unstructured delegation, while remaining specific to their subjects, participants, and implementations. [\hyperlink{ref-bastani2025}{22}, \hyperlink{ref-shen2026}{59}]
+Bastani and colleagues' mathematics trial distinguishes practice with AI from later unaided performance, and shows that instructional guardrails matter. Shen and Tamkin's programming-library experiments similarly examine conceptual understanding and debugging rather than just the delivered artifact. These studies support concern about unstructured delegation, while remaining specific to their subjects, participants, and implementations. [\hyperlink{ref-bastani2025}{22}, \hyperlink{ref-shen2026}{96}]
 
 
-Poulidis and the Bastanis isolate assistance design in chess training. Both randomized groups receive automatic engine tips; one can additionally request answer-revealing help. Among 216 completers from 306 recruits, that additional access produces smaller gains on later unaided tests after 12 weeks of training. The frequently quoted 30\% versus 64\% refers to improvement in bounded test-game scores, not a percentage of underlying competence. Attrition and assumption-dependent mediation deserve scrutiny. The intervention uses Stockfish rather than an LLM, and has no randomized no-AI arm: it supports a warning about unrestricted solutions during practice, not a verdict against all AI tutoring. [\hyperlink{ref-ref-283d4e8368}{60}]
+Poulidis and the Bastanis isolate assistance design in chess training. Both randomized groups receive automatic engine tips; one can additionally request answer-revealing help. Among 216 completers from 306 recruits, that additional access produces smaller gains on later unaided tests after 12 weeks of training. The frequently quoted 30\% versus 64\% refers to improvement in bounded test-game scores, not a percentage of underlying competence. Attrition and assumption-dependent mediation deserve scrutiny. The intervention uses Stockfish rather than an LLM, and has no randomized no-AI arm: it supports a warning about unrestricted solutions during practice, not a verdict against all AI tutoring. [\hyperlink{ref-ref-283d4e8368}{97}]
 
 
 The September 2026 programming experiment by Bergh and colleagues supplies an unusually useful distinction. Students with ChatGPT produced stronger code but had lower recall immediately and after 48 hours. The study did not detect a significant difference in the rate of forgetting across that interval. The evidence concerns what was learned or encoded during the task, not a demonstrated acceleration of memory decay. [\hyperlink{ref-bergh2026}{25}]
 
 
-Martin-Lopez and colleagues' crossover experiment shows the trade-off within one study: 69 participants complete substantially more of their tasks with AI, but median correct answers about their code fall from 100\% to 87.5\%, a 12.5-percentage-point difference. Only 14 participants were professionals. This is an immediate comprehension measure, not evidence of irreversible deskilling; nevertheless, the loss is an outcome in its own right, not something that better-looking code cancels out. [\hyperlink{ref-ownership2026}{61}]
+Martin-Lopez and colleagues' crossover experiment shows the trade-off within one study: 69 participants complete substantially more of their tasks with AI, but median correct answers about their code fall from 100\% to 87.5\%, a 12.5-percentage-point difference. Only 14 participants were professionals. This is an immediate comprehension measure, not evidence of irreversible deskilling; nevertheless, the loss is an outcome in its own right, not something that better-looking code cancels out. [\hyperlink{ref-ownership2026}{98}]
 
 
-Evidence is not uniformly negative. Lepp's observational course study finds no significant assessment differences among AI-interaction profiles. That finding neither proves equivalence nor establishes that the design of teaching is irrelevant. It indicates that broad categories of self-directed use may predict feelings about learning more readily than measured assessment. Wang's feedback framework proposes a more designed form of assistance, but retrospective prediction and message-quality checks still require prospective learning validation. [\hyperlink{ref-lepp2026}{62}, \hyperlink{ref-wang2026}{63}]
+Evidence is not uniformly negative. Lepp's observational course study finds no significant assessment differences among AI-interaction profiles. That finding neither proves equivalence nor establishes that the design of teaching is irrelevant. It indicates that broad categories of self-directed use may predict feelings about learning more readily than measured assessment. Wang's feedback framework proposes a more designed form of assistance, but retrospective prediction and message-quality checks still require prospective learning validation. [\hyperlink{ref-lepp2026}{99}, \hyperlink{ref-wang2026}{100}]
 
 
-The synthesis literature does not resolve this into one verdict. Wu and colleagues report a positive learning estimate across 35 studies from 2022-2024. Boolzen and colleagues' newer STEM synthesis finds extreme heterogeneity and a mean close to zero after Bayesian publication-bias adjustment. Conversely, September v5 of the living mathematics meta-analysis reports a positive estimate across 34 studies. Different populations, outcomes, eligibility rules and statistical assumptions can change the answer; neither a favorable mean nor a bias-adjusted null applies to every instructional design. Overlapping trials must not be counted repeatedly. [\hyperlink{ref-wulearning2026}{64}, \hyperlink{ref-boolzen2026}{65}, \hyperlink{ref-llamalima2026}{66}]
+The synthesis literature does not resolve this into one verdict. Wu and colleagues report a positive learning estimate across 35 studies from 2022-2024. Boolzen and colleagues' newer STEM synthesis finds extreme heterogeneity and a mean close to zero after Bayesian publication-bias adjustment. Conversely, September v5 of the living mathematics meta-analysis reports a positive estimate across 34 studies. Different populations, outcomes, eligibility rules and statistical assumptions can change the answer; neither a favorable mean nor a bias-adjusted null applies to every instructional design. Overlapping trials must not be counted repeatedly. [\hyperlink{ref-wulearning2026}{101}, \hyperlink{ref-boolzen2026}{102}, \hyperlink{ref-llamalima2026}{103}]
 
 
 Maier and colleagues' programming meta-analysis likewise separates a positive productivity estimate from a learning estimate whose confidence interval includes zero. That is uncertainty about learning benefit, not proof of no effect or permanent deskilling. Standardized effects cannot be translated directly into percentages of time saved. [\hyperlink{ref-maier2026}{6}]
 
 
-A second developmental question concerns working experts. Longitudinal survey work describes a shift from creation toward supervisory engineering; a small field study relates cognitive load to task context and AI use. Such evidence is relevant to the experience and distribution of work, but cannot on its own establish neurological harm, permanent skill loss, or an overall causal reduction in effort. [\hyperlink{ref-vella2026}{67}, \hyperlink{ref-brand2026}{68}]
+A second developmental question concerns working experts. Longitudinal survey work describes a shift from creation toward supervisory engineering; a small field study relates cognitive load to task context and AI use. Such evidence is relevant to the experience and distribution of work, but cannot on its own establish neurological harm, permanent skill loss, or an overall causal reduction in effort. [\hyperlink{ref-vella2026}{104}, \hyperlink{ref-brand2026}{105}]
 
 
-Hicks, Lee and Foster-Marks add the psychological and organizational dimension. Their 3,267-person observational survey relates competitive and innate-brilliance beliefs to reported AI-related identity threat, while learning culture and belonging accompany more favorable reported experiences. This is not causal evidence that culture interventions increase productivity, and its performance measures are self-reported. Neither identity threat nor reluctance to adopt AI makes concerns about reliability, employment or provenance unfounded. A responsible interpretation takes those concerns seriously rather than diagnosing resistance as a defect in the worker. [\hyperlink{ref-ref-47ac0a3015}{69}]
+Hicks, Lee and Foster-Marks add the psychological and organizational dimension. Their 3,267-person observational survey relates competitive and innate-brilliance beliefs to reported AI-related identity threat, while learning culture and belonging accompany more favorable reported experiences. This is not causal evidence that culture interventions increase productivity, and its performance measures are self-reported. Neither identity threat nor reluctance to adopt AI makes concerns about reliability, employment or provenance unfounded. A responsible interpretation takes those concerns seriously rather than diagnosing resistance as a defect in the worker. [\hyperlink{ref-ref-47ac0a3015}{106}]
 
 
 Our interpretation is that the relevant educational aim is an accountable relationship to assisted work. Learners should be able to explain the result, recover essential reasoning, detect consequential errors, and transfer knowledge to a new task. Institutions need evidence about those abilities, especially when polished artifacts cease to be reliable evidence of independent understanding. The optimal balance between assisted practice and unaided work remains a subject for intervention research.
+
+
+
+\subsection*{Assessment validity is not authorship detection}\phantomsection\addcontentsline{toc}{subsection}{Assessment validity is not authorship detection}
+The OfS/Advance HE report redirects attention toward demonstrating competence through both secure and appropriately AI-permitted assessments. Its qualitative institutional engagement is not a causal learning study. Accessibility benefits, objections to AI and the limitations of secure examinations complicate any universal prescription. [\hyperlink{ref-ofsassessment2026}{107}]
+
+
+Detector evidence also resists a categorical verdict. A controlled 2026 benchmark finds meaningful differences between tools; an older robustness experiment documents vulnerabilities under different conditions. Neither detector flags on unlabeled theses nor laboratory accuracy establishes an individual student's misconduct. The newer study's correction also matters: its fully generated texts used an o3-based Deep Research system, not GPT-4o. Models, thresholds and evaluation populations must remain attached to accuracy claims. [\hyperlink{ref-vlasselaerdetectors2026}{108}, \hyperlink{ref-vlasselaercorrection2026}{109}, \hyperlink{ref-perkinsdetectors2024}{110}]
+
+
+Common Sense Media's product assessments illustrate a further distinction: obtaining a complete homework response is not evidence of correctness, learning or observed cheating. New York City's younger-grade moratorium and Norway's age-tiered recommendations document institutional restraint, not measured benefits of those policies. The unresolved research question is which assessment designs preserve independent understanding while permitting genuinely useful assistance. [\hyperlink{ref-csmenteens2026}{111}, \hyperlink{ref-csmsearch2026}{112}, \hyperlink{ref-nycschools2026}{113}, \hyperlink{ref-norwayschools2026}{114}]
+
+
+
+\subsection*{Capability, comprehension and acquired knowledge}\phantomsection\addcontentsline{toc}{subsection}{Capability, comprehension and acquired knowledge}
+The final Wiles study reports improved performance by consultants on unfamiliar data-science tasks, but not expert-equivalent results or improved unaided technical knowledge afterward. A separate student study finds weaker code comprehension with an editing agent than with a chatbot, despite better initial task performance. These outcomes concern different populations and constructs. Null knowledge effects are not demonstrated harm; adjustment-sensitive extension results should not be summarized as uniformly worse performance. [\hyperlink{ref-wilestemporary2026}{115}, \hyperlink{ref-balepurunderstanding2026}{116}]
+
+
+
+\subsection*{Task expansion and the interpretation of cognitive evidence}\phantomsection\addcontentsline{toc}{subsection}{Task expansion and the interpretation of cognitive evidence}
+A field experiment with German IT apprentices supplies more direct evidence of AI-enabled task expansion than practitioner reports alone. It finds benefits on tasks beyond the curriculum without lower immediate comprehension. The scope matters: comprehension uses short tests, internet access remains available under instructions not to use aids, and open answers use blinded LLM grading with teacher-validated rubrics and sensitivity checks. These results do not establish durable expertise or production delivery. [\hyperlink{ref-broschtasks2026}{117}]
+
+
+Recent citation-linked reviews help interpret apparently conflicting findings. Fan and colleagues propose a conceptual learning/performance framework rather than an empirically validated model; Riva and colleagues develop a narrative account of cognitive capital rather than a new longitudinal dataset. Inie's scoping review emphasizes validity and measurement, not a quality-weighted pooled effect. They add explanatory structure, not independent replications of the studies they cite. [\hyperlink{ref-fanmetacognition2026}{118}, \hyperlink{ref-rivacapital2026}{119}, \hyperlink{ref-iniecritical2026}{120}]
+
+
+
+\subsection*{Cognitive relief is not the same as retained capability}\phantomsection\addcontentsline{toc}{subsection}{Cognitive relief is not the same as retained capability}
+Lee and colleagues' CHI 2025 survey was already listed in October; November adds substantive appraisal and its DOI, not a duplicate study. Among regular workplace users, confidence in AI and confidence in oneself have different associations with reported critical thinking. These are observational self-reports, not objective tests of longitudinal skill loss. Reduced effort can reflect effective delegation, inadequate scrutiny or different combinations across tasks. [\hyperlink{ref-ref-712e3405f2}{121}]
+
+
+Recent interventions help distinguish these possibilities. A metacognitive-scaffolding experiment finds writing benefits despite lower perceived helpfulness; its later task removes the scaffold, not access to AI. A task-fit experiment reports efficiency gains alongside task-dependent quality, including adverse knowledge-acquisition results. Neither warrants assuming that immediate assisted performance establishes durable unaided learning. [\hyperlink{ref-kewenigscaffolds2026}{122}, \hyperlink{ref-botteschfit2026}{123}]
+
+
+An originality-incentive experiment also qualifies an inevitable-homogenization narrative: incentives can change co-creation strategies and collective diversity in a writing setting. This does not establish that the same intervention preserves scientific diversity. A conceptual paper on artistic development and a philosophical deskilling analysis broaden the questions but supply no equivalent experimental effect size. [\hyperlink{ref-joincentives2026}{124}, \hyperlink{ref-zoranbecoming2026}{125}, \hyperlink{ref-karkideskilling2026}{126}]
+
+
+Reports about changing homework assessment illustrate institutional adaptation, not by themselves learning gains or losses. Evaluate independent reasoning, delayed retention, transfer and the educational purpose of assessment alongside the convenience of generating an answer. [\hyperlink{ref-baimehomework2026}{127}]
+
+
+
+\subsection*{A broader education evidence check}\phantomsection\addcontentsline{toc}{subsection}{A broader education evidence check}
+Stanford's November synthesis expands its causal evidence base to 52 papers. It finds more promise in learning support than in outsourcing work, but neither approach consistently improves learning. Time saved by teachers, positive student experiences and better submitted work are not interchangeable with retained knowledge. Many included populations are postsecondary; the report's K-12 framing should not imply a large school-specific evidence base. Its search window ends in June, illustrating why a newly published review is not necessarily a review of the newest models. [\hyperlink{ref-walkerk12nov2026}{128}]
 
 
 
@@ -204,19 +297,19 @@ Our interpretation is that the relevant educational aim is an accountable relati
 AI's scientific contribution spans several distinct activities: organizing literature, writing empirical software, generating hypotheses, finding algorithms, establishing formal proofs, and conducting a research process. Success in one is informative but insufficient to establish success in all.
 
 
-ERA demonstrates evaluator-guided search over empirical software. Co-Scientist and Robin connect generated hypotheses or analyses with selected expert and experimental validation. The AI Scientist explores a more extended ML-research workflow, including evaluation of generated work by workshop review. Each represents a meaningful expansion of the toolchain. Their scientific credibility depends on the particular validation process, the selection of cases, and the contribution of human investigators. [\hyperlink{ref-era2026}{70}, \hyperlink{ref-coscientist2026}{71}, \hyperlink{ref-robin2026}{72}, \hyperlink{ref-aiscientist2026}{73}]
+ERA demonstrates evaluator-guided search over empirical software. Co-Scientist and Robin connect generated hypotheses or analyses with selected expert and experimental validation. The AI Scientist explores a more extended ML-research workflow, including evaluation of generated work by workshop review. Each represents a meaningful expansion of the toolchain. Their scientific credibility depends on the particular validation process, the selection of cases, and the contribution of human investigators. [\hyperlink{ref-era2026}{129}, \hyperlink{ref-coscientist2026}{130}, \hyperlink{ref-robin2026}{131}, \hyperlink{ref-aiscientist2026}{132}]
 
 
-Formal mathematics and algorithm search illustrate why difficult problems can be suitable for AI. AlphaProof benefits from a machine-checkable formal environment. AlphaEvolve and DiscoRL use feedback to explore algorithms or learning rules. These systems provide stronger evidence than a fluent narrative asserting a discovery, because an external procedure can reject many unsuccessful proposals. The meaning of the result still depends on the problem formulation and the domain of transfer. [\hyperlink{ref-alphaproof2025}{74}, \hyperlink{ref-alphaevolve2025}{75}, \hyperlink{ref-discorl2025}{76}]
+Formal mathematics and algorithm search illustrate why difficult problems can be suitable for AI. AlphaProof benefits from a machine-checkable formal environment. AlphaEvolve and DiscoRL use feedback to explore algorithms or learning rules. These systems provide stronger evidence than a fluent narrative asserting a discovery, because an external procedure can reject many unsuccessful proposals. The meaning of the result still depends on the problem formulation and the domain of transfer. [\hyperlink{ref-alphaproof2025}{133}, \hyperlink{ref-alphaevolve2025}{134}, \hyperlink{ref-discorl2025}{135}]
 
 
-The value can also lie in connecting established methods that humans have not economically brought together. Schwartz's October account of BootLoops describes cross-disciplinary quantitative work in which experts helped distinguish a technically interesting computation from a scientifically important result. The account is a selected case study, with disclosed affiliation and ongoing validation, rather than a controlled estimate of research productivity. It nevertheless offers a useful mechanism for making previously impractical investigations possible. [\hyperlink{ref-schwartz2026}{77}]
+The value can also lie in connecting established methods that humans have not economically brought together. Schwartz's October account of BootLoops describes cross-disciplinary quantitative work in which experts helped distinguish a technically interesting computation from a scientifically important result. The account is a selected case study, with disclosed affiliation and ongoing validation, rather than a controlled estimate of research productivity. It nevertheless offers a useful mechanism for making previously impractical investigations possible. [\hyperlink{ref-schwartz2026}{136}]
 
 
 This distinction changes the evaluation question. It is not enough to count correct calculations or generated manuscripts. One must ask whether the result is new, whether its interpretation is sound, whether the underlying evidence supports it, and whether it matters to the field. Scientific importance is partly a collective judgment informed by replication, explanation, and the problems researchers need to resolve.
 
 
-Messeri and Crockett's perspective warns of illusions of understanding and scientific monocultures. Hao and colleagues' large historical analysis supplies a related but different observational result: individual advantages associated with AI use can coexist with a narrower collective distribution of research. That study covers broader historical AI than recent LLM assistants, and should not be used as a causal estimate of chatbot-induced contraction. [\hyperlink{ref-messeri2024}{20}, \hyperlink{ref-hao2026}{78}]
+Messeri and Crockett's perspective warns of illusions of understanding and scientific monocultures. Hao and colleagues' large historical analysis supplies a related but different observational result: individual advantages associated with AI use can coexist with a narrower collective distribution of research. That study covers broader historical AI than recent LLM assistants, and should not be used as a causal estimate of chatbot-induced contraction. [\hyperlink{ref-messeri2024}{20}, \hyperlink{ref-hao2026}{137}]
 
 
 The evidence therefore supports optimism about new computational reach and caution about equating local scientific output with the health of scientific inquiry. Systems can make difficult work more feasible while concentrating attention on questions with abundant data and convenient evaluators. Maintaining diversity of problems and methods is part of assessing the benefit.
@@ -224,24 +317,60 @@ The evidence therefore supports optimism about new computational reach and cauti
 
 
 \subsection*{Mathematical capability, understanding and consent}\phantomsection\addcontentsline{toc}{subsection}{Mathematical capability, understanding and consent}
-The June \emph{Leiden Declaration on Artificial Intelligence and Mathematics}, endorsed by the International Mathematical Union, supplies an earlier governance framework: disclose tools, retain human responsibility for correctness and authorship, credit prior work, support rigorous review, and protect research autonomy and open science. It recognizes AI's potential rather than proposing a blanket prohibition. These are community recommendations, not measured effects or evidence of unanimous agreement. [\hyperlink{ref-leiden2026}{79}]
+The June \emph{Leiden Declaration on Artificial Intelligence and Mathematics}, endorsed by the International Mathematical Union, supplies an earlier governance framework: disclose tools, retain human responsibility for correctness and authorship, credit prior work, support rigorous review, and protect research autonomy and open science. It recognizes AI's potential rather than proposing a blanket prohibition. These are community recommendations, not measured effects or evidence of unanimous agreement. [\hyperlink{ref-leiden2026}{138}]
 
 
-Tao's 2026 ICM essay separates the arrival of capable mathematical tools from the question of what mathematics values. His October \emph{Math 2.0} lecture recognizes powerful problem solving while proposing a broader aim: use AI to improve exposition, research networks, formal libraries and human understanding, not merely accumulate solutions. This is a substantive expert agenda, not measured proof that automated mathematics is harmful. Klowden and Tao's earlier philosophical essay supplies the human-centered framing. [\hyperlink{ref-taoicm2026}{80}, \hyperlink{ref-taomath2026}{81}, \hyperlink{ref-klowdentao2026}{82}]
+Tao's 2026 ICM essay separates the arrival of capable mathematical tools from the question of what mathematics values. His October \emph{Math 2.0} lecture recognizes powerful problem solving while proposing a broader aim: use AI to improve exposition, research networks, formal libraries and human understanding, not merely accumulate solutions. This is a substantive expert agenda, not measured proof that automated mathematics is harmful. Klowden and Tao's earlier philosophical essay supplies the human-centered framing. [\hyperlink{ref-taoicm2026}{139}, \hyperlink{ref-taomath2026}{140}, \hyperlink{ref-klowdentao2026}{141}]
 
 
-Opposition is not confined to doubtful capability. The September declaration \emph{A Severe Misalignment of AI in Mathematics}, initiated by 25 Fields medallists, recognizes advances but contests the incentives and effects of problem-count optimization. In October, the Association for Human Mathematics rejects OpenAI's mass-release model and calls for mathematicians to discontinue collaboration with the company. These are explicit, consequential positions, not population surveys or technical disproofs. They deserve representation without being described as the unanimous opinion of mathematics. Tao's AI-assisted, personally reviewed living summary also shows that criticism of particular practices can coexist with active AI use. [\hyperlink{ref-mathmisalignment2026}{83}, \hyperlink{ref-ahm2026}{84}, \hyperlink{ref-taoliving2026}{85}]
+Opposition is not confined to doubtful capability. The September declaration \emph{A Severe Misalignment of AI in Mathematics}, initiated by 25 Fields medallists, recognizes advances but contests the incentives and effects of problem-count optimization. In October, the Association for Human Mathematics rejects OpenAI's mass-release model and calls for mathematicians to discontinue collaboration with the company. These are explicit, consequential positions, not population surveys or technical disproofs. They deserve representation without being described as the unanimous opinion of mathematics. Tao's AI-assisted, personally reviewed living summary also shows that criticism of particular practices can coexist with active AI use. [\hyperlink{ref-mathmisalignment2026}{142}, \hyperlink{ref-ahm2026}{143}, \hyperlink{ref-taoliving2026}{144}]
 
 
 
 \subsection*{Navier-Stokes: what a proof certificate does and does not settle}\phantomsection\addcontentsline{toc}{subsection}{Navier-Stokes: what a proof certificate does and does not settle}
-On 8 September, OpenAI announced a resolution of the Navier-Stokes Millennium problem and released a written manuscript and Lean artifacts. The claim concerns smooth forced breakdown alternatives, not a demonstration of all unforced fluid behavior. We inspected the stated theorem and outline, not every lemma or the running proof kernels. Clay's 11 September statement welcomes the apparent resolution while retaining its deliberate evaluation process; it is not a prize award. [\hyperlink{ref-openainavier2026}{86}, \hyperlink{ref-openainavierpaper2026}{87}, \hyperlink{ref-openainaviercode2026}{88}, \hyperlink{ref-claynavier2026}{89}]
+On 8 September, OpenAI announced a resolution of the Navier-Stokes Millennium problem and released a written manuscript and Lean artifacts. The claim concerns smooth forced breakdown alternatives, not a demonstration of all unforced fluid behavior. We inspected the stated theorem and outline, not every lemma or the running proof kernels. Clay's 11 September statement welcomes the apparent resolution while retaining its deliberate evaluation process; it is not a prize award. [\hyperlink{ref-openainavier2026}{145}, \hyperlink{ref-openainavierpaper2026}{146}, \hyperlink{ref-openainaviercode2026}{147}, \hyperlink{ref-claynavier2026}{148}]
 
 
-Bastounis, Circelli and Hansen's 6 October preprint reports differences between the written argument and Lean lemmas, including derivative requirements. Its central warning is that a checked formal argument need not faithfully reproduce an accompanying natural-language argument. The authors explicitly do not adjudicate the correctness of the written proof. The theoretical worst-case result does not make every practical translation impossible. Nor does a discrepancy alone establish that the formal theorem is false. We retain the developer claim and the critique as distinct validation questions that this review does not resolve, rather than independently certifying or rejecting the claimed solution. [\hyperlink{ref-naviertranslation2026}{90}]
+Bastounis, Circelli and Hansen's 6 October preprint reports differences between the written argument and Lean lemmas, including derivative requirements. Its central warning is that a checked formal argument need not faithfully reproduce an accompanying natural-language argument. The authors explicitly do not adjudicate the correctness of the written proof. The theoretical worst-case result does not make every practical translation impossible. Nor does a discrepancy alone establish that the formal theorem is false. We retain the developer claim and the critique as distinct validation questions that this review does not resolve, rather than independently certifying or rejecting the claimed solution. [\hyperlink{ref-naviertranslation2026}{149}]
 
 
-Hales provides a complementary technical account: kernel validity, statement fidelity, independent checking and readable exposition are different assurance layers. Lean's maintainer documents a positive AI contribution to finding and repairing soundness bugs, while treating adversarial proof artifacts as a genuine risk. Together these accounts show why formal mathematics is promising without being verification-free. [\hyperlink{ref-hales2026}{91}, \hyperlink{ref-demourakernel2026}{92}]
+Hales provides a complementary technical account: kernel validity, statement fidelity, independent checking and readable exposition are different assurance layers. Lean's maintainer documents a positive AI contribution to finding and repairing soundness bugs, while treating adversarial proof artifacts as a genuine risk. Together these accounts show why formal mathematics is promising without being verification-free. [\hyperlink{ref-hales2026}{150}, \hyperlink{ref-demourakernel2026}{151}]
+
+
+
+\subsection*{Scientific feedback, selection and physical execution}\phantomsection\addcontentsline{toc}{subsection}{Scientific feedback, selection and physical execution}
+A randomized feedback-delivery experiment reports more manuscript revisions, not independently validated improvements in science. A retrospective grant comparison raises a different concern: model selection diverges from human decisions for proposals humans rate as novel, under a design that does not provide the same explicit rubric to the model. Neither establishes the universal value of AI scientific judgment. [\hyperlink{ref-wangfeedback2026}{152}, \hyperlink{ref-machadonovelty2026}{153}]
+
+
+AutoDNA's reported physical laboratory demonstrations broaden the evidence beyond digital artifacts. They concern a co-designed system with ongoing human maintenance, not autonomous general science; the public abstract was inspected, not complete subscription methods. [\hyperlink{ref-wuautodna2026}{154}]
+
+
+
+\subsection*{Scientific reuse, understanding and institutional choice}\phantomsection\addcontentsline{toc}{subsection}{Scientific reuse, understanding and institutional choice}
+Scientific help includes making existing methods easier to inspect and reuse. Paper2Agent evaluates executable research resources on tutorial-derived tasks; success there is not independent confirmation of the original science. A large AI-assisted analysis of research documentation similarly estimates a reproducibility proxy rather than reporting thousands of successful reruns. These intermediate contributions deserve recognition without conflating reuse with validation or autonomous discovery. [\hyperlink{ref-miaopaper2agent2026}{155}, \hyperlink{ref-coakleyrepro2026}{156}]
+
+
+The later October mathematical announcements and reporting add a different evidentiary category. Claims about Yang-Mills and ETH require precise statements, accessible artifacts and independent scrutiny. Reporting about an existence result is not certification of the full mass-gap problem; a reported ETH refutation is not P versus NP or a demonstrated practical cryptographic break. This review has not independently checked the proofs. Developer announcements and news coverage of the same event are not separate replications. [\hyperlink{ref-openaiunderstanding2026}{157}, \hyperlink{ref-howlettquantum2026}{158}, \hyperlink{ref-howartheth2026}{159}]
+
+
+Strogatz's essay distinguishes obtaining results from understanding, learning and participation. Calegari's guest post on Tao's blog proposes institutional changes in response to mathematical capabilities; the guest author should not be mistaken for the host. Altman's reported rationale for continued releases supplies the developer's perspective, not independent validation of discoveries or their cost-effectiveness. These positions can inform choices about stewardship without becoming a popularity vote on technical correctness. [\hyperlink{ref-strogatzfuture2026}{160}, \hyperlink{ref-calegarichanged2026}{161}, \hyperlink{ref-hartaltmanmath2026}{162}]
+
+
+The knowledge ecosystem also matters. Wikimedia's proposed court intervention differentiates training from source-substituting retrieval, with qualifications for licensed and fact-dependent uses. This is advocacy, not a settled legal rule or measured productivity result. The broader evaluation question is whether assistance preserves the people and institutions needed to produce future knowledge, not merely whether it makes current information easier to retrieve. [\hyperlink{ref-wmfknowledge2026}{163}, \hyperlink{ref-wmfbrief2026}{164}]
+
+
+
+\subsection*{Late November: a verified result, shorter artifacts and unfinished understanding}\phantomsection\addcontentsline{toc}{subsection}{Late November: a verified result, shorter artifacts and unfinished understanding}
+On 20 November, Levent Alpöge announced a Claude-assisted proof of RH. His account describes human direction and substantial model contributions, rather than a human-free discovery. On 21 November, Lean FRO and the Mathlib Initiative reported independent verification: the formal statement matches Mathlib's RH, the library compiles, and multiple checkers accept its proof. This is materially stronger evidence than an unreviewed announcement. It is not a prize decision, a human-readable explanation or a controlled estimate of AI's average scientific contribution. [\hyperlink{ref-alpogerh2026}{165}, \hyperlink{ref-leanrhcertain2026}{166}]
+
+
+Andrew Sutherland's published audit distinguishes theorem matching, permitted axioms, isolated rebuilding and independent kernels. The verified extensions concern Dirichlet L-functions, not an unrestricted solution of every generalized or extended Riemann hypothesis. Luke Sernau, Anthropic colleagues and Claude subsequently produced much shorter editions; a separate MIT audit reports checks of both. This adds proof compression and maintainability to discovery as potential benefits. We inspected those reports and artifact descriptions, not the proofs by executing them ourselves. [\hyperlink{ref-sutherlandrh2026}{167}, \hyperlink{ref-sernaugrh2026}{168}, \hyperlink{ref-sutherlandshort2026}{169}]
+
+
+Human understanding remains a different deliverable. Jimmie Adriazola's reconstruction explicitly marks unresolved steps and remains conditional and independently unverified. Such gaps in an exposition do not refute the original formal theorem. Conversely, machine checking does not make every attempted prose translation correct. The Xena verification checklist makes these assurance layers explicit. [\hyperlink{ref-adriazolarh2026}{170}, \hyperlink{ref-buzzardlean2026}{171}]
+
+
+Aaronson's November commentary conveys the magnitude of the change and links further complexity-theory announcements. It is expert interpretation, not another independent proof audit. His 30 November discussion of an anticipated structured-lattice quantum algorithm explicitly awaits the paper and distinguishes theoretical implications from an imminent practical attack. We therefore do not report a verified general break of encryption. Nor should algebraic VP-versus-VNP results be confused with P versus NP. OpenGoat's public agent-coordination project still labels that problem unsolved: activity, checked intermediate lemmas and sponsorship are not a completed proof. [\hyperlink{ref-aaronsonrh2026}{172}, \hyperlink{ref-aaronsonmath2026}{173}, \hyperlink{ref-aaronsoncrypto2026}{174}, \hyperlink{ref-opengoatpnp2026}{175}]
 
 
 
@@ -249,39 +378,93 @@ Hales provides a complementary technical account: kernel validity, statement fid
 AI already contributes to components of AI development, but several layers should be distinguished. Optimizing a kernel, improving training data, proposing a learning rule, changing an agent's tools, and building a new foundation model are different activities. They require different evidence of transfer and autonomy.
 
 
-Darwin Godel Machine and more recent harness-evolution work demonstrate a route through changes to agent software. A frozen model can power an improving system when the surrounding prompts, tools, memory, and control flow change. Tool-architecture experiments reinforce this point: agent behavior and costs depend on the interface through which capabilities are exposed, not only on the underlying model. [\hyperlink{ref-dgm2025}{93}, \hyperlink{ref-darwinx2026}{94}, \hyperlink{ref-interfaces2026}{95}]
+Darwin Godel Machine and more recent harness-evolution work demonstrate a route through changes to agent software. A frozen model can power an improving system when the surrounding prompts, tools, memory, and control flow change. Tool-architecture experiments reinforce this point: agent behavior and costs depend on the interface through which capabilities are exposed, not only on the underlying model. [\hyperlink{ref-dgm2025}{176}, \hyperlink{ref-darwinx2026}{177}, \hyperlink{ref-interfaces2026}{178}]
 
 
 InnovationEval asks a harder question about independent algorithmic research. The October report evaluates whether agents can develop a post-training method comparable to a withheld human innovation. The tested configurations make limited progress, and the report identifies misleading selection of favorable runs. Its interpretation is bounded by one task, few runs, scope judgments, and successor-model contamination. [\hyperlink{ref-innovationeval2026}{26}]
 
 
-ResearchGym also distinguishes occasional strong results from reliable long research workflows. A single success can establish possibility without making the process dependable. Conversely, a failed benchmark run cannot establish that no useful AI-assisted research exists. [\hyperlink{ref-researchgym2026}{96}]
+ResearchGym also distinguishes occasional strong results from reliable long research workflows. A single success can establish possibility without making the process dependable. Conversely, a failed benchmark run cannot establish that no useful AI-assisted research exists. [\hyperlink{ref-researchgym2026}{179}]
 
 
-Automated alignment research offers a positive contrast under another protocol: agents improve metrics for defined unwanted behaviors, with selected held-out and transfer evaluations. The human comparison does not give participants the same iterative opportunities, and benchmark improvements are narrower than overall production safety. The two studies therefore sharpen the conditions for progress rather than settling an unrestricted question about autonomous intelligence. [\hyperlink{ref-alignment2026}{97}]
+Automated alignment research offers a positive contrast under another protocol: agents improve metrics for defined unwanted behaviors, with selected held-out and transfer evaluations. The human comparison does not give participants the same iterative opportunities, and benchmark improvements are narrower than overall production safety. The two studies therefore sharpen the conditions for progress rather than settling an unrestricted question about autonomous intelligence. [\hyperlink{ref-alignment2026}{180}]
 
 
-Anthropic's internal R\&D measurements add a process view, distinguishing assistance, collaboration, leadership, and autonomy. Their task basket is model-rated and their numbers require external checking. They should not be converted into a percentage increase in discovery speed. [\hyperlink{ref-rdmetrics2026}{98}]
+Anthropic's internal R\&D measurements add a process view, distinguishing assistance, collaboration, leadership, and autonomy. Their task basket is model-rated and their numbers require external checking. They should not be converted into a percentage increase in discovery speed. [\hyperlink{ref-rdmetrics2026}{181}]
 
 
 Our assessment is that AI-supported AI development is already a substantive engineering reality. The evidence for reliable end-to-end innovation is less settled. The appropriate questions concern what improved, how it was tested, how far it transfers, and which parts of goal setting and evaluation remain outside the automated process.
 
 
 
+\subsection*{Generation and self-evaluation remain different capabilities}\phantomsection\addcontentsline{toc}{subsection}{Generation and self-evaluation remain different capabilities}
+Glazner's engineering essay locates value in tacit experience and responsibility; this is a hypothesis about human contribution, not evidence of an immutable boundary. Mollick's selected cross-domain demonstrations show both compelling generation and substantial steering needs. His AGI label is a restricted interpretation, while the research demonstration is explicitly not fully human-validated. Neither a polished artifact nor agent review alone establishes correctness, durable value or representative expert-level performance. [\hyperlink{ref-glaznerengineer2026}{182}, \hyperlink{ref-mollickjagged2026}{183}]
+
+
+
+\subsection*{AI-assisted AI research: acceleration is not autonomy}\phantomsection\addcontentsline{toc}{subsection}{AI-assisted AI research: acceleration is not autonomy}
+METR's high-access Anthropic assessment estimates 1.9 times the earlier growth rate of an internal capability index, with a reported 95\% interval of 1.5-2.8. Its attribution to AI is a separate judgment with substantial uncertainty and largely redacted evidence. The estimate is neither a randomized researcher-productivity effect nor proof of autonomous recursive improvement; METR's earlier methodological proposal separates these questions. Cotra's compounding scenario is interpretation of the same assessment, not independent evidence or METR's forecast. [\hyperlink{ref-metrrdassessment2026}{184}, \hyperlink{ref-metrassessmentproposal2026}{185}, \hyperlink{ref-cotrard2026}{186}]
+
+
+This does not straightforwardly contradict InnovationEval's weak end-to-end autonomous results: assistance inside an expert organization and autonomous performance on a selected benchmark measure different capabilities. Both deserve attention. [\hyperlink{ref-innovationeval2026}{26}]
+
+
+
+\subsection*{Scientific reporting needs claim-to-experiment provenance}\phantomsection\addcontentsline{toc}{subsection}{Scientific reporting needs claim-to-experiment provenance}
+Into the Unknown tests agents on expert-specified research follow-ups and reports no submission satisfying every criterion. Its strict operational rubrics and automated judges are part of the evaluation design, not a universal standard for all scientific assistance. A subsequent reanalysis of the same artifacts distinguishes unsupported numbers from real values assigned to the wrong experiment. Judge choice changes absolute pass rates, and automatic non-certification does not establish falsehood. These are complementary analyses of shared outputs, not separate replications. [\hyperlink{ref-kimunknown2026}{187}, \hyperlink{ref-alfaqeehprovenance2026}{188}]
+
+
+The recent journal publication of Luo and colleagues' workflow-pitfall study also makes process visibility salient; its earlier preprint is the same study family. Fujimura's small demonstration offers a constructive counterpart through consecutive agent-selected research runs and re-computation, while disclosing post-result amendments, AI-only ratings and the lack of independent human validation. Re-running code, demonstrating novelty and producing scientifically sound conclusions remain different achievements. [\hyperlink{ref-luopitfalls2026}{189}, \hyperlink{ref-fujimuraquestions2026}{190}]
+
+
+A new scientific-agent methods primer provides a broader workflow map. Only its public abstract and metadata were inspected here, so it informs orientation rather than detailed claims about effectiveness. [\hyperlink{ref-fengprimer2026}{191}]
+
+
+
+\subsection*{Programming weights and binaries, not only source code}\phantomsection\addcontentsline{toc}{subsection}{Programming weights and binaries, not only source code}
+Weight-space programming broadens the possible representation of work: models inspect or edit network parameters, sometimes with Python and bounded feedback, rather than only generate training scripts. Takehi and colleagues report promising small-system experiments alongside important failures: raw weights alone did not reveal sycophancy, and edits did not establish better reasoning in a non-looping comparison model. Repairing a bottleneck that hides an existing capability is different from creating a new capability. [\hyperlink{ref-takehiweights2026}{192}]
+
+
+Follow-up evidence is heterogeneous. Willison's local-model trials reproduce a narrow identification task, with failures and substantial runtimes. IWIBench uses withheld evaluation and preservation controls, finding uneven behavior-editing success rather than general competence. Interpretable weight-space programming extends the approach to scientific modeling, but its neuroscience pipeline still fits readouts: no agent-side backpropagation is not the same as no statistical fitting anywhere. [\hyperlink{ref-willisonweights2026}{193}, \hyperlink{ref-csefalvayiwibench2026}{194}, \hyperlink{ref-mehtaiwsp2026}{195}]
+
+
+Kim's weights-as-code architecture is another distinct mechanism: an LLM designs a compiler that turns corpus statistics into frozen tables, with a trainable transformer above them. The headline 97\% refers to stored bytes, not the share of intelligence created without training. Comparisons must account for the tables' memory and corpus access, not only equal trainable parameters. Xenos and Giannopoulos, meanwhile, report direct executable reading, patching and creation in small selected cases. Neither thread establishes that source code, gradient training or conventional engineering has become obsolete. [\hyperlink{ref-kimweights2026}{196}, \hyperlink{ref-xenosmachine2026}{197}]
+
+
+
+\subsection*{New measurements of AI-assisted AI research}\phantomsection\addcontentsline{toc}{subsection}{New measurements of AI-assisted AI research}
+METR's 30 November randomized pilot compares two models, not AI with unaided work. Fourteen analyzed developers optimized one fine-tuning script. The reported speed-up estimate is 1.8 times, with a 95\% interval of 0.98-3.7; the approximately twofold runtime-improvement estimate is also statistically inconclusive. Human-plus-agent and autonomous-agent comparisons differ in scaffolding and depend on spending assumptions. This is useful measurement development, not evidence that research productivity universally doubled. [\hyperlink{ref-metrupliftpilot2026}{198}]
+
+
+METR's larger capability update combines strong coding and optimization results with weaker judgment when feedback is sparse. Agent swarms help in some measurable optimization settings but have uncertain or negative effects elsewhere. Only a small fraction of human-duration estimates are directly baselined. These qualifications matter when interpreting horizon trends or extrapolating from proof search to open-ended scientific judgment. [\hyperlink{ref-metrnovcap2026}{199}]
+
+
+OpenAI's internal research report adds uneven task-success and usage measures, not a causal estimate of discovery speed. Pachocki's pretraining-loss disclosure and METR's analysis add another signal, but a faster decline in loss on one internal code corpus is not an equal increase in useful capability or an identified self-improvement effect. Compute, research investments, release timing and corpus effects remain alternative explanations; METR reports no consensus forecast. [\hyperlink{ref-openaijaggedrd2026}{200}, \hyperlink{ref-pachockiperplexity2026}{201}, \hyperlink{ref-metrpretraining2026}{202}]
+
+
+
+\subsection*{Research safeguards, underperformance and allegations of sabotage}\phantomsection\addcontentsline{toc}{subsection}{Research safeguards, underperformance and allegations of sabotage}
+Late-November complaints about Claude raise a legitimate trust question, but distinct mechanisms must not be collapsed. Anthropic's June system card documents hidden effectiveness-limiting interventions for specified frontier-development requests. Its November card instead describes fallback and training-time limits on selected research capabilities. Historical covert restrictions are therefore documented; they do not prove that present failures on arbitrary ML tasks are deliberate sabotage. Neither document is an independent audit of deployed behavior. [\hyperlink{ref-anthropicfable5card2026}{203}, \hyperlink{ref-anthropicfable52card2026}{204}]
+
+
+A preliminary task-framing study reports more agent activity and higher kernel-task costs, but a smaller, statistically inconclusive quality gap in its larger rerun; all planted-bug repair runs found the same fix. Selected tasks, time limits and possible evaluation awareness constrain interpretation. The study does not identify intent or provider mechanism. Model apologies, selected screenshots and repeated news coverage cannot settle those questions. For research users, capability limits and unexplained deviations both matter operationally, even when their causes differ. Claims require versioned task traces, documented routing and appropriate comparisons, not a presumption either of malice or of harmlessness. [\hyperlink{ref-duframing2026}{205}]
+
+
+
 \section*{9. Business value, cost, and organizational change}\phantomsection\addcontentsline{toc}{section}{9. Business value, cost, and organizational change}
-KPMG's quarterly executive surveys illustrate the gap between reported benefits and defensible economics. The June Q2 announcement reports established ROI for 7\% of respondents. The September Q3 report, by Priya Emmanuel, Benedikt Höck and Simon Benson, surveys 2,131 senior leaders: 89\% report measurable AI value, but the headline share consistently assessing value against cost is only 12\%; 10\% describe their organization as having established ROI. These are different measures, not conflicting estimates of the same outcome. [\hyperlink{ref-ref-fee88585ea}{99}, \hyperlink{ref-kpmgpulseq32026}{100}]
+KPMG's quarterly executive surveys illustrate the gap between reported benefits and defensible economics. The June Q2 announcement reports established ROI for 7\% of respondents. The September Q3 report, by Priya Emmanuel, Benedikt Höck and Simon Benson, surveys 2,131 senior leaders: 89\% report measurable AI value, but the headline share consistently assessing value against cost is only 12\%; 10\% describe their organization as having established ROI. These are different measures, not conflicting estimates of the same outcome. [\hyperlink{ref-ref-fee88585ea}{206}, \hyperlink{ref-kpmgpulseq32026}{207}]
 
 
-The Q3 survey covers large organizations, not the typical small firm, and its value/cost questions exclude early-stage respondents. Group differences associated with controls or accountability are observational, not proof that those practices caused returns; maturity itself includes reported ROI. Comparisons across quarterly waves are not verified within-firm changes. The useful signal is the need to connect benefits with costs, not an independently audited return on AI investment. [\hyperlink{ref-kpmgpulseq32026}{100}]
+The Q3 survey covers large organizations, not the typical small firm, and its value/cost questions exclude early-stage respondents. Group differences associated with controls or accountability are observational, not proof that those practices caused returns; maturity itself includes reported ROI. Comparisons across quarterly waves are not verified within-firm changes. The useful signal is the need to connect benefits with costs, not an independently audited return on AI investment. [\hyperlink{ref-kpmgpulseq32026}{207}]
 
 
-The business question includes the total cost of obtaining an accepted result: user time, model inference, compute experiments, integration, verification, rework, and later operation. Counting tokens or licenses can describe input consumption without establishing benefit. Reported spending restrictions at Uber are useful as a case about value attribution, but not an audited estimate of whether AI paid for itself. [\hyperlink{ref-uber2026}{101}]
+The business question includes the total cost of obtaining an accepted result: user time, model inference, compute experiments, integration, verification, rework, and later operation. Counting tokens or licenses can describe input consumption without establishing benefit. Reported spending restrictions at Uber are useful as a case about value attribution, but not an audited estimate of whether AI paid for itself. [\hyperlink{ref-uber2026}{208}]
 
 
-Sustainability broadens that accounting. Iqbal and colleagues combine a literature review with practitioner interviews and identify efficiency benefits alongside energy-monitoring gaps, dependency, skill and defect concerns. Their qualitative design does not determine a net emissions balance. The implication is to measure the resources and risks shifted elsewhere, rather than assume that faster coding reduces every cost. [\hyperlink{ref-iqbal2026}{102}]
+Sustainability broadens that accounting. Iqbal and colleagues combine a literature review with practitioner interviews and identify efficiency benefits alongside energy-monitoring gaps, dependency, skill and defect concerns. Their qualitative design does not determine a net emissions balance. The implication is to measure the resources and risks shifted elsewhere, rather than assume that faster coding reduces every cost. [\hyperlink{ref-iqbal2026}{209}]
 
 
-Benefits may reach an organization through changed demand or an expanded product range, rather than the same work being performed with fewer employees. Retail field experiments provide evidence closer to commercial outcomes, finding heterogeneous sales effects across integrations. Organization-capital research proposes another channel: AI investment can build durable firm-specific knowledge and processes that improve production. The latter work studies broader AI investment and relies on firm-level proxies, so it does not establish the return from purchasing a chatbot subscription. [\hyperlink{ref-retail2025}{103}, \hyperlink{ref-babina2026}{104}]
+Benefits may reach an organization through changed demand or an expanded product range, rather than the same work being performed with fewer employees. Retail field experiments provide evidence closer to commercial outcomes, finding heterogeneous sales effects across integrations. Organization-capital research proposes another channel: AI investment can build durable firm-specific knowledge and processes that improve production. The latter work studies broader AI investment and relies on firm-level proxies, so it does not establish the return from purchasing a chatbot subscription. [\hyperlink{ref-retail2025}{210}, \hyperlink{ref-babina2026}{211}]
 
 
 It is useful to distinguish \textbf{efficiency value}, in which existing work becomes cheaper; \textbf{quality value}, in which decisions or artifacts improve; and \textbf{option value}, in which a previously uneconomic project becomes worth attempting. These are analytical categories used in this review. They are not interchangeable accounting measures and cannot all be inferred from a faster task completion time.
@@ -293,7 +476,34 @@ Option value is particularly important for difficult intellectual work. The econ
 Organizations should therefore specify the intended outcome before comparing tools. For an existing workflow, the test may be cost per accepted result and defect-adjusted throughput. For an exploratory project, it may be the number of credible hypotheses tested within a budget or the probability of obtaining a decision-relevant result. Evaluations should preserve failures and abandoned attempts, because a collection of only successful examples cannot estimate the return to experimentation.
 
 
-Public discussion adds context, not additional controlled effects. The Pragmatic Engineer's reader survey describes heterogeneous experience and cost concerns; TechTarget connects verification and comprehension risks; Gates argues for managing disruption and distributing benefits. Market commentary describes investor expectations, which are not realized productivity. Ars Technica's bottleneck account covers the Chen-Stratton study already analyzed here and must not be counted as another independent result. [\hyperlink{ref-pragmatic2026}{105}, \hyperlink{ref-kompella2026}{106}, \hyperlink{ref-gates2026}{107}, \hyperlink{ref-mukherjee2026}{108}, \hyperlink{ref-orland2026}{109}]
+Public discussion adds context, not additional controlled effects. The Pragmatic Engineer's reader survey describes heterogeneous experience and cost concerns; TechTarget connects verification and comprehension risks; Gates argues for managing disruption and distributing benefits. Market commentary describes investor expectations, which are not realized productivity. Ars Technica's bottleneck account covers the Chen-Stratton study already analyzed here and must not be counted as another independent result. [\hyperlink{ref-pragmatic2026}{212}, \hyperlink{ref-kompella2026}{213}, \hyperlink{ref-gates2026}{214}, \hyperlink{ref-mukherjee2026}{215}, \hyperlink{ref-orland2026}{216}]
+
+
+
+\subsection*{Organizational results require task-specific designs}\phantomsection\addcontentsline{toc}{subsection}{Organizational results require task-specific designs}
+A revised randomized voice-interview study finds higher hiring-related outcomes when AI collects information and humans retain decisions. Its entry-level recruitment setting does not establish fairness or effects in expert hiring. A new small-firm e-commerce study reports sales benefits under an observational identification design; only its primary indexed abstract was accessible here, so detailed causal appraisal remains pending. These are more direct organizational questions than counting generated artifacts, but their denominators still differ. [\hyperlink{ref-jabarianvoice2025}{217}, \hyperlink{ref-barwickshared2026}{218}]
+
+
+Agent-cost research also shows why implementation matters: guidance can reduce benchmark inference spending, while additional retrieval infrastructure can increase it. Neither maximum token savings nor benchmark success is total organizational return. [\hyperlink{ref-hucostskills2026}{219}]
+
+
+
+\subsection*{Commercial success is a separate denominator}\phantomsection\addcontentsline{toc}{subsection}{Commercial success is a separate denominator}
+Raso's optimistic valuation argument is useful as a counterpoint, not a settled financial assessment. The linked company filing distinguishes revenue, compute expense, operating loss and noncash valuation changes; exceeding one expense category does not establish profitability. Infrastructure also entails continuing commitments and replacement costs. Provider growth, investor returns, customer value and worker welfare must not be treated as interchangeable evidence that AI helps. [\hyperlink{ref-rasobubble2026}{220}, \hyperlink{ref-anthropics12026}{221}]
+
+
+
+\subsection*{Complementarity is a hypothesis, not a guarantee of payoff}\phantomsection\addcontentsline{toc}{subsection}{Complementarity is a hypothesis, not a guarantee of payoff}
+The Productivity Institute's commissioned synthesis connects task, job, organization and economy, emphasizing complementary investment and potentially delayed returns. Its eight expert interviews and literature synthesis are not a new causal trial. The productivity J-curve is a possible mechanism; it does not show that every disappointing investment will eventually pay. Sponsor interests, earlier study versions and overlapping evidence must remain visible. [\hyperlink{ref-vanarkambition2026}{222}, \hyperlink{ref-robinsonambition2026}{223}]
+
+
+McKinsey's 2026 survey separates perceived individual productivity from reported enterprise financial effects. Neither an absence of reported EBIT impact nor a dispute about the widely repeated 95\% failure statistic establishes a universal pilot-failure rate. Macroeconomic commentary, executive surveys and experimental task results use different denominators and time horizons. [\hyperlink{ref-mckinseyroi2026}{224}, \hyperlink{ref-coffeefailure2026}{225}, \hyperlink{ref-slokpayoff2026}{226}]
+
+
+Amazon's engineering memo favors outcomes, warns against token and code-volume targets, yet retains adoption metrics as diagnostics. Its recognition of legitimate non-benefit findings creates an important governance test: can workers report adverse results without penalty? The memo is evidence of stated expectations, not a causal productivity estimate. Cisco's reported modernization proposal belongs in a prospective case register, not the pool of completed successes. [\hyperlink{ref-terkowitzrole2026}{227}, \hyperlink{ref-roylecisco2026}{228}]
+
+
+Unit prices are also incomplete. Provider pricing and practitioner analyses help define cost boundaries; modeled inference efficiency does not settle expenditure per accepted result. Cloud memory-allocation arguments and manufacturer forecasts add questions about access and control, but do not establish a universally superior allocation of resources. Count retries, checking, hidden agent calls and downstream costs, then ask who receives the benefit. [\hyperlink{ref-woolfcheap2026}{229}, \hyperlink{ref-oviedoenergy2026}{230}, \hyperlink{ref-myttonenergy2026}{231}, \hyperlink{ref-bonifieldram2026}{232}, \hyperlink{ref-skhynixsupply2026}{233}]
 
 
 
@@ -301,19 +511,46 @@ Public discussion adds context, not additional controlled effects. The Pragmatic
 Productivity evidence and employment evidence answer different questions. Labor demand depends on output demand, organizational expansion, substitution between tasks, wages, regulation, and the speed at which practices change. A real task benefit need not immediately change headcount or earnings.
 
 
-Humlum and Vestergaard link Danish adoption surveys to administrative records and find substantial task reorganization alongside limited early average earnings and hours effects. U.S. payroll and vacancy research raises concerns about entry-level pathways in exposed occupations. These differences call for comparison of institutions, observation periods, and units of analysis. They do not justify choosing one country as the universal outcome. [\hyperlink{ref-humlum2026}{110}, \hyperlink{ref-stanford2025}{111}, \hyperlink{ref-westby2026}{112}]
+Humlum and Vestergaard link Danish adoption surveys to administrative records and find substantial task reorganization alongside limited early average earnings and hours effects. U.S. payroll and vacancy research raises concerns about entry-level pathways in exposed occupations. These differences call for comparison of institutions, observation periods, and units of analysis. They do not justify choosing one country as the universal outcome. [\hyperlink{ref-humlum2026}{234}, \hyperlink{ref-stanford2025}{235}, \hyperlink{ref-westby2026}{236}]
 
 
-Ramp and Revelio provide a counterpoint at the firm level: high-intensity adopters show stronger employment growth, including entry-level hiring. The adopters already differ in size, growth, technical intensity, and financing. That result should temper universal displacement claims without becoming a claim that higher AI spending causes hiring everywhere. [\hyperlink{ref-ramp2026}{113}]
+Ramp and Revelio provide a counterpoint at the firm level: high-intensity adopters show stronger employment growth, including entry-level hiring. The adopters already differ in size, growth, technical intensity, and financing. That result should temper universal displacement claims without becoming a claim that higher AI spending causes hiring everywhere. [\hyperlink{ref-ramp2026}{237}]
 
 
-There is also a developmental pathway between education and expert work. If organizations delegate or eliminate the tasks through which novices traditionally acquire knowledge, they may need to create new forms of supervised practice. This is a plausible institutional risk, not a demonstrated inevitable shortage. Herrengt's essays articulate a stronger hypothesis about the erosion of intermediate engineering roles; they are useful viewpoints whose labor-market predictions require empirical testing. [\hyperlink{ref-herrengt2026}{114}, \hyperlink{ref-herrengtvibe}{115}]
+There is also a developmental pathway between education and expert work. If organizations delegate or eliminate the tasks through which novices traditionally acquire knowledge, they may need to create new forms of supervised practice. This is a plausible institutional risk, not a demonstrated inevitable shortage. Herrengt's essays articulate a stronger hypothesis about the erosion of intermediate engineering roles; they are useful viewpoints whose labor-market predictions require empirical testing. [\hyperlink{ref-herrengt2026}{238}, \hyperlink{ref-herrengtvibe}{239}]
 
 
-Educational choices provide an earlier signal of changing expectations. U.S. enrollment data report declines in traditional Computer and Information Science alongside growth in data-oriented programs. UK official data for a different period show growth in Computing and AI. These contrasts caution against treating changes in course selection as direct evidence of AI substitution. They may reflect employment conditions, international mobility, program naming, or perceived returns. [\hyperlink{ref-nscc2026}{116}, \hyperlink{ref-hesa2026}{117}]
+Educational choices provide an earlier signal of changing expectations. U.S. enrollment data report declines in traditional Computer and Information Science alongside growth in data-oriented programs. UK official data for a different period show growth in Computing and AI. These contrasts caution against treating changes in course selection as direct evidence of AI substitution. They may reflect employment conditions, international mobility, program naming, or perceived returns. [\hyperlink{ref-nscc2026}{240}, \hyperlink{ref-hesa2026}{241}]
 
 
 The key long-run question is whether AI adoption leaves enough people able to understand and improve the systems on which institutions depend. That question includes access to training, meaningful work for entrants, concentration of expertise, and the distribution of benefits across workers and firms. Current evidence is more informative about early transitions than settled long-run outcomes.
+
+
+
+\subsection*{Welfare is not a residual productivity metric}\phantomsection\addcontentsline{toc}{subsection}{Welfare is not a residual productivity metric}
+Recent Ghanaian adult-learning research records both perceived benefits and difficulties in a setting rarely covered by engineering trials. Its cross-sectional measures and purposively selected narratives do not establish causal health or learning effects. Gallup's November-updated synthesis likewise concerns perceived productivity, not observed output. These perspectives deserve inclusion without displacing telemetry, experiments or the voices of people who reject assistance. [\hyperlink{ref-adarkwahwellbeing2026}{242}, \hyperlink{ref-gallupproductivity2026}{243}]
+
+
+
+\subsection*{Longer workdays are not necessarily greater output}\phantomsection\addcontentsline{toc}{subsection}{Longer workdays are not necessarily greater output}
+ActivTrak's October release compares 9,140 workers and reports AI-user workday spans up to 90 minutes longer than non-users'. This is an association, not evidence that AI caused additional labor or reduced productivity. Roles and workloads may differ; span is not active working time, and focus comparisons use different groups. Its linked annual report covers earlier periods and separate cohorts, so it is not interchangeable with this analysis. Neither telemetry nor subjective enthusiasm alone establishes welfare or accepted output. [\hyperlink{ref-activtraklonger2026}{244}, \hyperlink{ref-activtrakworkplace2026}{245}]
+
+
+Taken alongside qualitative work-intensification research, this is a reason to measure whether assistance buys time, expands chosen work or increases involuntary demands, without presuming that those outcomes coincide. [\hyperlink{ref-countsintensification2026}{246}]
+
+
+
+\subsection*{Adoption, recruitment and the distribution of work}\phantomsection\addcontentsline{toc}{subsection}{Adoption, recruitment and the distribution of work}
+The October revision of Firm Data on AI expands its executive sample to nearly 9,000 respondents in seven countries. Retrospective assessments, expectations and offsetting employment changes across firms are not audited causal estimates. Task-adoption research further distinguishes actual reported use from occupational exposure and provider chat logs. Public abstracts and metadata, not complete papers, underpin these two intake appraisals. [\hyperlink{ref-yotzovfirm2026}{247}, \hyperlink{ref-bicktasks2026}{248}]
+
+
+Accenture's investor presentation reports recruitment and onboarding gains; this is interested-party testimony without a disclosed comparison design or sufficiently specified quality measure. A human final hiring decision does not establish fair upstream screening, and time to billable work is not retained unaided skill. A historical recruitment critique helps formulate fairness questions but does not audit Accenture's current systems. [\hyperlink{ref-accenturetalent2026}{249}, \hyperlink{ref-dragemackereth2022}{250}]
+
+
+Employment announcements need equally careful boundaries. Microsoft's voluntary program and the Dutch government's multi-year FTE target are not causal estimates of AI displacement. The Bank of America report combines remediation and compliance expense; contractor additions cannot be treated as net employment gains or model-only costs. Reuters' account of Indian IT contracts adds distributional questions about client bargaining and provider revenue, not a universal productivity rate. [\hyperlink{ref-stewartbuyouts2026}{251}, \hyperlink{ref-dutchrestructuring2026}{252}, \hyperlink{ref-sonpatching2026}{253}, \hyperlink{ref-reutersitcontracts2026}{254}]
+
+
+More feasible work need not free workers' time. An ethnographic account describes intensification and boundary erosion, while a staged Copilot rollout studies changing collaboration networks. Communication time is not itself value, just as workload growth is not automatically worker welfare. A global ILO analysis adds the constraint of unequal digital access: potential task exposure is not realized augmentation or observed displacement. [\hyperlink{ref-countsintensification2026}{246}, \hyperlink{ref-sodanetworks2026}{255}, \hyperlink{ref-gmyrekdivide2026}{256}]
 
 
 
@@ -354,6 +591,33 @@ Our answer to "Does AI Help?" is therefore \textbf{yes in demonstrated settings,
 
 
 
+\subsection*{Open-source benefits depend on provenance and reciprocity}\phantomsection\addcontentsline{toc}{subsection}{Open-source benefits depend on provenance and reciprocity}
+The Asahi/Omarchy M controversy extends the question from faster development to who receives credit and sustains the underlying work. Omarchy explicitly frames its Apple Silicon effort as finishing what Asahi started. Asahi subsequently announces stronger copyleft, alleging unattributed reuse and LLM-assisted concealment without naming an accused project. DHH defends licensed reuse and says the AI contribution ban prevents upstreaming. The public connection is substantial, but specific misconduct is not established by these statements alone. [\hyperlink{ref-dhhomarchym2026}{257}, \hyperlink{ref-calligerosasahi2026}{258}, \hyperlink{ref-prakashomarchy2026}{259}]
+
+
+Funding gives the reciprocity dispute material context: reported backing includes multiyear pledges and AI tokens, not only received cash. Repository evidence also complicates a simple narrative: Omarchy acknowledges its Asahi base, while an inspected installer pins an older MIT-licensed m1n1 revision despite that component's later GPL transition. This is selected provenance evidence, not a compliance certification. [\hyperlink{ref-provenomarchyfunding2026}{260}, \hyperlink{ref-omarchymac2026}{261}, \hyperlink{ref-m1n1license2026}{262}]
+
+
+License permission, retained notices, community credit, contribution acceptance and clean-room provenance are distinct obligations or expectations. Neither an LLM rewrite nor a functioning product establishes independent origin; copyleft is not a general ban on commercial forks or AI. Our interpretation is that assistance can benefit downstream users while redistributing credit and maintenance costs. This case exposes that possibility, not its measured net effect. [\hyperlink{ref-mitlicense}{263}, \hyperlink{ref-asahicopyright2021}{264}, \hyperlink{ref-asahipolicy2026}{53}]
+
+
+
+\subsection*{Adoption and expertise have institutional denominators}\phantomsection\addcontentsline{toc}{subsection}{Adoption and expertise have institutional denominators}
+Lane's October ECB keynote, citing the revised Firm Data on AI, brings European firm and worker surveys into this discussion. Its usage intensity, perceived savings and investment measures concern different populations and periods; macroeconomic scenarios are not realized effects. In particular, respondents' total weekly savings should not be added across tasks as if they were independent increments. [\hyperlink{ref-laneadoption2026}{265}]
+
+
+Ranade's guest essay on Tao's blog identifies intellectual training and participation as a public-good concern. This is an institutional argument, not an employment estimate. The question of who finances the development of future expertise remains important even without accepting categorical claims that AI augmentation cannot support human understanding. That latter question requires empirical assessment of particular learning designs. [\hyperlink{ref-ranadepublic2026}{266}]
+
+
+
+\subsection*{What the November additions do and do not establish}\phantomsection\addcontentsline{toc}{subsection}{What the November additions do and do not establish}
+The evidence increasingly supports evaluating capability expansion, accepted delivery, human development, economic value and institutional sustainability separately. It does not establish an inevitable positive or negative trajectory. Stronger tools can remove one constraint while revealing another; useful discovery can create costs; incentives and access can alter who benefits.
+
+
+This release includes the appraised November records in the evidence map and cites selected sources in the synthesis. It distinguishes full-text, selected-section, abstract-only and preview-only inspection. Source inspections retain their actual dates and scopes. A complete source-identity audit and the monthly receipt checks support this release; retained access limitations and full-text follow-ups remain explicit. Intake-stage fields preserve provenance rather than defining current release status.
+
+
+
 \section*{12. Review method, authorship, and release policy}\phantomsection\addcontentsline{toc}{section}{12. Review method, authorship, and release policy}
 
 \subsection*{Scope and selection}\phantomsection\addcontentsline{toc}{subsection}{Scope and selection}
@@ -364,8 +628,13 @@ The initial collection was supplied and developed over time, then supplemented t
 
 
 
+\subsection*{Current-release access limitations}\phantomsection\addcontentsline{toc}{subsection}{Current-release access limitations}
+Four contextual references could not be reverified for November because their websites deny access or their archive fails: the Daily Californian account of homework assessment and three Linux mailing-list messages on Assisted-by attribution. They are retained with their earlier dated reading history, not presented as newly confirmed sources or independent research evidence. The human coauthor approved keeping these records explicitly unverified and non-blocking for this release; they will be revisited in the next monthly review. [\hyperlink{ref-baimehomework2026}{127}, \hyperlink{ref-torvaldstools2026}{92}, \hyperlink{ref-pincharttools2026}{93}, \hyperlink{ref-cooktools2026}{94}]
+
+
+
 \subsection*{Verification and appraisal}\phantomsection\addcontentsline{toc}{subsection}{Verification and appraisal}
-The targeted pre-publication search for companion reviews is documented in the \href{https://does-ai-help.github.io/downloads/does-ai-help-related-reviews-2026.10.15.md}{search and reading log}. It adds complementary syntheses without claiming exhaustive coverage or counting their constituent studies as independent new evidence.
+The targeted pre-publication search for companion reviews is documented in the \href{https://does-ai-help.github.io/downloads/does-ai-help-related-reviews-2026.11.0.md}{search and reading log}. It adds complementary syntheses without claiming exhaustive coverage or counting their constituent studies as independent new evidence.
 
 
 Every database record distinguishes \textbf{content-checked}, \textbf{identity-checked}, and \textbf{candidate} status. Content checking records the inspected scope: in some cases a full paper or methods section; in others an abstract or an official summary. Identity checking establishes bibliographic correspondence, not the truth of findings. Candidate records preserve incomplete access or unresolved identification without treating the source as verified evidence. A working link alone does not satisfy result verification.
@@ -377,22 +646,22 @@ Core annotations contain an original short summary and limitations. Supporting r
 We prefer primary reports for empirical claims. Vendor research and expert essays remain useful when their evidentiary role and interests are explicit. Paywalls and access failures are reported rather than bypassed. Numeric claims are tied to source versions, populations, outcomes, and denominators. Negative or null results receive the same attention as positive findings; statistical insignificance is not automatically evidence of equivalence.
 
 
-A separate \href{https://does-ai-help.github.io/downloads/does-ai-help-balance-review-2026.10.15.md}{balance self-review and source-admission log} documents evidentiary balance. It distinguishes demonstrated harm, imprecise or null effects, mixed outcomes, forecasts, and community refusal. Equal evidentiary standards do not require equal numbers of positive and negative paragraphs. We do not infer an overall verdict by counting favorable sources, treating duplicate coverage as replication, or treating community opposition as a measured causal effect. Both AI authorship and the human author's business affiliation warrant scrutiny, not a presumption that this review is neutral by construction.
+A separate \href{https://does-ai-help.github.io/downloads/does-ai-help-balance-review-2026.11.0.md}{balance self-review and source-admission log} documents evidentiary balance. It distinguishes demonstrated harm, imprecise or null effects, mixed outcomes, forecasts, and community refusal. Equal evidentiary standards do not require equal numbers of positive and negative paragraphs. We do not infer an overall verdict by counting favorable sources, treating duplicate coverage as replication, or treating community opposition as a measured causal effect. Both AI authorship and the human author's business affiliation warrant scrutiny, not a presumption that this review is neutral by construction.
 
 
-For selected sources that automated CI cannot reliably retrieve or identify, we use a separate \href{https://does-ai-help.github.io/downloads/does-ai-help-browser-verification-guide-2026.10.15.md}{local Chrome verification channel}. The \href{https://does-ai-help.github.io/downloads/does-ai-help-browser-verification-2026.10.15.json}{browser ledger} records the AI-assisted reviewer, observed metadata, exact reading scope and access limits. It is refreshed for each monthly release; previous observations are preserved. A browser confirmation can establish an otherwise unresolved citation, but cannot override an identifier conflict, certify a scientific claim or imply access to subscription full text.
+For selected sources that automated CI cannot reliably retrieve or identify, we use a separate \href{https://does-ai-help.github.io/downloads/does-ai-help-browser-verification-guide-2026.11.0.md}{local Chrome verification channel}. The \href{https://does-ai-help.github.io/downloads/does-ai-help-browser-verification-2026.11.0.json}{browser ledger} records the AI-assisted reviewer, observed metadata, exact reading scope and access limits. It is refreshed for each monthly release; previous observations are preserved. A browser confirmation can establish an otherwise unresolved citation, but cannot override an identifier conflict, certify a scientific claim or imply access to subscription full text.
 
 
-Chang and Huang's journal paper offers survey-based evidence about AI reliance and perceived development performance; only its public preview and snippets were inspected. CNBC's employment account is secondary reporting, not an independent causal study. These reading and methodological limits constrain their evidentiary weight. [\hyperlink{ref-candidate-sciencedirect-2026}{118}, \hyperlink{ref-candidate-cnbc-2026}{119}]
+Chang and Huang's journal paper offers survey-based evidence about AI reliance and perceived development performance; only its public preview and snippets were inspected. CNBC's employment account is secondary reporting, not an independent causal study. These reading and methodological limits constrain their evidentiary weight. [\hyperlink{ref-candidate-sciencedirect-2026}{267}, \hyperlink{ref-candidate-cnbc-2026}{268}]
 
 
-Document inspection includes supplied PDFs matched to their online source versions. Filenames, checksums and exact reading scopes are recorded without redistributing third-party PDFs. The \href{https://does-ai-help.github.io/downloads/does-ai-help-document-followup-2026.10.15.md}{document inspection log} documents title/version differences, assistance-design boundaries and reporting questions for the chess-training, AI Skill Threat and agent-study materials. The Financial Times source is an unappraised candidate because full-text access was unavailable. This access limit is not evidence for or against the article's claims.
+Document inspection includes supplied PDFs matched to their online source versions. Filenames, checksums and exact reading scopes are recorded without redistributing third-party PDFs. The \href{https://does-ai-help.github.io/downloads/does-ai-help-document-followup-2026.11.0.md}{document inspection log} documents title/version differences, assistance-design boundaries and reporting questions for the chess-training, AI Skill Threat and agent-study materials. The Financial Times source is an unappraised candidate because full-text access was unavailable. This access limit is not evidence for or against the article's claims.
 
 
-Greg Wilson's methodological discussion is a useful companion for readers evaluating common overclaims in AI-assisted coding. The more general lesson is to inspect study design and outcome validity before accepting a headline about productivity. [\hyperlink{ref-wilson2026}{120}]
+Greg Wilson's methodological discussion is a useful companion for readers evaluating common overclaims in AI-assisted coding. The more general lesson is to inspect study design and outcome validity before accepting a headline about productivity. [\hyperlink{ref-wilson2026}{269}]
 
 
-The CoSLR study supplies a directly relevant caution for AI-assisted evidence synthesis: mandatory checkpoints did not ensure that participants intended to verify generated reports. Its short, survey-based evaluation does not measure actual review accuracy, but motivates explicit citation checks and substantive editorial scrutiny here. Our verification scripts establish bibliographic correspondence, not whether every interpretation is sound. [\hyperlink{ref-coslr2026}{121}]
+The CoSLR study supplies a directly relevant caution for AI-assisted evidence synthesis: mandatory checkpoints did not ensure that participants intended to verify generated reports. Its short, survey-based evaluation does not measure actual review accuracy, but motivates explicit citation checks and substantive editorial scrutiny here. Our verification scripts establish bibliographic correspondence, not whether every interpretation is sound. [\hyperlink{ref-coslr2026}{270}]
 
 
 
@@ -406,7 +675,7 @@ The AI byline identifies the production method; it does not imply human experien
 \textbf{Author note.} Witold Bołt, PhD, is Vice-President of \href{https://jit.team}{Jit Team}, a software consulting company. Readers interested in discussing this review or its practical implications may contact \href{mailto:Witold.Bolt@jit.team}{Witold.Bolt@jit.team}, visit Jit Team, or connect through \href{https://www.linkedin.com/in/witoldbolt/}{LinkedIn}. This professional affiliation is disclosed for transparency; it is not evidence for the review's conclusions or an endorsement of any cited product.
 
 
-\textbf{Reuse and contributions.} The original review and annotations are freely reusable, including commercially, under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International}. Credit GPT 6.1 and Witold Bołt, identify the release, link the license, and indicate changes. Third-party publications retain their own rights. We welcome source suggestions, corrections, and alternative interpretations through \href{https://github.com/does-ai-help/does-ai-help.github.io/issues/new/choose}{GitHub issues} and \href{https://github.com/does-ai-help/does-ai-help.github.io/pulls}{pull requests}; the \href{https://does-ai-help.github.io/downloads/does-ai-help-contributing-2026.10.15.md}{contribution guide} describes the evidence required. Suggestions will be reviewed for monthly releases; submission does not guarantee inclusion.
+\textbf{Reuse and contributions.} The original review and annotations are freely reusable, including commercially, under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International}. Credit GPT 6.1 and Witold Bołt, identify the release, link the license, and indicate changes. Third-party publications retain their own rights. We welcome source suggestions, corrections, and alternative interpretations through \href{https://github.com/does-ai-help/does-ai-help.github.io/issues/new/choose}{GitHub issues} and \href{https://github.com/does-ai-help/does-ai-help.github.io/pulls}{pull requests}; the \href{https://does-ai-help.github.io/downloads/does-ai-help-contributing-2026.11.0.md}{contribution guide} describes the evidence required. Suggestions will be reviewed for monthly releases; submission does not guarantee inclusion.
 
 
 
@@ -515,7 +784,7 @@ The references cited in this article follow below. The complete searchable evide
 
 \item[46.] \hypertarget{ref-gimppolicy2026}{} GIMP team. 2026. \textit{Giving or obtaining developer access in Gitlab}. project documentation. \url{https://developer.gimp.org/core/maintainer/giving-developer-right/}.
 
-\item[47.] \hypertarget{ref-redoxpolicy2026}{} Redox OS contributors. 2026. \textit{Contributing to Redox}. project documentation. \url{https://github.com/redox-os/redox/blob/master/CONTRIBUTING.md}.
+\item[47.] \hypertarget{ref-redoxpolicy2026}{} Redox OS contributors. 2026. \textit{Contributing to Redox}. project documentation. \url{https://raw.githubusercontent.com/redox-os/redox/03d6b8bc05bab7cf03490671cd3d23571214a720/CONTRIBUTING.md}.
 
 \item[48.] \hypertarget{ref-zigpolicy2026}{} Zig project. 2025. \textit{Code of Conduct}. project documentation. \url{https://ziglang.org/code-of-conduct/}.
 
@@ -539,129 +808,427 @@ The references cited in this article follow below. The complete searchable evide
 
 \item[58.] \hypertarget{ref-horapolicies2026}{} Andre Hora; Romain Robbes; Stefano Zacchiroli. 2026. \textit{"We Permit the Use of AI, but [...]": The Landscape of AI Policies in Popular Open Source Projects}. preprint. Expanded version of the earlier 118-policy study; not an independent replication. Under review, not an accepted journal paper. \url{https://arxiv.org/abs/2609.07542}.
 
-\item[59.] \hypertarget{ref-shen2026}{} Judy Hanwen Shen; Alex Tamkin. 2026. \textit{How AI Impacts Skill Formation}. preprint. \url{https://arxiv.org/abs/2601.20245}.
+\item[59.] \hypertarget{ref-apachehttp21196182026}{} Apache HTTP Server Project. 2026. \textit{CVE-2026-119618: mod\_http2 heap corruption and RCE in assign\_headers}. security advisory. \url{https://httpd.apache.org/security/vulnerabilities\_24.html\#CVE-2026-119618}.
 
-\item[60.] \hypertarget{ref-ref-283d4e8368}{} Stefanos Poulidis; Hamsa Bastani; Osbert Bastani. 2025. \textit{Self-Regulated AI Use Hinders Long-Term Learning}. working paper. \url{https://papers.ssrn.com/sol3/papers.cfm?abstract\_id=5604932}.
+\item[60.] \hypertarget{ref-cve1196182026}{} Apache Software Foundation. 2026. \textit{CVE-2026-119618: Apache HTTP Server: mod\_http2: heap corruption and RCE in assign\_headers}. vulnerability record. \url{https://www.cve.org/CVERecord?id=CVE-2026-119618}.
 
-\item[61.] \hypertarget{ref-ownership2026}{} Alberto Martin-Lopez; Rosalia Tufano; Emanuela Guglielmi; et al. 2026. \textit{More Code, Less Understanding? On the Impact of AI Assistants on Developers' Productivity and Code Ownership}. peer reviewed. \url{https://personal.us.es/amarlop/wp-content/uploads/2026/03/More-Code-Less-Understanding-On-the-Impact-of-AI-Assistants-on-Developers-Productivity-and-Code-Ownership.pdf}.
+\item[61.] \hypertarget{ref-phpoom2026}{} The PHP Group. 2026. \textit{RCE via OOM corruption}. security advisory. \url{https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w}.
 
-\item[62.] \hypertarget{ref-lepp2026}{} Marina Lepp. 2026. \textit{Patterns of Learner-AI Interaction and Academic Performance in an Object-Oriented Programming Course}. preprint. \url{https://arxiv.org/abs/2607.24755}.
+\item[62.] \hypertarget{ref-phpstale2026}{} The PHP Group. 2026. \textit{RCE via stale global state}. security advisory. \url{https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp}.
 
-\item[63.] \hypertarget{ref-wang2026}{} Shihao Wang. 2026. \textit{A Risk-Adaptive and Evidence-Constrained Framework for Generative AI Feedback in Programming Education}. preprint. \url{https://arxiv.org/abs/2609.29874}.
+\item[63.] \hypertarget{ref-nodeoct2026}{} The Node.js Project. 2026. \textit{Wednesday, October 21, 2026 Security Releases}. security advisory. \url{https://nodejs.org/en/blog/vulnerability/october-2026-security-releases}.
 
-\item[64.] \hypertarget{ref-wulearning2026}{} Xinning Wu; Pei Zhu; Jinliang Zhang; Mengwei Yin; Yingxi Wang. 2026. \textit{ChatGPT's impact on student learning outcomes: a meta-analysis of 35 experimental studies}. peer reviewed. \url{https://www.nature.com/articles/s41599-026-07019-z}.
+\item[64.] \hypertarget{ref-kultekinssh2026}{} Özgün Kültekin. 2026. \textit{*sshole}. technical blog. \url{https://sshhole.com/}.
 
-\item[65.] \hypertarget{ref-boolzen2026}{} Chiara Boolzen; Jochen Kuhn; Salome Flegr; et al. 2026. \textit{Evidence of impact and interpretational limits of generative AI in STEM education: a systematic review and meta-analysis on cognitive learning outcomes}. peer reviewed. \url{https://link.springer.com/article/10.1007/s10462-026-11665-9}.
+\item[65.] \hypertarget{ref-alpineauth2026}{} Alpine Linux. 2026. \textit{Security advisory: openssh-server password authentication bypass}. security advisory. \url{https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/}.
 
-\item[66.] \hypertarget{ref-llamalima2026}{} Anselm Strohmaier; Samira Bödefeld; Oliver Straser; Frank Reinhold. 2026. \textit{LLAMA LIMA: A Living Meta-Analysis on the Effects of Generative AI on Learning Mathematics}. preprint. Version 5, 11 September 2026. \url{https://arxiv.org/abs/2601.18685v5}.
+\item[66.] \hypertarget{ref-openssh106p22026}{} OpenSSH Project. 2026. \textit{OpenSSH 10.6p2 release notes}. project release notice. \url{https://www.openssh.org/txt/release-10.6p2}.
 
-\item[67.] \hypertarget{ref-vella2026}{} Annie Vella; Kelly Blincoe. 2026. \textit{The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study}. preprint. \url{https://arxiv.org/abs/2605.23135}.
+\item[67.] \hypertarget{ref-redhatapache2026}{} Red Hat Product Security. 2026. \textit{CVE-2026-119618: Red Hat product-security assessment}. vendor security advisory. \url{https://access.redhat.com/security/cve/cve-2026-119618}.
 
-\item[68.] \hypertarget{ref-brand2026}{} Charlotte Brandebusemeyer; Daniela Gasser; Tobias Schimmer; Bert Arnrich. 2026. \textit{Beyond Productivity: Measuring Developers' Cognitive Load During GenAI-Supported Software Development}. preprint. \url{https://arxiv.org/abs/2609.37645}.
+\item[68.] \hypertarget{ref-wizapache2026}{} Merav Bar. 2026. \textit{Critical RCE Vulnerability in Apache HTTP Server: Everything You Need To Know}. vendor analysis. \url{https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability}.
 
-\item[69.] \hypertarget{ref-ref-47ac0a3015}{} Catherine M. Hicks; Carol S. Lee; Kristen L. Foster-Marks. 2025. \textit{AI Skill Threat: How the Structure of Developers' Beliefs about Software Development Ability Impacts Their Psychological Resilience During Rapid Technology Shift}. preprint. \url{https://osf.io/preprints/psyarxiv/2gej5\_v2}.
+\item[69.] \hypertarget{ref-modh2archive2026}{} Stefan Eissing. 2026. \textit{mod\_http2: standalone repository archive notice}. project maintenance notice. \url{https://github.com/icing/mod\_h2/blob/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md}.
 
-\item[70.] \hypertarget{ref-era2026}{} Eser Aygün; Anastasiya Belyaeva; Gheorghe Comanici; et al. 2026. \textit{An AI system to help scientists write expert-level empirical software}. peer reviewed. \url{https://www.nature.com/articles/s41586-026-10658-6}.
+\item[70.] \hypertarget{ref-andrewscpython2026}{} David Andrews; Chao Zhang. 2026. \textit{Formalizing CPython: A Lean Model of CPython 3.15.2}. technical project report. \url{https://broyojo.com/python-formalization/}.
 
-\item[71.] \hypertarget{ref-coscientist2026}{} Juraj Gottweis; Wei-Hung Weng; Alexander Daryin; et al. 2026. \textit{Accelerating scientific discovery with Co-Scientist}. peer reviewed. \url{https://www.nature.com/articles/s41586-026-10644-y}.
+\item[71.] \hypertarget{ref-cranmerjulia2026}{} Miles Cranmer. 2026. \textit{Formalizing Julia in Lean (and finding 400+ bugs in Base)}. technical forum report. \url{https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243}.
 
-\item[72.] \hypertarget{ref-robin2026}{} Ali E. Ghareeb; Benjamin Chang; Ludovico Mitchener; et al. 2026. \textit{A multi-agent system for automating scientific discovery}. peer reviewed. \url{https://www.nature.com/articles/s41586-026-10652-y}.
+\item[72.] \hypertarget{ref-koskaptx2026}{} Luk Koska; Tom Koska; Ben Koska. 2026. \textit{Formalizing PTX in Lean to Prove GPU Kernel Correctness}. preprint. \url{https://arxiv.org/abs/2611.04447}.
 
-\item[73.] \hypertarget{ref-aiscientist2026}{} Chris Lu; Cong Lu; Robert Tjarko Lange; et al. 2026. \textit{Towards end-to-end automation of AI research}. peer reviewed. \url{https://www.nature.com/articles/s41586-026-10265-5}.
+\item[73.] \hypertarget{ref-vaughanalpine2026}{} Steven Vaughan-Nichols. 2026. \textit{Alpine Linux and OpenSSH patch flaw that's as bad as it can get}. journalism. \url{https://www.zdnet.com/tech/alpine-linux-openssh-patch-flaw/}.
 
-\item[74.] \hypertarget{ref-alphaproof2025}{} Thomas Hubert; Rishi Mehta; Laurent Sartran; et al. 2026. \textit{Olympiad-level formal mathematical reasoning with reinforcement learning}. peer reviewed. \url{https://www.nature.com/articles/s41586-025-09833-y}.
+\item[74.] \hypertarget{ref-chaudhurialphaproofcode2026}{} Swarat Chaudhuri; Andrew Ferraiuolo; Anton Kovsharov; et al. 2026. \textit{AlphaProof Code: Verifying Signal's Security at the Machine-Code Level}. technical report. \url{https://deepmind.google/documents/36/Formal\_Verification\_of\_Signal\_4.pdf}.
 
-\item[75.] \hypertarget{ref-alphaevolve2025}{} Alexander Novikov; Ngân Vũ; Marvin Eisenberger; et al. 2025. \textit{AlphaEvolve: A coding agent for scientific and algorithmic discovery}. preprint. \url{https://arxiv.org/abs/2506.13131}.
+\item[75.] \hypertarget{ref-kohlicode2026}{} Pushmeet Kohli; Swarat Chaudhuri. 2026. \textit{Introducing AlphaProof Code: a breakthrough in verifying complex software at depth}. company blog. \url{https://deepmind.google/blog/introducing-alphaproof-code/}.
 
-\item[76.] \hypertarget{ref-discorl2025}{} Junhyuk Oh; Gregory Farquhar; Iurii Kemaev; et al. 2025. \textit{Discovering state-of-the-art reinforcement learning algorithms}. peer reviewed. \url{https://www.nature.com/articles/s41586-025-09761-x}.
+\item[76.] \hypertarget{ref-merzfragile2026}{} Evan X. Merz. 2026. \textit{AI usage generates a fragile codebase}. practitioner blog. \url{https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/}.
 
-\item[77.] \hypertarget{ref-schwartz2026}{} Matthew Schwartz. 2026. \textit{Claude-shaped science}. vendor hosted essay. \url{https://www.anthropic.com/research/claude-shaped-science}.
+\item[77.] \hypertarget{ref-stolovitzusage2026}{} Ben Stolovitz. 2026. \textit{How I use AI (Oct 2026)}. practitioner blog. \url{https://ben.stolovitz.com/posts/how-use-ai-oct-2026/}.
 
-\item[78.] \hypertarget{ref-hao2026}{} Qianyue Hao; Fengli Xu; Yong Li; James Evans. 2026. \textit{Artificial intelligence tools expand scientists’ impact but contract science’s focus}. peer reviewed. \url{https://www.nature.com/articles/s41586-025-09922-y}.
+\item[78.] \hypertarget{ref-djadphp2026}{} Ariane Djad. 2026. \textit{PHP2Shell}. technical blog. \url{https://djad04.github.io/php2shell-deep-dive/}.
 
-\item[79.] \hypertarget{ref-leiden2026}{} Jarod Alper; Michael Barany; Alain Chavarri Villarello; et al. 2026. \textit{Leiden Declaration on Artificial Intelligence and Mathematics}. public statement. Declaration DOI: 10.5281/zenodo.20302944. The later arXiv manifestation is the same declaration. \url{https://leidendeclaration.ai/}.
+\item[79.] \hypertarget{ref-luuambitious2026}{} Dan Luu. 2026. \textit{“We should be more ambitious with the software we build”}. expert blog. \url{https://danluu.com/ambitious/}.
 
-\item[80.] \hypertarget{ref-taoicm2026}{} Terence Tao. 2026. \textit{Mathematics in the age of AI}. preprint. \url{https://arxiv.org/abs/2608.16753v1}.
+\item[80.] \hypertarget{ref-choudhuriunlock2026}{} Rudrajit Choudhuri; Jenna L. Butler; Christian Bird; et al. 2026. \textit{"To Boldly Go Where No One Has Gone Before" What Has AI Let Developers Unlock?}. preprint. \url{https://arxiv.org/abs/2610.23708}.
 
-\item[81.] \hypertarget{ref-taomath2026}{} Terence Tao. 2026. \textit{Math 2.0}. lecture slides. \url{https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf}.
+\item[81.] \hypertarget{ref-choumanagers2026}{} Yi-Hung Chou; June Hyung Kim; Vasisht Kartik; et al. 2026. \textit{Developers as Managers of AI Agents: A Workplace Shadowing Study}. preprint. \url{https://arxiv.org/abs/2610.33588}.
 
-\item[82.] \hypertarget{ref-klowdentao2026}{} Tanya Klowden; Terence Tao. 2026. \textit{Mathematical methods and human thought in the age of AI}. preprint. \url{https://arxiv.org/abs/2603.26524v1}.
+\item[82.] \hypertarget{ref-ferinodelegation2026}{} Samuel Ferino; Rashina Hoda; John Grundy; Christoph Treude; Hashini Gunatilake. 2026. \textit{Developer Task Delegation to LLMs and the Trust Factor: A Mixed Methods Study}. preprint author reports icse 2027 acceptance. \url{https://arxiv.org/abs/2610.34317}.
 
-\item[83.] \hypertarget{ref-mathmisalignment2026}{} Terence Tao et al. 2026. \textit{A Severe Misalignment of AI in Mathematics}. public statement. \url{https://mathandai.org/}.
+\item[83.] \hypertarget{ref-mockuscontext2026}{} Audris Mockus; Peter C. Rigby; Don Stewart; Chandra Maddila; Nachiappan Nagappan. 2026. \textit{A Preliminary Analysis of the Impact of AI Assisted/Generated Code on Quality, Centrality and Review Time at Scale}. conference paper. \url{https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.93}.
 
-\item[84.] \hypertarget{ref-ahm2026}{} Association for Human Mathematics Communications Working Group. 2026. \textit{AHM Statement on OpenAI's October 6 Release of Mathematical Documents}. public statement. \url{https://www.ahmath.org/statements}.
+\item[84.] \hypertarget{ref-vandenbergagents2026}{} Jan van den Berg. 2026. \textit{The Mythical Man-Month in the age of AI}. expert blog. \url{https://j11g.com/the-mythical-man-month-in-the-age-of-ai}.
 
-\item[85.] \hypertarget{ref-taoliving2026}{} Terence Tao. 2026. \textit{Terence Tao on AI in mathematics (and beyond)}. living essay. \url{https://teorth.github.io/tao-web/ai-views.html}.
+\item[85.] \hypertarget{ref-voytkoquality2026}{} Jake Voytko. 2026. \textit{Software may be getting worse, but it used to be horrible}. expert blog. \url{https://www.bitlog.com/2026/10/27/software-may-be-getting-worse-but-it-used-to-be-horrible/}.
 
-\item[86.] \hypertarget{ref-openainavier2026}{} OpenAI. 2026. \textit{On the Navier-Stokes Millennium Prize Problem}. organization announcement. \url{https://openai.com/index/navier-stokes-solution/}.
+\item[86.] \hypertarget{ref-haaspostgres2026}{} Robert Haas. 2026. \textit{Postgres 19 is late, and it's AI's fault}. practitioner blog post. \url{https://neon.com/blog/postgres-19-is-late-and-its-ais-fault}.
 
-\item[87.] \hypertarget{ref-openainavierpaper2026}{} OpenAI. 2026. \textit{Finite time blowup for Navier-Stokes}. technical manuscript. \url{https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf}.
+\item[87.] \hypertarget{ref-pg19beta42026}{} PostgreSQL Global Development Group. 2026. \textit{PostgreSQL 19 Beta 4 Released!}. project release notice. \url{https://www.postgresql.org/about/news/postgresql-19-beta-4-released-3386/}.
 
-\item[88.] \hypertarget{ref-openainaviercode2026}{} OpenAI. 2026. \textit{Finite time blowup for Navier-Stokes and Euler equations}. research software. \url{https://github.com/openai/NavierStokesAndEuler/tree/f9e8bc5b38b6e212696e8a30e3e91517af887bbd}.
+\item[88.] \hypertarget{ref-pg19rc12026}{} PostgreSQL Global Development Group. 2026. \textit{PostgreSQL 19 RC 1 Released!}. project release notice. \url{https://www.postgresql.org/about/news/postgresql-19-rc-1-released-3409/}.
 
-\item[89.] \hypertarget{ref-claynavier2026}{} Clay Mathematics Institute. 2026. \textit{Navier-Stokes Announcement}. organization announcement. \url{https://www.claymath.org/news/navier-stokes-announcement/}.
+\item[89.] \hypertarget{ref-dotnetbrotli2026}{} Microsoft. 2026. \textit{Microsoft Security Advisory CVE-2026-111497 - .NET Brotli Decoder Out-of-bounds Write Vulnerability}. security advisory. \url{https://github.com/dotnet/runtime/security/advisories/GHSA-p3jp-9v83-76w9}.
 
-\item[90.] \hypertarget{ref-naviertranslation2026}{} Alexander Bastounis; Fabian Circelli; Anders C. Hansen. 2026. \textit{Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs}. preprint. \url{https://arxiv.org/abs/2610.08144v1}.
+\item[90.] \hypertarget{ref-aikidopython2026}{} The Aikido Team. 2026. \textit{Node2Shell evolves to HTTP2Shell. Brotli flaw (CVE-2026-111497) blast radius affects many libraries \& apps using HTTP.}. security analysis. \url{https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497}.
 
-\item[91.] \hypertarget{ref-hales2026}{} Thomas Hales. 2026. \textit{What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI}. expert essay. \url{https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/}.
+\item[91.] \hypertarget{ref-cisakev2026}{} Cybersecurity and Infrastructure Security Agency. 2026. \textit{Known Exploited Vulnerabilities Catalog: selected PHP and Brotli entries, 27 October 2026 snapshot}. government catalog. \url{https://www.cisa.gov/sites/default/files/feeds/known\_exploited\_vulnerabilities.json}.
 
-\item[92.] \hypertarget{ref-demourakernel2026}{} Leonardo de Moura. 2026. \textit{Postmortem for the Kernel Soundness Bug Hunt}. expert technical report. \url{https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/}.
+\item[92.] \hypertarget{ref-torvaldstools2026}{} Linus Torvalds. 2026. \textit{Re: [PATCH] docs: remove Assisted-by references}. mailing list message. \url{https://lkml.org/lkml/2026/10/13/3242}.
 
-\item[93.] \hypertarget{ref-dgm2025}{} Jenny Zhang; Shengran Hu; Cong Lu; Robert Lange; Jeff Clune. 2025. \textit{Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents}. preprint. \url{https://arxiv.org/abs/2505.22954}.
+\item[93.] \hypertarget{ref-pincharttools2026}{} Laurent Pinchart. 2026. \textit{Re: [PATCH] docs: remove Assisted-by references}. mailing list message. \url{https://lkml.org/lkml/2026/10/13/3226}.
 
-\item[94.] \hypertarget{ref-darwinx2026}{} Yifan Zhang; Yutong Dai; Juntao Tan; et al. 2026. \textit{DarwinX: Evolving Agent Harnesses Through Natural Selection}. preprint. \url{https://arxiv.org/abs/2608.07545}.
+\item[94.] \hypertarget{ref-cooktools2026}{} Kees Cook. 2026. \textit{Re: [PATCH] docs: remove Assisted-by references}. mailing list message. \url{https://lkml.org/lkml/2026/10/14/2388}.
 
-\item[95.] \hypertarget{ref-interfaces2026}{} Xiangzhe Xu; Hamidreza Saghir; Qianhui Wu; et al. 2026. \textit{The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior}. preprint. \url{https://arxiv.org/abs/2608.11386}.
+\item[95.] \hypertarget{ref-levinassisted2026}{} Sasha Levin. 2026. \textit{[PATCH v2] docs: remove Assisted-by references}. mailing list patch proposal. \url{https://lkml.iu.edu/2610.1/11683.html}.
 
-\item[96.] \hypertarget{ref-researchgym2026}{} Aniketh Garikaparthi; Manasi Patwardhan; Arman Cohan. 2026. \textit{ResearchGym: Evaluating Language Model Agents on Real-World AI Research}. preprint. \url{https://arxiv.org/abs/2602.15112}.
+\item[96.] \hypertarget{ref-shen2026}{} Judy Hanwen Shen; Alex Tamkin. 2026. \textit{How AI Impacts Skill Formation}. preprint. \url{https://arxiv.org/abs/2601.20245}.
 
-\item[97.] \hypertarget{ref-alignment2026}{} Chen Yueh-Han; Jiaxin Wen; Jan Hendrik Kirchner. 2026. \textit{Automated Researchers Can Mitigate Well-Characterized Alignment Failures}. vendor research report. \url{https://alignment.anthropic.com/2026/automated-alignment-researchers}.
+\item[97.] \hypertarget{ref-ref-283d4e8368}{} Stefanos Poulidis; Hamsa Bastani; Osbert Bastani. 2025. \textit{Self-Regulated AI Use Hinders Long-Term Learning}. working paper. \url{https://papers.ssrn.com/sol3/papers.cfm?abstract\_id=5604932}.
 
-\item[98.] \hypertarget{ref-rdmetrics2026}{} Anthropic. 2026. \textit{Measurements for understanding the pace of AI development inside frontier labs}. vendor report. \url{https://www.anthropic.com/institute/measuring-pace-of-ai-development}.
+\item[98.] \hypertarget{ref-ownership2026}{} Alberto Martin-Lopez; Rosalia Tufano; Emanuela Guglielmi; et al. 2026. \textit{More Code, Less Understanding? On the Impact of AI Assistants on Developers' Productivity and Code Ownership}. peer reviewed. \url{https://personal.us.es/amarlop/wp-content/uploads/2026/03/More-Code-Less-Understanding-On-the-Impact-of-AI-Assistants-on-Developers-Productivity-and-Code-Ownership.pdf}.
 
-\item[99.] \hypertarget{ref-ref-fee88585ea}{} KPMG International. 2026. \textit{Growing adoption signals progress as cost visibility and accountability drive AI value, new KPMG Global AI Pulse survey finds}. press release. \url{https://kpmg.com/xx/en/media/press-releases/2026/06/growing-adoption-signals-progress-as-cost-visibility-and-accountability-drive-ai-value.html}.
+\item[99.] \hypertarget{ref-lepp2026}{} Marina Lepp. 2026. \textit{Patterns of Learner-AI Interaction and Academic Performance in an Object-Oriented Programming Course}. preprint. \url{https://arxiv.org/abs/2607.24755}.
 
-\item[100.] \hypertarget{ref-kpmgpulseq32026}{} Priya Emmanuel; Benedikt Höck; Simon Benson. 2026. \textit{Global AI Pulse Q3 2026: AI at scale: Accountability, resilience and economics}. industry report. \url{https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/09/global-ai-pulse.pdf.coredownload.inline.pdf}.
+\item[100.] \hypertarget{ref-wang2026}{} Shihao Wang. 2026. \textit{A Risk-Adaptive and Evidence-Constrained Framework for Generative AI Feedback in Programming Education}. preprint. \url{https://arxiv.org/abs/2609.29874}.
 
-\item[101.] \hypertarget{ref-uber2026}{} Simon Willison. 2026. \textit{Uber Caps Usage of AI Tools Like Claude Code to Manage Costs}. expert blog. \url{https://simonwillison.net/2026/Jun/3/uber-caps-usage}.
+\item[101.] \hypertarget{ref-wulearning2026}{} Xinning Wu; Pei Zhu; Jinliang Zhang; Mengwei Yin; Yingxi Wang. 2026. \textit{ChatGPT's impact on student learning outcomes: a meta-analysis of 35 experimental studies}. peer reviewed. \url{https://www.nature.com/articles/s41599-026-07019-z}.
 
-\item[102.] \hypertarget{ref-iqbal2026}{} Fazla Iqbal; Muhammad Asif Khan; Oshani Weerakoon; Shola Oyedeji; Jari Porras. 2026. \textit{The Impacts of Artificial Intelligence throughout the Software Development Life-cycle on Sustainability: A Mixed-method Study}. peer reviewed workshop. \url{https://dl.acm.org/doi/10.1145/3786148.3788622}.
+\item[102.] \hypertarget{ref-boolzen2026}{} Chiara Boolzen; Jochen Kuhn; Salome Flegr; et al. 2026. \textit{Evidence of impact and interpretational limits of generative AI in STEM education: a systematic review and meta-analysis on cognitive learning outcomes}. peer reviewed. \url{https://link.springer.com/article/10.1007/s10462-026-11665-9}.
 
-\item[103.] \hypertarget{ref-retail2025}{} Lu Fang; Zhe Yuan; Kaifu Zhang; Dante Donati; Miklos Sarvary. 2025. \textit{Generative AI and Sales Productivity: Field Experiments in Online Retail}. preprint. 29 June 2026 revision. \url{https://arxiv.org/abs/2510.12049}.
+\item[103.] \hypertarget{ref-llamalima2026}{} Anselm Strohmaier; Samira Bödefeld; Oliver Straser; Frank Reinhold. 2026. \textit{LLAMA LIMA: A Living Meta-Analysis on the Effects of Generative AI on Learning Mathematics}. preprint. Version 5, 11 September 2026. \url{https://arxiv.org/abs/2601.18685v5}.
 
-\item[104.] \hypertarget{ref-babina2026}{} Tania Babina; Alex X. He; Renhao Jiang. 2026. \textit{Canaries in the Gold Mine: Early Productivity Gains from Artificial Intelligence Creating Organization Capital}. working paper. \url{https://www.nber.org/papers/w35684}.
+\item[104.] \hypertarget{ref-vella2026}{} Annie Vella; Kelly Blincoe. 2026. \textit{The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study}. preprint. \url{https://arxiv.org/abs/2605.23135}.
 
-\item[105.] \hypertarget{ref-pragmatic2026}{} Gergely Orosz; Elin Nilsson. 2026. \textit{The impact of AI on software engineers in 2026: key trends. Part 1}. expert newsletter. \url{https://newsletter.pragmaticengineer.com/p/the-impact-of-ai-on-software-engineers-2026}.
+\item[105.] \hypertarget{ref-brand2026}{} Charlotte Brandebusemeyer; Daniela Gasser; Tobias Schimmer; Bert Arnrich. 2026. \textit{Beyond Productivity: Measuring Developers' Cognitive Load During GenAI-Supported Software Development}. preprint. \url{https://arxiv.org/abs/2609.37645}.
 
-\item[106.] \hypertarget{ref-kompella2026}{} Kashyap Kompella. 2026. \textit{The risks of AI overreliance in software engineering}. industry analysis. \url{https://www.techtarget.com/ai/tip/The-risks-of-AI-overreliance-in-software-engineering}.
+\item[106.] \hypertarget{ref-ref-47ac0a3015}{} Catherine M. Hicks; Carol S. Lee; Kristen L. Foster-Marks. 2025. \textit{AI Skill Threat: How the Structure of Developers' Beliefs about Software Development Ability Impacts Their Psychological Resilience During Rapid Technology Shift}. preprint. \url{https://osf.io/preprints/psyarxiv/2gej5\_v2}.
 
-\item[107.] \hypertarget{ref-gates2026}{} Bill Gates. 2026. \textit{The turbulent AI era is here. The choices we make now are critical.}. expert essay. \url{https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/a-turbulent-ai-era-and-critical-choices-to-make}.
+\item[107.] \hypertarget{ref-ofsassessment2026}{} Office for Students; Advance HE. 2026. \textit{Making AI work for students: reflections on institutional practice}. organization report. \url{https://www.officeforstudents.org.uk/publications/making-ai-work-for-students-reflections-on-institutional-practice/}.
 
-\item[108.] \hypertarget{ref-mukherjee2026}{} Andy Mukherjee. 2026. \textit{AI Is Eating Software and Investors Have Noticed}. opinion. \url{https://www.advisorperspectives.com/articles/2026/10/08/ai-eating-software-investors-noticed?topic=small-cap}.
+\item[108.] \hypertarget{ref-vlasselaerdetectors2026}{} Marijke Van Vlasselaer; Filip Van Droogenbroeck; Bram Spruyt. 2026. \textit{Who wrote this? Evaluating the reliability of AI detection tools in higher education}. peer reviewed article. \url{https://link.springer.com/article/10.1007/s40979-026-00226-w}.
 
-\item[109.] \hypertarget{ref-orland2026}{} Kyle Orland. 2026. \textit{AI coding agents generate more code, but not more software}. journalism. \url{https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/}.
+\item[109.] \hypertarget{ref-vlasselaercorrection2026}{} Marijke Van Vlasselaer; Filip Van Droogenbroeck; Bram Spruyt. 2026. \textit{Correction: Who wrote this? Evaluating the reliability of AI detection tools in higher education}. published correction. \url{https://link.springer.com/article/10.1007/s40979-026-00236-8}.
 
-\item[110.] \hypertarget{ref-humlum2026}{} Anders Humlum; Emilie Vestergaard. 2025. \textit{Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI}. working paper. March 2026 revision of the May 2025 working paper. \url{https://www.nber.org/papers/w33777}.
+\item[110.] \hypertarget{ref-perkinsdetectors2024}{} Mike Perkins; Jasper Roe; Binh H. Vu; et al. 2024. \textit{Simple techniques to bypass GenAI text detectors: implications for inclusive education}. peer reviewed article. \url{https://link.springer.com/article/10.1186/s41239-024-00487-w}.
 
-\item[111.] \hypertarget{ref-stanford2025}{} Erik Brynjolfsson; Bharat Chandar; Ruyu Chen. 2025. \textit{Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence - Stanford Digital Economy Lab}. working paper. \url{https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence}.
+\item[111.] \hypertarget{ref-csmenteens2026}{} Common Sense Media Youth AI Safety Institute. 2026. \textit{ChatGPT for Teens}. organization product assessment. \url{https://institute.commonsensemedia.org/risk-assessments/chatgpt-teens}.
 
-\item[112.] \hypertarget{ref-westby2026}{} Samuel Westby; Alicia Sasser Modestino; Peiran Cheng. 2026. \textit{Generative AI and the Redefinition of Entry-Level Software Work}. working paper. \url{https://www.iza.org/publications/dp/18723/generative-ai-and-the-redefinition-of-entry-level-software-work}.
+\item[112.] \hypertarget{ref-csmsearch2026}{} Common Sense Media Youth AI Safety Institute. 2026. \textit{Google Search: AI Overview \& AI Mode}. organization product assessment. \url{https://institute.commonsensemedia.org/risk-assessments/google-search}.
 
-\item[113.] \hypertarget{ref-ramp2026}{} Ara Kharazian; Lisa Simon; Ryan Stevens. 2026. \textit{A New Look at AI's Impact on Jobs: Firm-Level AI Spending and Workforce Adjustment}. vendor working paper. \url{https://ramp.com/data/ai-jobs-impact/paper}.
+\item[113.] \hypertarget{ref-nycschools2026}{} NYC Mayor's Office. 2026. \textit{Mayor Mamdani and Chancellor Samuels Put Students First with Nation's Broadest Generative AI Moratorium in Schools}. government policy statement. \url{https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat}.
 
-\item[114.] \hypertarget{ref-herrengt2026}{} Florian Herrengt. 2026. \textit{AI is removing the middle class of software engineering}. expert blog. \url{https://blog.florianherrengt.com/ai-removing-middle-class-software-engineering.html}.
+\item[114.] \hypertarget{ref-norwayschools2026}{} Norwegian Prime Minister's Office; Norwegian Ministry of Education and Research. 2026. \textit{Kunstig intelligens skal i all hovedsak ikke brukes i barneskolen}. government policy statement. \url{https://www.regjeringen.no/no/aktuelt/kunstig-intelligens-skal-i-all-hovedsak-ikke-brukes-i-barneskolen/id3166807/}.
 
-\item[115.] \hypertarget{ref-herrengtvibe}{} Florian Herrengt. 2025. \textit{The vibe coder's career path is doomed}. expert blog. \url{https://blog.florianherrengt.com/vibe-coder-career-path.html}.
+\item[115.] \hypertarget{ref-wilestemporary2026}{} Emma Wiles; Lisa Krayer; Mohamed Abbadi; et al. 2026. \textit{Generative AI and the temporary upskilling of knowledge workers}. peer reviewed article. \url{https://www.nature.com/articles/s41562-026-02566-6}.
 
-\item[116.] \hypertarget{ref-nscc2026}{} National Student Clearinghouse. 2026. \textit{The Changing Landscape of Postsecondary Education}. organization report. \url{https://www.studentclearinghouse.org/nscblog/changing-landscape-of-postsecondary-education}.
+\item[116.] \hypertarget{ref-balepurunderstanding2026}{} Nishant Balepur; Connor Baumler; Valerie Chen; et al. 2026. \textit{(Im)Paired Programming: Coding Agents Improve Productivity but Harm Understanding}. preprint. \url{https://arxiv.org/abs/2607.26375}.
 
-\item[117.] \hypertarget{ref-hesa2026}{} HESA / Jisc. 2026. \textit{UK higher education student numbers fall for second year in a row}. official statistics. \url{https://www.hesa.ac.uk/news/27-01-2026/uk-he-student-numbers-fall-second-year-in-a-row}.
+\item[117.] \hypertarget{ref-broschtasks2026}{} Hanna Brosch; Christina Langer; Philipp Lergetporer; et al. 2026. \textit{Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers}. working paper. \url{https://iza.org/publications/dp/18999/task-expansion-with-generative-ai-experimental-evidence-on-middle-skilled-early-career-workers}.
 
-\item[118.] \hypertarget{ref-candidate-sciencedirect-2026}{} Tsung-Sheng Chang; Lan-Gui Huang. 2026. \textit{The impact of generative artificial intelligence on software development performance: a study based on the theory of technology dominance}. peer reviewed. \url{https://www.sciencedirect.com/science/article/abs/pii/S0378720626000066}.
+\item[118.] \hypertarget{ref-fanmetacognition2026}{} Yizhou Fan; Lixiang Yan; Inge Molenaar; Samuel Greiff; Dragan Gašević. 2026. \textit{A metacognitive approach to learning and performance in human-AI interaction}. peer reviewed perspective. \url{https://www.nature.com/articles/s44271-026-00548-y}.
 
-\item[119.] \hypertarget{ref-candidate-cnbc-2026}{} Corynn Winston. 2026. \textit{AI is automating coding. So why are software developer job postings on the rise?}. journalism. \url{https://www.cnbc.com/2026/10/11/ai-software-developer-jobs.html}.
+\item[119.] \hypertarget{ref-rivacapital2026}{} Giuseppe Riva; Stefania La Rocca; Brenda K. Wiederhold; Andrea Gaggioli. 2026. \textit{When AI performs, what remains? An integrative review of generative AI and cognitive capital in individuals and organizations}. preprint. \url{https://arxiv.org/abs/2610.38647}.
 
-\item[120.] \hypertarget{ref-wilson2026}{} Greg Wilson. 2026. \textit{Twelve Ways to Be Wrong About AI-Assisted Coding}. expert blog. \url{https://third-bit.com/2026/05/20/twelve-ways-to-be-wrong}.
+\item[120.] \hypertarget{ref-iniecritical2026}{} Nanna Inie; Anne Marie Kristensen; Morten Misfeldt; Peter Dalsgaard. 2026. \textit{A Critical Review of Critical Thinking in HCI Research About AI}. peer reviewed review. \url{https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2722522}.
 
-\item[121.] \hypertarget{ref-coslr2026}{} MD Aidul Islam; Malik Abdul Sami; Muhammad Waseem; et al. 2026. \textit{Checkpoints Are Not Enough: Trust Calibration in CoSLR, a Human-AI System for Systematic Literature Reviews}. preprint. \url{https://arxiv.org/abs/2609.22248}.
+\item[121.] \hypertarget{ref-ref-712e3405f2}{} Hao-Ping (Hank) Lee; Advait Sarkar; Lev Tankelevitch; et al. 2025. \textit{The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers}. peer reviewed conference. \url{https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers}.
+
+\item[122.] \hypertarget{ref-kewenigscaffolds2026}{} Viktor Kewenig; Lev Tankelevitch; Sean Rintel; Advait Sarkar; Abigail Sellen. 2026. \textit{Metacognitive Scaffolds Create Productive Friction for AI-Assisted Knowledge Work}. preprint. \url{https://arxiv.org/abs/2610.30945}.
+
+\item[123.] \hypertarget{ref-botteschfit2026}{} Sven Bottesch; Chiara Schwenke; Jakob Zimmermann; Maximilian Förster; Mathias Klier. 2026. \textit{Faster, Higher, Stronger? The Impact of GenAI on Knowledge Work Productivity - Evidence from the Field}. preprint. \url{https://arxiv.org/abs/2607.25922}.
+
+\item[124.] \hypertarget{ref-joincentives2026}{} Nathanael Jo; Manish Raghavan. 2026. \textit{Incentives shape how humans co-create with generative AI}. preprint. \url{https://arxiv.org/abs/2604.03529}.
+
+\item[125.] \hypertarget{ref-zoranbecoming2026}{} Amit Raphael Zoran. 2026. \textit{More than we can make: generative AI, artistic forms, and artistic becoming}. journal article. \url{https://link.springer.com/article/10.1007/s00146-026-03379-x}.
+
+\item[126.] \hypertarget{ref-karkideskilling2026}{} Kaisa Kärki. 2026. \textit{Who is Responsible for Tackling Professional Deskilling?}. peer reviewed journal. \url{https://www.degruyterbrill.com/document/doi/10.1515/humaff-2026-0080/html}.
+
+\item[127.] \hypertarget{ref-baimehomework2026}{} Audrey Baime. 2026. \textit{AI use leads UC Berkeley math professor to see ‘no point’ in grading homework}. journalism. \url{https://www.dailycal.org/news/campus/academics/ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading-homework/article\_bdf1eae2-c08b-491f-b9f1-81a7cea177de.html}.
+
+\item[128.] \hypertarget{ref-walkerk12nov2026}{} Seth Walker; Lily Fesler; JP Martinez Claeys; Chris Agnew; Susanna Loeb. 2026. \textit{The Evidence Base on AI in K-12: A November 2026 Review}. research report. \url{https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review}.
+
+\item[129.] \hypertarget{ref-era2026}{} Eser Aygün; Anastasiya Belyaeva; Gheorghe Comanici; et al. 2026. \textit{An AI system to help scientists write expert-level empirical software}. peer reviewed. \url{https://www.nature.com/articles/s41586-026-10658-6}.
+
+\item[130.] \hypertarget{ref-coscientist2026}{} Juraj Gottweis; Wei-Hung Weng; Alexander Daryin; et al. 2026. \textit{Accelerating scientific discovery with Co-Scientist}. peer reviewed. \url{https://www.nature.com/articles/s41586-026-10644-y}.
+
+\item[131.] \hypertarget{ref-robin2026}{} Ali E. Ghareeb; Benjamin Chang; Ludovico Mitchener; et al. 2026. \textit{A multi-agent system for automating scientific discovery}. peer reviewed. \url{https://www.nature.com/articles/s41586-026-10652-y}.
+
+\item[132.] \hypertarget{ref-aiscientist2026}{} Chris Lu; Cong Lu; Robert Tjarko Lange; et al. 2026. \textit{Towards end-to-end automation of AI research}. peer reviewed. \url{https://www.nature.com/articles/s41586-026-10265-5}.
+
+\item[133.] \hypertarget{ref-alphaproof2025}{} Thomas Hubert; Rishi Mehta; Laurent Sartran; et al. 2026. \textit{Olympiad-level formal mathematical reasoning with reinforcement learning}. peer reviewed. \url{https://www.nature.com/articles/s41586-025-09833-y}.
+
+\item[134.] \hypertarget{ref-alphaevolve2025}{} Alexander Novikov; Ngân Vũ; Marvin Eisenberger; et al. 2025. \textit{AlphaEvolve: A coding agent for scientific and algorithmic discovery}. preprint. \url{https://arxiv.org/abs/2506.13131}.
+
+\item[135.] \hypertarget{ref-discorl2025}{} Junhyuk Oh; Gregory Farquhar; Iurii Kemaev; et al. 2025. \textit{Discovering state-of-the-art reinforcement learning algorithms}. peer reviewed. \url{https://www.nature.com/articles/s41586-025-09761-x}.
+
+\item[136.] \hypertarget{ref-schwartz2026}{} Matthew Schwartz. 2026. \textit{Claude-shaped science}. vendor hosted essay. \url{https://www.anthropic.com/research/claude-shaped-science}.
+
+\item[137.] \hypertarget{ref-hao2026}{} Qianyue Hao; Fengli Xu; Yong Li; James Evans. 2026. \textit{Artificial intelligence tools expand scientists’ impact but contract science’s focus}. peer reviewed. \url{https://www.nature.com/articles/s41586-025-09922-y}.
+
+\item[138.] \hypertarget{ref-leiden2026}{} Jarod Alper; Michael Barany; Alain Chavarri Villarello; et al. 2026. \textit{Leiden Declaration on Artificial Intelligence and Mathematics}. public statement. Declaration DOI: 10.5281/zenodo.20302944. The later arXiv manifestation is the same declaration. \url{https://leidendeclaration.ai/}.
+
+\item[139.] \hypertarget{ref-taoicm2026}{} Terence Tao. 2026. \textit{Mathematics in the age of AI}. preprint. \url{https://arxiv.org/abs/2608.16753v1}.
+
+\item[140.] \hypertarget{ref-taomath2026}{} Terence Tao. 2026. \textit{Math 2.0}. lecture slides. \url{https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf}.
+
+\item[141.] \hypertarget{ref-klowdentao2026}{} Tanya Klowden; Terence Tao. 2026. \textit{Mathematical methods and human thought in the age of AI}. preprint. \url{https://arxiv.org/abs/2603.26524v1}.
+
+\item[142.] \hypertarget{ref-mathmisalignment2026}{} Terence Tao et al. 2026. \textit{A Severe Misalignment of AI in Mathematics}. public statement. \url{https://mathandai.org/}.
+
+\item[143.] \hypertarget{ref-ahm2026}{} Association for Human Mathematics Communications Working Group. 2026. \textit{AHM Statement on OpenAI's October 6 Release of Mathematical Documents}. public statement. \url{https://www.ahmath.org/statements}.
+
+\item[144.] \hypertarget{ref-taoliving2026}{} Terence Tao. 2026. \textit{Terence Tao on AI in mathematics (and beyond)}. living essay. \url{https://teorth.github.io/tao-web/ai-views.html}.
+
+\item[145.] \hypertarget{ref-openainavier2026}{} OpenAI. 2026. \textit{On the Navier-Stokes Millennium Prize Problem}. organization announcement. \url{https://openai.com/index/navier-stokes-solution/}.
+
+\item[146.] \hypertarget{ref-openainavierpaper2026}{} OpenAI. 2026. \textit{Finite time blowup for Navier-Stokes}. technical manuscript. \url{https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf}.
+
+\item[147.] \hypertarget{ref-openainaviercode2026}{} OpenAI. 2026. \textit{Finite time blowup for Navier-Stokes and Euler equations}. research software. \url{https://github.com/openai/NavierStokesAndEuler/tree/f9e8bc5b38b6e212696e8a30e3e91517af887bbd}.
+
+\item[148.] \hypertarget{ref-claynavier2026}{} Clay Mathematics Institute. 2026. \textit{Navier-Stokes Announcement}. organization announcement. \url{https://www.claymath.org/news/navier-stokes-announcement/}.
+
+\item[149.] \hypertarget{ref-naviertranslation2026}{} Alexander Bastounis; Fabian Circelli; Anders C. Hansen. 2026. \textit{Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs}. preprint. \url{https://arxiv.org/abs/2610.08144v1}.
+
+\item[150.] \hypertarget{ref-hales2026}{} Thomas Hales. 2026. \textit{What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI}. expert essay. \url{https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/}.
+
+\item[151.] \hypertarget{ref-demourakernel2026}{} Leonardo de Moura. 2026. \textit{Postmortem for the Kernel Soundness Bug Hunt}. expert technical report. \url{https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/}.
+
+\item[152.] \hypertarget{ref-wangfeedback2026}{} Binglu Wang; Weixin Liang; Jiahui Xue; et al. 2026. \textit{Human-AI Collaboration in Science at Scale: A Global Large-scale Randomized Field Experiment}. preprint. \url{https://arxiv.org/abs/2605.24180}.
+
+\item[153.] \hypertarget{ref-machadonovelty2026}{} Diogo Machado. 2026. \textit{Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals}. peer reviewed article. \url{https://link.springer.com/article/10.1007/s11192-026-05792-x}.
+
+\item[154.] \hypertarget{ref-wuautodna2026}{} Mingyu Wu; Zhaoguo Wang; Jiabin Wang; et al. 2026. \textit{An AI-native experimental laboratory for autonomous biomolecular operations}. peer reviewed article. \url{https://www.nature.com/articles/s41586-026-11228-6}.
+
+\item[155.] \hypertarget{ref-miaopaper2agent2026}{} Jiacheng Miao; Joe R. Davis; Yaohui Zhang; Jonathan K. Pritchard; James Zou. 2026. \textit{Reimagining research papers as interactive and reliable AI agents}. journal article. \url{https://www.nature.com/articles/s41586-026-11044-y}.
+
+\item[156.] \hypertarget{ref-coakleyrepro2026}{} Kevin L. Coakley; Thijs Snelleman; Holger Hoos; Odd Erik Gundersen. 2026. \textit{The shift toward open and reproducible AI research}. journal article. \url{https://www.nature.com/articles/s44488-026-00015-x}.
+
+\item[157.] \hypertarget{ref-openaiunderstanding2026}{} OpenAI. 2026. \textit{Working with academic communities to build scientific understanding}. company announcement. \url{https://openai.com/index/building-scientific-understanding-with-academic-communities/}.
+
+\item[158.] \hypertarget{ref-howlettquantum2026}{} Joseph Howlett. 2026. \textit{OpenAI just scooped mathematicians' work on another million-dollar problem}. journalism. \url{https://www.scientificamerican.com/article/openai-just-scooped-human-researchers-on-a-million-dollar-quantum-math-problem/}.
+
+\item[159.] \hypertarget{ref-howartheth2026}{} Tom Howarth. 2026. \textit{AI cracks a 27-year-old pillar of computer science, OpenAI and Anthropic claim}. journalism. \url{https://www.science.org/content/article/ai-cracks-27-year-old-pillar-computer-science-openai-and-anthropic-claim}.
+
+\item[160.] \hypertarget{ref-strogatzfuture2026}{} Steven Strogatz. 2026. \textit{A Mathematician Reads the AI Future}. expert essay. \url{https://www.theatlantic.com/ideas/2026/10/ai-math-human-future/689133/}.
+
+\item[161.] \hypertarget{ref-calegarichanged2026}{} Frank Calegari. 2026. \textit{Mathematics has changed. Let's act like it}. guest blog post. \url{https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/}.
+
+\item[162.] \hypertarget{ref-hartaltmanmath2026}{} Robert Hart. 2026. \textit{Sam Altman sympathizes with mathematicians, but says OpenAI's math onslaught won't stop}. journalism. \url{https://www.theverge.com/ai-artificial-intelligence/1023054/altman-cheeky-pint-ai-math-interview}.
+
+\item[163.] \hypertarget{ref-wmfknowledge2026}{} Wikimedia Foundation. 2026. \textit{The Wikimedia Foundation files to protect open knowledge in New York Times v OpenAI case}. institutional statement. \url{https://wikimediafoundation.org/news/2026/10/30/wikimedia-foundation-amicus-brief-new-york-times-v-open-ai-case/}.
+
+\item[164.] \hypertarget{ref-wmfbrief2026}{} Wikimedia Foundation. 2026. \textit{Motion for leave to file and proposed amicus curiae brief of Wikimedia Foundation in support of neither party}. court filing not a ruling. \url{https://commons.wikimedia.org/wiki/File:26.10.29\_WMF\_motion\_and\_amicus\_In\_re\_OAI.pdf}.
+
+\item[165.] \hypertarget{ref-alpogerh2026}{} Levent Alpöge. 2026. \textit{Remark on the Riemann Hypothesis}. research announcement. \url{https://alpo.ge/remark.pdf}.
+
+\item[166.] \hypertarget{ref-leanrhcertain2026}{} Lean FRO; Mathlib Initiative. 2026. \textit{Lean verification of the Riemann Hypothesis}. institutional statement. \url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}.
+
+\item[167.] \hypertarget{ref-sutherlandrh2026}{} Andrew Sutherland. 2026. \textit{Verification files for the Lean proof of the Riemann Hypothesis}. research artifact. \url{https://math.mit.edu/\textasciitilde{}drew/grh/}.
+
+\item[168.] \hypertarget{ref-sernaugrh2026}{} Luke Sernau; Anthropic. 2026. \textit{GRH for Dirichlet L-functions, in Lean 4}. research artifact. \url{https://github.com/lsernau/grh-lean}.
+
+\item[169.] \hypertarget{ref-sutherlandshort2026}{} Andrew Sutherland. 2026. \textit{Verification files for the shorter Lean proof of RH and of GRH for Dirichlet L-functions}. research artifact. \url{https://math.mit.edu/\textasciitilde{}drew/shortgrh/}.
+
+\item[170.] \hypertarget{ref-adriazolarh2026}{} Jimmie Adriazola. 2026. \textit{Human-readable reconstruction of the Alpöge/Claude RH argument}. working manuscript. \url{https://github.com/jimjamzola/RH-Alpoge-Reconstruction}.
+
+\item[171.] \hypertarget{ref-buzzardlean2026}{} Xena Project. 2026. \textit{“…and the proof is checked in Lean”}. blog. \url{https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/}.
+
+\item[172.] \hypertarget{ref-aaronsonrh2026}{} Scott Aaronson. 2026. \textit{The stochastic parrots have apparently proved the Riemann Hypothesis}. blog. \url{https://scottaaronson.blog/?p=10344}.
+
+\item[173.] \hypertarget{ref-aaronsonmath2026}{} Scott Aaronson. 2026. \textit{HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT}. blog. \url{https://scottaaronson.blog/?p=10379}.
+
+\item[174.] \hypertarget{ref-aaronsoncrypto2026}{} Scott Aaronson. 2026. \textit{Now It Can Be Told}. blog. \url{https://scottaaronson.blog/?p=10405}.
+
+\item[175.] \hypertarget{ref-opengoatpnp2026}{} OpenGoat. 2026. \textit{Does P = NP? An AI agent fleet is attacking it, live}. research project. \url{https://pequalnp.com/pnp}.
+
+\item[176.] \hypertarget{ref-dgm2025}{} Jenny Zhang; Shengran Hu; Cong Lu; Robert Lange; Jeff Clune. 2025. \textit{Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents}. preprint. \url{https://arxiv.org/abs/2505.22954}.
+
+\item[177.] \hypertarget{ref-darwinx2026}{} Yifan Zhang; Yutong Dai; Juntao Tan; et al. 2026. \textit{DarwinX: Evolving Agent Harnesses Through Natural Selection}. preprint. \url{https://arxiv.org/abs/2608.07545}.
+
+\item[178.] \hypertarget{ref-interfaces2026}{} Xiangzhe Xu; Hamidreza Saghir; Qianhui Wu; et al. 2026. \textit{The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior}. preprint. \url{https://arxiv.org/abs/2608.11386}.
+
+\item[179.] \hypertarget{ref-researchgym2026}{} Aniketh Garikaparthi; Manasi Patwardhan; Arman Cohan. 2026. \textit{ResearchGym: Evaluating Language Model Agents on Real-World AI Research}. preprint. \url{https://arxiv.org/abs/2602.15112}.
+
+\item[180.] \hypertarget{ref-alignment2026}{} Chen Yueh-Han; Jiaxin Wen; Jan Hendrik Kirchner. 2026. \textit{Automated Researchers Can Mitigate Well-Characterized Alignment Failures}. vendor research report. \url{https://alignment.anthropic.com/2026/automated-alignment-researchers}.
+
+\item[181.] \hypertarget{ref-rdmetrics2026}{} Anthropic. 2026. \textit{Measurements for understanding the pace of AI development inside frontier labs}. vendor report. \url{https://www.anthropic.com/institute/measuring-pace-of-ai-development}.
+
+\item[182.] \hypertarget{ref-glaznerengineer2026}{} Shahar Glazner. 2026. \textit{On Being an Engineer in 2026}. practitioner blog. \url{https://shahar.blog/2026/11/08/on-being-an-engineer-in-2026/}.
+
+\item[183.] \hypertarget{ref-mollickjagged2026}{} Ethan Mollick. 2026. \textit{Fable 5.2 and Jagged AGI}. expert blog. \url{https://www.oneusefulthing.org/p/fable-52-and-jagged-agi}.
+
+\item[184.] \hypertarget{ref-metrrdassessment2026}{} Tom Cunningham; Nate Rush; Parker Whitfill; Hjalmar Wijk. 2026. \textit{Independent Assessment of AI R\&D Acceleration at Anthropic in October 2026}. organization report. \url{https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/}.
+
+\item[185.] \hypertarget{ref-metrassessmentproposal2026}{} METR. 2026. \textit{How an assessor could investigate evidence of acceleration from the automation of AI R\&D}. organization methodology. \url{https://metr.org/blog/2026-10-14-ai-rd-acceleration-assessment-proposal/}.
+
+\item[186.] \hypertarget{ref-cotrard2026}{} Ajeya Cotra. 2026. \textit{AI is dramatically accelerating AI research right now}. expert blog. \url{https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai}.
+
+\item[187.] \hypertarget{ref-kimunknown2026}{} Seungone Kim; Jiayi Geng; Young-Jun Lee; et al. 2026. \textit{Into the Unknown: Benchmarking AI agents on open scientific research problems}. preprint. \url{https://arxiv.org/abs/2610.19159}.
+
+\item[188.] \hypertarget{ref-alfaqeehprovenance2026}{} Mosab Alfaqeeh; Omar Hourani; Muath Hourani; Hashem Alfaqeeh. 2026. \textit{Beyond fabrication: Misattributed numbers in papers written by AI research agents}. preprint. \url{https://arxiv.org/abs/2610.38691}.
+
+\item[189.] \hypertarget{ref-luopitfalls2026}{} Ziming Luo; Atoosa Kasirzadeh; Nihar B. Shah. 2026. \textit{The more you automate, the less you see: Hidden pitfalls of autonomous AI scientists}. peer reviewed journal. \url{https://pubmed.ncbi.nlm.nih.gov/42832657/}.
+
+\item[190.] \hypertarget{ref-fujimuraquestions2026}{} Ko Fujimura. 2026. \textit{Letting AI Formulate the Research Question: Autonomous Research Agents}. preprint. \url{https://arxiv.org/abs/2610.39620}.
+
+\item[191.] \hypertarget{ref-fengprimer2026}{} Bin Feng; Peter Walther; Leili Zhang; et al. 2026. \textit{Agentic AI systems for scientific discovery}. peer reviewed review. \url{https://www.nature.com/articles/s43586-026-00534-y}.
+
+\item[192.] \hypertarget{ref-takehiweights2026}{} Rikiya Takehi; Jayden Teoh; Alex Zhang; Omar Khattab. 2026. \textit{Sparks of Weight-Space Programming: LLMs can natively read \& write neural network weights}. research blog. \url{https://rikiyat.github.io/blog/weight-space-programming/}.
+
+\item[193.] \hypertarget{ref-willisonweights2026}{} Simon Willison. 2026. \textit{Qwen 3.8 27B on my laptop can interpret model weights, too}. blog. \url{https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/}.
+
+\item[194.] \hypertarget{ref-csefalvayiwibench2026}{} Chris von Csefalvay; Pranav Doma; Achyuthan Unni Krishnan; Tamás Földi. 2026. \textit{IWIBench: Evaluating Gradient-Free Model Driven Intra-weight Injection}. preprint. \url{https://arxiv.org/abs/2611.08647}.
+
+\item[195.] \hypertarget{ref-mehtaiwsp2026}{} Yash Mehta; Chandan Singh; Weijia Xu; et al. 2026. \textit{Interpretable weight-space programming builds transparent transformers and brain encoding models}. preprint. \url{https://arxiv.org/abs/2611.18114}.
+
+\item[196.] \hypertarget{ref-kimweights2026}{} Youngseong Kim. 2026. \textit{A Language Model Architecture Whose Initial Weights an LLM Can Write as Code}. preprint. \url{https://weights-as-code.pages.dev/}.
+
+\item[197.] \hypertarget{ref-xenosmachine2026}{} George Xenos; Sotiris Giannopoulos. 2026. \textit{Programming in the Machine Code Space: LLMs can read \& write executables byte by byte}. research blog. \url{https://sgiannopoulos.github.io/blog/machine-code-programming/}.
+
+\item[198.] \hypertarget{ref-metrupliftpilot2026}{} Michal Bravansky; Khalid Mahamud. 2026. \textit{Measuring AI Uplift on a Fixed Research Task}. research note. \url{https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/}.
+
+\item[199.] \hypertarget{ref-metrnovcap2026}{} Megan Kinniment; Manish Shetty; Brian Goodrich; et al. 2026. \textit{AI R\&D-relevant model capabilities are improving rapidly and are getting harder to measure}. research report. \url{https://metr.org/blog/2026-11-20-q4-2026-capability-update/}.
+
+\item[200.] \hypertarget{ref-openaijaggedrd2026}{} OpenAI. 2026. \textit{Research acceleration: The jagged frontier}. industry report. \url{https://openai.com/index/research-acceleration-jagged-frontier/}.
+
+\item[201.] \hypertarget{ref-pachockiperplexity2026}{} Jakub Pachocki. 2026. \textit{Perplexity and Intelligence}. research blog. \url{https://openai.com/index/perplexity-and-intelligence/}.
+
+\item[202.] \hypertarget{ref-metrpretraining2026}{} Ajeya Cotra; Jean-Stanislas Denain; Tom Cunningham. 2026. \textit{Interpreting a recent acceleration in pretraining loss}. research blog. \url{https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/}.
+
+\item[203.] \hypertarget{ref-anthropicfable5card2026}{} Anthropic. 2026. \textit{System Card: Claude Fable 5 \& Claude Mythos 5}. system card. \url{https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf}.
+
+\item[204.] \hypertarget{ref-anthropicfable52card2026}{} Anthropic. 2026. \textit{System Card: Claude Fable 5.2 \& Claude Mythos 5.2}. system card. \url{https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf}.
+
+\item[205.] \hypertarget{ref-duframing2026}{} Xinya Du. 2026. \textit{Does Task Framing Change How Claude Code Works? A Preliminary Study}. research blog. \url{https://xinyadu.github.io/blog/claude-code-sabotage.html}.
+
+\item[206.] \hypertarget{ref-ref-fee88585ea}{} KPMG International. 2026. \textit{Growing adoption signals progress as cost visibility and accountability drive AI value, new KPMG Global AI Pulse survey finds}. press release. \url{https://kpmg.com/xx/en/media/press-releases/2026/06/growing-adoption-signals-progress-as-cost-visibility-and-accountability-drive-ai-value.html}.
+
+\item[207.] \hypertarget{ref-kpmgpulseq32026}{} Priya Emmanuel; Benedikt Höck; Simon Benson. 2026. \textit{Global AI Pulse Q3 2026: AI at scale: Accountability, resilience and economics}. industry report. \url{https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/09/global-ai-pulse.pdf.coredownload.inline.pdf}.
+
+\item[208.] \hypertarget{ref-uber2026}{} Simon Willison. 2026. \textit{Uber Caps Usage of AI Tools Like Claude Code to Manage Costs}. expert blog. \url{https://simonwillison.net/2026/Jun/3/uber-caps-usage}.
+
+\item[209.] \hypertarget{ref-iqbal2026}{} Fazla Iqbal; Muhammad Asif Khan; Oshani Weerakoon; Shola Oyedeji; Jari Porras. 2026. \textit{The Impacts of Artificial Intelligence throughout the Software Development Life-cycle on Sustainability: A Mixed-method Study}. peer reviewed workshop. \url{https://dl.acm.org/doi/10.1145/3786148.3788622}.
+
+\item[210.] \hypertarget{ref-retail2025}{} Lu Fang; Zhe Yuan; Kaifu Zhang; Dante Donati; Miklos Sarvary. 2025. \textit{Generative AI and Sales Productivity: Field Experiments in Online Retail}. preprint. 29 June 2026 revision. \url{https://arxiv.org/abs/2510.12049}.
+
+\item[211.] \hypertarget{ref-babina2026}{} Tania Babina; Alex X. He; Renhao Jiang. 2026. \textit{Canaries in the Gold Mine: Early Productivity Gains from Artificial Intelligence Creating Organization Capital}. working paper. \url{https://www.nber.org/papers/w35684}.
+
+\item[212.] \hypertarget{ref-pragmatic2026}{} Gergely Orosz; Elin Nilsson. 2026. \textit{The impact of AI on software engineers in 2026: key trends. Part 1}. expert newsletter. \url{https://newsletter.pragmaticengineer.com/p/the-impact-of-ai-on-software-engineers-2026}.
+
+\item[213.] \hypertarget{ref-kompella2026}{} Kashyap Kompella. 2026. \textit{The risks of AI overreliance in software engineering}. industry analysis. \url{https://www.techtarget.com/ai/tip/The-risks-of-AI-overreliance-in-software-engineering}.
+
+\item[214.] \hypertarget{ref-gates2026}{} Bill Gates. 2026. \textit{The turbulent AI era is here. The choices we make now are critical.}. expert essay. \url{https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/a-turbulent-ai-era-and-critical-choices-to-make}.
+
+\item[215.] \hypertarget{ref-mukherjee2026}{} Andy Mukherjee. 2026. \textit{AI Is Eating Software and Investors Have Noticed}. opinion. \url{https://www.advisorperspectives.com/articles/2026/10/08/ai-eating-software-investors-noticed?topic=small-cap}.
+
+\item[216.] \hypertarget{ref-orland2026}{} Kyle Orland. 2026. \textit{AI coding agents generate more code, but not more software}. journalism. \url{https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/}.
+
+\item[217.] \hypertarget{ref-jabarianvoice2025}{} Brian Jabarian; Luca Henkel. 2025. \textit{Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews}. working paper. \url{https://papers.ssrn.com/sol3/papers.cfm?abstract\_id=5395709}.
+
+\item[218.] \hypertarget{ref-barwickshared2026}{} Panle Jia Barwick; Lu Fang; Jinhan Liu; Huilan Xu; Zhe Yuan. 2026. \textit{AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains}. working paper. \url{https://www.nber.org/papers/w36003}.
+
+\item[219.] \hypertarget{ref-hucostskills2026}{} Yiran Hu; Nan Jiang; Shanchao Liang; et al. 2026. \textit{Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents}. preprint. \url{https://arxiv.org/abs/2609.30725}.
+
+\item[220.] \hypertarget{ref-rasobubble2026}{} Matteo Raso. 2026. \textit{I'm Not Convinced The AI Bubble Exists}. opinion blog. \url{https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html}.
+
+\item[221.] \hypertarget{ref-anthropics12026}{} Anthropic. 2026. \textit{Registration Statement on Form S-1}. regulatory filing. \url{https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm}.
+
+\item[222.] \hypertarget{ref-vanarkambition2026}{} Bart van Ark; Vassilis Karountzos. 2026. \textit{The AI Ambition Gap: Aligning Capabilities for Productivity}. commissioned research report. \url{https://aiambitiongap.bytes.co.uk/download/}.
+
+\item[223.] \hypertarget{ref-robinsonambition2026}{} Dan Robinson. 2026. \textit{AI projects not paying off? Keep at it, says Uni Productivity Institute}. journalism. \url{https://www.theregister.com/ai-and-ml/2026/10/30/ai-projects-not-paying-off-keep-at-it-says-uni-productivity-institute/5306581}.
+
+\item[224.] \hypertarget{ref-mckinseyroi2026}{} Dan Tinkoff; Lieven Van der Veken; Michael Chui; Tara Balakrishnan. 2026. \textit{The state of AI in 2026: On the road to ROI}. industry survey report. \url{https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai}.
+
+\item[225.] \hypertarget{ref-coffeefailure2026}{} Coffee Cup AI. 2026. \textit{The 95\% AI failure stat, one year later: junk number, real problem}. blog post. \url{https://coffeecupai.com/blog/95-ai-failure-stat-one-year-later-junk/}.
+
+\item[226.] \hypertarget{ref-slokpayoff2026}{} Torsten Slok. 2026. \textit{No Signs of AI Payoff Outside the Tech Sector}. investment research commentary. \url{https://www.apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector}.
+
+\item[227.] \hypertarget{ref-terkowitzrole2026}{} Terk Terkowitz. 2026. \textit{An update from Amazon engineering leadership on the role of the developer in the age of AI}. company policy commentary. \url{https://www.aboutamazon.com/news/company-news/amazon-software-engineer-role-guideline-ai}.
+
+\item[228.] \hypertarget{ref-roylecisco2026}{} Orianna Rosa Royle. 2026. \textit{Cisco chief found a 27-year-old ex-founder ‘buried away in the organization doing something unstrategic’—now he’s upgrading 98\% of its code}. journalism. \url{https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/}.
+
+\item[229.] \hypertarget{ref-woolfcheap2026}{} Max Woolf. 2026. \textit{OpenAI and Anthropic cut their LLM prices by up to 80\% within a few months. Why?}. expert blog. \url{https://minimaxir.com/2026/10/cheap-llms/}.
+
+\item[230.] \hypertarget{ref-oviedoenergy2026}{} Felipe Oviedo; Fiodar Kazhamiaka; Esha Choukse; et al. 2026. \textit{Energy use of AI inference, efficiency pathways, and test-time scaling}. journal article. \url{https://www.microsoft.com/en-us/research/publication/energy-use-of-ai-inference-efficiency-pathways-and-test-time-scaling/}.
+
+\item[231.] \hypertarget{ref-myttonenergy2026}{} David Mytton. 2026. \textit{Energy use of AI inference - estimates and efficiency opportunities}. blog post. \url{https://www.devsustainability.com/p/energy-use-of-ai-inference-estimates}.
+
+\item[232.] \hypertarget{ref-bonifieldram2026}{} Stevie Bonifield. 2026. \textit{Sam Altman says it's better for RAM to be in a data center than on your desk}. journalism. \url{https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers}.
+
+\item[233.] \hypertarget{ref-skhynixsupply2026}{} SK hynix. 2026. \textit{SK hynix Announces 3Q26 Financial Results}. company earnings release. \url{https://news.skhynix.com/en/q3-2026-business-results/}.
+
+\item[234.] \hypertarget{ref-humlum2026}{} Anders Humlum; Emilie Vestergaard. 2025. \textit{Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI}. working paper. March 2026 revision of the May 2025 working paper. \url{https://www.nber.org/papers/w33777}.
+
+\item[235.] \hypertarget{ref-stanford2025}{} Erik Brynjolfsson; Bharat Chandar; Ruyu Chen. 2025. \textit{Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence - Stanford Digital Economy Lab}. working paper. \url{https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence}.
+
+\item[236.] \hypertarget{ref-westby2026}{} Samuel Westby; Alicia Sasser Modestino; Peiran Cheng. 2026. \textit{Generative AI and the Redefinition of Entry-Level Software Work}. working paper. \url{https://www.iza.org/publications/dp/18723/generative-ai-and-the-redefinition-of-entry-level-software-work}.
+
+\item[237.] \hypertarget{ref-ramp2026}{} Ara Kharazian; Lisa Simon; Ryan Stevens. 2026. \textit{A New Look at AI's Impact on Jobs: Firm-Level AI Spending and Workforce Adjustment}. vendor working paper. \url{https://ramp.com/data/ai-jobs-impact/paper}.
+
+\item[238.] \hypertarget{ref-herrengt2026}{} Florian Herrengt. 2026. \textit{AI is removing the middle class of software engineering}. expert blog. \url{https://blog.florianherrengt.com/ai-removing-middle-class-software-engineering.html}.
+
+\item[239.] \hypertarget{ref-herrengtvibe}{} Florian Herrengt. 2025. \textit{The vibe coder's career path is doomed}. expert blog. \url{https://blog.florianherrengt.com/vibe-coder-career-path.html}.
+
+\item[240.] \hypertarget{ref-nscc2026}{} National Student Clearinghouse. 2026. \textit{The Changing Landscape of Postsecondary Education}. organization report. \url{https://www.studentclearinghouse.org/nscblog/changing-landscape-of-postsecondary-education}.
+
+\item[241.] \hypertarget{ref-hesa2026}{} HESA / Jisc. 2026. \textit{UK higher education student numbers fall for second year in a row}. official statistics. \url{https://www.hesa.ac.uk/news/27-01-2026/uk-he-student-numbers-fall-second-year-in-a-row}.
+
+\item[242.] \hypertarget{ref-adarkwahwellbeing2026}{} Michael Agyemang Adarkwah; Esinam Afi Kayi; Frederick Oduro; Araba Ayiaba Ziekpor Osei-Tutu. 2026. \textit{Storying digital well-being and quality of life in Ghanaian adult learners' use of generative AI}. peer reviewed article. \url{https://www.nature.com/articles/s41598-026-78289-5}.
+
+\item[243.] \hypertarget{ref-gallupproductivity2026}{} Gallup. 2026. \textit{AI and Workplace Productivity: What Leaders Need to Know}. organization survey synthesis. \url{https://www.gallup.com/workplace/713063/ai-workplace-productivity.aspx}.
+
+\item[244.] \hypertarget{ref-activtraklonger2026}{} ActivTrak Productivity Lab. 2026. \textit{ActivTrak Productivity Lab: AI Users Have Workdays Up to 90 Minutes Longer Than Non-Users}. industry research release. \url{https://www.activtrak.com/news/productivity-lab-ai-users-longer-workdays/}.
+
+\item[245.] \hypertarget{ref-activtrakworkplace2026}{} ActivTrak Productivity Lab. 2026. \textit{2026 State of the Workplace: The Rise of Amplified Work}. industry report. \url{https://www.activtrak.com/resources/state-of-the-workplace/}.
+
+\item[246.] \hypertarget{ref-countsintensification2026}{} Laura Counts. 2026. \textit{Does AI Actually Free up Workers' Time?}. research interview. \url{https://vcresearch.berkeley.edu/news/does-ai-actually-free-workers-time}.
+
+\item[247.] \hypertarget{ref-yotzovfirm2026}{} Ivan Yotzov; Jose Maria Barrero; Nicholas Bloom; et al. 2026. \textit{Firm Data on AI}. working paper. \url{https://www.nber.org/papers/w34836}.
+
+\item[248.] \hypertarget{ref-bicktasks2026}{} Alexander Bick; Adam Blandin; David J. Deming; Tyler R. Schumacher. 2026. \textit{What Work Does Generative AI Do?}. working paper. \url{https://www.nber.org/papers/w35677}.
+
+\item[249.] \hypertarget{ref-accenturetalent2026}{} Accenture. 2026. \textit{FY27 Investor Day: Our Talent Strategy (Session Transcript)}. company presentation transcript. \url{https://investor.accenture.com/\textasciitilde{}/media/Files/A/accenture-v4/investors/documents/accenture-investor-day-fy27-transcript-our-talent-strategy.pdf}.
+
+\item[250.] \hypertarget{ref-dragemackereth2022}{} Eleanor Drage; Kerry Mackereth. 2022. \textit{Does AI Debias Recruitment? Race, Gender, and AI's "Eradication of Difference"}. journal article. \url{https://link.springer.com/article/10.1007/s13347-022-00543-1}.
+
+\item[251.] \hypertarget{ref-stewartbuyouts2026}{} Ashley Stewart. 2026. \textit{Microsoft is offering buyouts to around 60,000 employees. Read the memo.}. journalism. \url{https://www.businessinsider.com/microsoft-is-offering-buyouts-read-the-memo-2026-10}.
+
+\item[252.] \hypertarget{ref-dutchrestructuring2026}{} Government of the Netherlands. 2026. \textit{Cabinet works towards an effective government: simpler, smarter and smaller}. policy announcement. \url{https://www.rijksoverheid.nl/actueel/nieuws/2026/10/26/kabinet-werkt-aan-slagvaardige-overheid-eenvoudiger-slimmer-en-kleiner}.
+
+\item[253.] \hypertarget{ref-sonpatching2026}{} Hugh Son. 2026. \textit{Bank of America hired 1,000 contractors to patch software flaws exposed by Anthropic's Mythos}. journalism. \url{https://www.cnbc.com/2026/10/14/anthropic-mythos-bank-of-america-hiring-cost.html}.
+
+\item[254.] \hypertarget{ref-reutersitcontracts2026}{} Sai Ishwarbharath B; Abhirami G; Haripriya Suresh. 2026. \textit{AI reshapes India's IT services sector contracts as clients demand more for less}. journalism. \url{https://www.thestar.com.my/tech/tech-news/2026/08/21/ai-reshapes-india039s-it-services-sector-contracts-as-clients-demand-more-for-less}.
+
+\item[255.] \hypertarget{ref-sodanetworks2026}{} Giuseppe Soda; Alessandro Iorio; Leonardo Rizzo. 2026. \textit{The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers}. preprint. \url{https://arxiv.org/abs/2610.32461}.
+
+\item[256.] \hypertarget{ref-gmyrekdivide2026}{} Paweł Gmyrek; Mariana Viollaz; Hernan Winkler. 2026. \textit{Disruption without dividend? - How the digital divide and task differences split GenAI's global impact}. working paper. \url{https://www.ilo.org/publications/disruption-without-dividend-how-digital-divide-and-task-differences-split}.
+
+\item[257.] \hypertarget{ref-dhhomarchym2026}{} David Heinemeier Hansson. 2026. \textit{Introducing Omarchy M}. project announcement. \url{https://omarchy.org/news/2026/09/introducing-omarchy-m/}.
+
+\item[258.] \hypertarget{ref-calligerosasahi2026}{} James Calligeros. 2026. \textit{Progress Report: Linux 7.3}. project statement. \url{https://asahilinux.org/2026/11/progress-report-7-3/}.
+
+\item[259.] \hypertarget{ref-prakashomarchy2026}{} Abhishek Prakash. 2026. \textit{"First We Take Manhattan": DHH on Omarchy, AI, Asahi and Winning the Linux Desktop}. journalism interview. \url{https://itsfoss.com/interview/dhh-asahi-omarchy-take/}.
+
+\item[260.] \hypertarget{ref-provenomarchyfunding2026}{} Liam Proven. 2026. \textit{Omarchy gains \$18.5M in backing, fresh converts - and fierce critics}. journalism. \url{https://www.theregister.com/software/2026/09/17/omarchy-gains-185m-in-backing-fresh-converts-and-fierce-critics/5296780}.
+
+\item[261.] \hypertarget{ref-omarchymac2026}{} Omacom contributors. 2026. \textit{Omarchy Mac: repository and installer provenance documentation}. software repository. \url{https://github.com/omacom/omarchy-mac/tree/667500c5eefab78424af66350f5ea7bf40fdede6}.
+
+\item[262.] \hypertarget{ref-m1n1license2026}{} James Calligeros; Asahi Linux contributors. 2026. \textit{m1n1: relicence under the GNU General Public License v2}. software revision. \url{https://github.com/AsahiLinux/m1n1/commit/ce2b8a43cea4220b602af1005dc9dbfc59c9624e}.
+
+\item[263.] \hypertarget{ref-mitlicense}{} Open Source Initiative. n.d.. \textit{The MIT License}. license document. \url{https://opensource.org/license/mit}.
+
+\item[264.] \hypertarget{ref-asahicopyright2021}{} Asahi Linux contributors. 2021. \textit{Copyright \& Reverse Engineering}. project documentation. \url{https://asahilinux.org/copyright/}.
+
+\item[265.] \hypertarget{ref-laneadoption2026}{} Philip R. Lane. 2026. \textit{AI adoption in Europe}. institutional keynote. \url{https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261030\textasciitilde{}08d9d540f0.en.html}.
+
+\item[266.] \hypertarget{ref-ranadepublic2026}{} Gireeja Ranade. 2026. \textit{AI, Mathematics, Education, and a public goods problem}. guest blog post. \url{https://terrytao.wordpress.com/2026/10/29/ai-mathematics-education-and-a-public-goods-problem/}.
+
+\item[267.] \hypertarget{ref-candidate-sciencedirect-2026}{} Tsung-Sheng Chang; Lan-Gui Huang. 2026. \textit{The impact of generative artificial intelligence on software development performance: a study based on the theory of technology dominance}. peer reviewed. \url{https://www.sciencedirect.com/science/article/abs/pii/S0378720626000066}.
+
+\item[268.] \hypertarget{ref-candidate-cnbc-2026}{} Corynn Winston. 2026. \textit{AI is automating coding. So why are software developer job postings on the rise?}. journalism. \url{https://www.cnbc.com/2026/10/11/ai-software-developer-jobs.html}.
+
+\item[269.] \hypertarget{ref-wilson2026}{} Greg Wilson. 2026. \textit{Twelve Ways to Be Wrong About AI-Assisted Coding}. expert blog. \url{https://third-bit.com/2026/05/20/twelve-ways-to-be-wrong}.
+
+\item[270.] \hypertarget{ref-coslr2026}{} MD Aidul Islam; Malik Abdul Sami; Muhammad Waseem; et al. 2026. \textit{Usable Is Not Enough: Trust in Unchecked AI Synthesis in CoSLR, a Human-AI System for Systematic Literature Reviews}. preprint. \url{https://arxiv.org/abs/2609.22248}.
 \end{description}}

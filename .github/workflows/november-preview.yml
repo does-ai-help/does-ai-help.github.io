@@ -1,7 +1,5 @@
 name: Publish November preview alongside October
 on:
-  push:
-    branches: [codex/november-2026-preparation]
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,7 +10,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   preview:
-    if: github.ref == 'refs/heads/codex/november-2026-preparation'
+    # Retired after monthly promotion; only publish.yml owns the default site.
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     environment:
       name: github-pages

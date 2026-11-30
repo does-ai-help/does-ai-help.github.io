@@ -6,7 +6,8 @@
     "observed_title": "Finite time blowup for Navier-Stokes",
     "evidence_url": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
     "reviewer": "GPT 6.1 (AI-assisted editorial verification)",
-    "checked_on": "2026-10-13", "expires_on": "2026-11-13",
+    "checked_on": "2026-10-13",
+    "expires_on": "2026-11-13",
     "reason": "Primary PDF first-page title and OpenAI attribution confirmed through web PDF retrieval and Poppler extraction. Pypdf splits the heading into NA VIER due to typographic spacing, preventing the exact opening-page title match; PDF title metadata is empty. Retrieved SHA-256 0e779481c4da40bd28d1e642e1d8ca57447d129610df28dfa5a11e9af8ae228f. This confirms artifact identity, not the correctness of the 166-page proof."
   },
   {
@@ -16,7 +17,8 @@
     "observed_title": "The Changing Landscape of Postsecondary Education",
     "evidence_url": "https://www.studentclearinghouse.org/nscblog/changing-landscape-of-postsecondary-education/",
     "reviewer": "GPT 6.1 (AI-assisted editorial verification)",
-    "checked_on": "2026-10-13", "expires_on": "2026-11-13",
+    "checked_on": "2026-10-13",
+    "expires_on": "2026-11-13",
     "reason": "Official National Student Clearinghouse page inspected through web retrieval: exact heading, organization identity and 10 February 2026 date. Direct script requests repeatedly timed out. This confirms bibliographic identity, not a causal link between enrollment changes and AI."
   },
   {
@@ -26,7 +28,8 @@
     "observed_title": "AHM Statement on OpenAI's October 6 Release of Mathematical Documents",
     "evidence_url": "https://www.ahmath.org/statements",
     "reviewer": "GPT 6.1 (AI-assisted editorial verification)",
-    "checked_on": "2026-10-13", "expires_on": "2026-11-13",
+    "checked_on": "2026-10-13",
+    "expires_on": "2026-11-13",
     "reason": "Official organization page inspected through web retrieval. The exact statement heading and working-group attribution occur below the generic page title Statements — AHM; the automated parser inspects H1/title metadata, not the lower-level statement heading. The dated 7 October guest repost on Tao's blog confirms identity. This confirms the statement, not its allegations or representativeness."
   },
   {
@@ -36,7 +39,8 @@
     "observed_title": "AI Is Eating Software and Investors Have Noticed",
     "evidence_url": "https://www.advisorperspectives.com/articles/2026/10/08/ai-eating-software-investors-noticed?topic=small-cap",
     "reviewer": "GPT 6.1 (AI-assisted editorial verification)",
-    "checked_on": "2026-10-13", "expires_on": "2026-11-13",
+    "checked_on": "2026-10-13",
+    "expires_on": "2026-11-13",
     "reason": "Publisher page inspected through web retrieval: exact title, Andy Mukherjee of Bloomberg News byline, and 8 October 2026 date. Direct script retrieval returns 403. Public article text only was appraised; subscriber functionality was not accessed. This is identity confirmation, not validation of market forecasts."
   },
   {
@@ -46,7 +50,8 @@
     "observed_title": "The turbulent AI era is here. The choices we make now are critical.",
     "evidence_url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/a-turbulent-ai-era-and-critical-choices-to-make",
     "reviewer": "GPT 6.1 (AI-assisted editorial verification)",
-    "checked_on": "2026-10-13", "expires_on": "2026-11-13",
+    "checked_on": "2026-10-13",
+    "expires_on": "2026-11-13",
     "reason": "Author's primary page inspected through web retrieval: exact main essay title, Bill Gates author block, and 26 August 2026 date. The page embeds other older articles; those dates were not assigned to this essay. Direct script retrieval returns 403. Identity does not establish the accuracy of predictions."
   },
   {
@@ -56,7 +61,8 @@
     "observed_title": "On the Navier-Stokes Millennium Prize Problem",
     "evidence_url": "https://openai.com/index/navier-stokes-solution/",
     "reviewer": "GPT 6.1 (AI-assisted editorial verification)",
-    "checked_on": "2026-10-13", "expires_on": "2026-11-13",
+    "checked_on": "2026-10-13",
+    "expires_on": "2026-11-13",
     "reason": "Official OpenAI page inspected through web retrieval: exact title, organization byline, 8 September 2026 date and links to the written paper and Lean repository. Script retrieval returns 403. Confirms the developer announcement's identity, not mathematical correctness or institutional acceptance."
   },
   {
@@ -121,7 +127,8 @@
     "observed_title": "Measuring developer productivity? A response to McKinsey",
     "evidence_url": "https://newsletter.kentbeck.com/p/measuring-developer-productivity",
     "reviewer": "GPT 6.1 (AI-assisted editorial verification)",
-    "checked_on": "2026-10-12", "expires_on": "2026-11-12",
+    "checked_on": "2026-10-12",
+    "expires_on": "2026-11-12",
     "reason": "Primary author page inspected through web retrieval on 13 October Warsaw time. Original Substack URL redirects to Kent Beck's newsletter. Exact title, Kent Beck and Gergely Orosz bylines, and 29 August 2023 date confirmed. CI retrieval returns 403; identity only, not independent validation of the essay's arguments."
   },
   {
@@ -131,7 +138,60 @@
     "observed_title": "Why we no longer evaluate SWE-bench Verified",
     "evidence_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
     "reviewer": "GPT 6.1 (AI-assisted editorial verification)",
-    "checked_on": "2026-10-12", "expires_on": "2026-11-12",
+    "checked_on": "2026-10-12",
+    "expires_on": "2026-11-12",
     "reason": "Exact title on primary publisher page inspected through web retrieval on 13 October Warsaw time. GitHub runner receives 403. Confirms publication identity, not independent verification of benchmark-contamination or evaluation claims."
+  },
+  {
+    "release_month": "2026-11",
+    "decision": "retain-unverified-access-blocked",
+    "approved_on": "2026-11-13",
+    "expires_on": "2026-11-30",
+    "approved_by": "Witold Bołt, human coauthor",
+    "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+    "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
+    "id": "baimehomework2026",
+    "expected_title": "AI use leads UC Berkeley math professor to see ‘no point’ in grading homework",
+    "url": "https://www.dailycal.org/news/campus/academics/ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading-homework/article_bdf1eae2-c08b-491f-b9f1-81a7cea177de.html",
+    "source_fingerprint": "6fcd5c709f50f55275ac5f55de25e9b6980627cab28a29408774efa98990dcdf"
+  },
+  {
+    "release_month": "2026-11",
+    "decision": "retain-unverified-access-blocked",
+    "approved_on": "2026-11-13",
+    "expires_on": "2026-11-30",
+    "approved_by": "Witold Bołt, human coauthor",
+    "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+    "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
+    "id": "torvaldstools2026",
+    "expected_title": "Re: [PATCH] docs: remove Assisted-by references",
+    "url": "https://lkml.org/lkml/2026/10/13/3242",
+    "source_fingerprint": "5b264420b4f71e51ec7dfba37e930a119f6b7095bfb760ef029437701090e4a5"
+  },
+  {
+    "release_month": "2026-11",
+    "decision": "retain-unverified-access-blocked",
+    "approved_on": "2026-11-13",
+    "expires_on": "2026-11-30",
+    "approved_by": "Witold Bołt, human coauthor",
+    "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+    "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
+    "id": "pincharttools2026",
+    "expected_title": "Re: [PATCH] docs: remove Assisted-by references",
+    "url": "https://lkml.org/lkml/2026/10/13/3226",
+    "source_fingerprint": "d53510328a4d26cd72ba28ecea6bed3f521f61c01fa0405e96ff496f0ae66b84"
+  },
+  {
+    "release_month": "2026-11",
+    "decision": "retain-unverified-access-blocked",
+    "approved_on": "2026-11-13",
+    "expires_on": "2026-11-30",
+    "approved_by": "Witold Bołt, human coauthor",
+    "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+    "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
+    "id": "cooktools2026",
+    "expected_title": "Re: [PATCH] docs: remove Assisted-by references",
+    "url": "https://lkml.org/lkml/2026/10/14/2388",
+    "source_fingerprint": "9517ec6215f9f0c7715e1cf58f42cd8ca5fd8dd170b3e7cb54b1ef03b04d4f98"
   }
 ]

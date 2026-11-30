@@ -1,0 +1,15 @@
+header nav { flex-wrap: wrap; }
+.update-summary { padding-top: 38px; }
+.update-summary h1 { font-size: 36px; line-height: 1.2; }
+.update-summary h2 { margin: 36px 0 16px; }
+.update-summary table { font-size: 14px; line-height: 1.55; }
+.summary-download, .community-note, .release-notes-link { font-family: Arial, Helvetica, sans-serif; font-size: 14px; }
+.summary-download { margin-top: 32px; }
+.release-notes-contents { border-bottom: 1px solid #d9dfdd; padding-bottom: 20px; margin-bottom: 30px; font-family: Arial, Helvetica, sans-serif; font-size: 15px; }
+.release-notes-contents h2 { font-size: 18px; margin: 0 0 12px; }
+.release-notes-contents ul { columns: 2; column-gap: 30px; padding-left: 20px; }
+.release-notes-contents li { break-inside: avoid; margin-bottom: 8px; }
+@media (max-width: 720px) {
+  .update-summary h1 { font-size: 28px; }
+  .release-notes-contents ul { columns: 1; }
+}

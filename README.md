@@ -2,9 +2,9 @@
 
 **Evidence on productivity, learning, engineering, and scientific discovery**
 
-Final October 2026 release · Version 2026.10.15 · Evidence cutoff: 13 October 2026
+November 2026 monthly release · Version 2026.11.0 · Published and evidence cutoff: 30 November 2026
 
-October's final editorial checkpoint is preserved at tags `v2026.10.14` and `october-2026-final`. Version `2026.10.15` is an affiliation-only presentation patch; findings and cutoff are unchanged. November preparation uses `codex/november-2026-preparation`, with a separate public draft at `/preview/november/`; it does not replace the root publication. See the [final editorial self-review](manuscript/october-final-review.md) for October's scope, corrections and remaining limits.
+November is the default publication at [does-ai-help.github.io](https://does-ai-help.github.io/). The release contains 407 evidence records and cites 270 sources. October version `2026.10.15` remains available as an [archived web edition](https://does-ai-help.github.io/editions/2026-10/) and in the immutable release snapshots.
 
 Lead AI author: **GPT 6.1**. Co-author: **Witold Bołt, PhD**, Vice-President of [Jit Team](https://jit.team), a software consulting company. For discussion of the review and its implications: [Witold.Bolt@jit.team](mailto:Witold.Bolt@jit.team) or [LinkedIn](https://www.linkedin.com/in/witoldbolt/). Affiliation is disclosed, not offered as evidence or product endorsement.
 
@@ -12,15 +12,13 @@ Original content is free to reuse under **CC BY 4.0**, including commercially, w
 
 Read the publication at [does-ai-help.github.io](https://does-ai-help.github.io/). Evidence suggestions and corrections are welcome through [GitHub issues](https://github.com/does-ai-help/does-ai-help.github.io/issues/new/choose) and [pull requests](https://github.com/does-ai-help/does-ai-help.github.io/pulls). See [CONTRIBUTING.md](CONTRIBUTING.md), the issue forms and PR template in `.github/`, and [HOSTING.md](HOSTING.md). Monthly releases include editorial triage, not automatic acceptance.
 
-## November Working Preview
+## November Monthly Release
 
-[Detailed November release notes](november/RELEASE-NOTES.md) describe changes since October, with a [rendered web view](https://does-ai-help.github.io/preview/november/release-notes.html). The notes remain provisional until November publication and are not included in the article PDF.
+[Release notes](https://does-ai-help.github.io/release-notes.html) and the [update summary](https://does-ai-help.github.io/updates.html) describe changes since October. Release notes are not included in the PDF. The main manuscript is `manuscript/article.md`; source reading scopes and the four retained unverified contextual citations remain explicit.
 
-The preparation branch includes a public [November preview](https://does-ai-help.github.io/preview/november/) and [updated evidence map](https://does-ai-help.github.io/preview/november/bibliography.html). The current draft combines 381 records, an expanded manuscript and draft PDF with versioned bibliography downloads; the live version advances on push/deployment. See the [update summary](november/UPDATE-SUMMARY.md), [November manuscript](manuscript/article-november.md) and [release checklist](november/RELEASE-CHECKLIST.md). The root URL and `main` remain October; the November preview is clearly labeled and not a final release.
+Publishing is automated by `.github/workflows/publish.yml` on reviewed changes to `main`. The old November preview publisher is retired so it cannot overwrite the monthly release. Its public web URLs lead readers to the final edition; earlier preview downloads remain accessible. See [deployment diagnostics and tests](november/DEPLOYMENT-NOTES.md).
 
-Build with `python3 scripts/prepare_november.py` after installing the locked dependencies and LaTeX tools. This uses isolated build inputs and does not overwrite October's `site/`, manifest, source database or manuscript. Check with `python3 scripts/check_november_preview.py` and `node scripts/november_browser_qa.mjs`. To test locally, run `python3 -m http.server 8765 --directory .` and visit `http://localhost:8765/preview/november/`.
-
-The preview workflow deploys the exact October `site/` from `main`, adding only `/preview/november/`. It is permitted only for `codex/november-2026-preparation`; the production workflow is guarded to `main`. A subsequent production deployment replaces the preview until its workflow is rerun. See [preview maintenance](november/PREVIEW.md).
+Build using `python3 scripts/export.py`, `node scripts/build.mjs`, `python3 scripts/build_pdf.py` and `python3 scripts/package_release.py`. Install the locked dependencies and LaTeX tools first. The historical preview assembler reads the archived October baseline; it is not the final-release build command.
 
 ## Pre-release reference audit
 
@@ -40,12 +38,12 @@ A living critical narrative review and evidence map of AI's effects on intellect
 
 - [Web article](https://does-ai-help.github.io/)
 - [Searchable evidence map](site/bibliography.html)
-- [Article PDF](site/downloads/does-ai-help-2026.10.15.pdf)
+- [Article PDF](site/downloads/does-ai-help-2026.11.0.pdf)
 - [Balance self-review and October source-admission log](manuscript/balance-review.md)
-- [Complete October release](site/downloads/does-ai-help-release-2026.10.15.zip)
-- [SWE-bench authors' recommended citations](site/downloads/does-ai-help-swebench-recommended-2026.10.15.bib)
+- [Complete November release](site/downloads/does-ai-help-release-2026.11.0.zip)
+- [SWE-bench authors' recommended citations](site/downloads/does-ai-help-swebench-recommended-2026.11.0.bib)
 - [Annotated database](data/sources.json)
-- [CSL-JSON](site/downloads/does-ai-work-2026.10.15.csl.json), [BibTeX](site/downloads/does-ai-work-2026.10.15.bib), [RIS](site/downloads/does-ai-work-2026.10.15.ris), [CSV](site/downloads/does-ai-help-evidence-2026.10.15.csv), and [JSON Lines](site/downloads/does-ai-help-evidence-2026.10.15.jsonl)
+- [CSL-JSON](site/downloads/does-ai-work-2026.11.0.csl.json), [BibTeX](site/downloads/does-ai-work-2026.11.0.bib), [RIS](site/downloads/does-ai-work-2026.11.0.ris), [CSV](site/downloads/does-ai-help-evidence-2026.11.0.csv), and [JSON Lines](site/downloads/does-ai-help-evidence-2026.11.0.jsonl)
 
 Public downloads include the full release version, including patch numbers. `data/download-names.json` defines their project-specific names; the build generates a downloadable filename manifest. Generic file paths remain compatibility aliases for existing links and tools. Archives include current files and aliases, never other releases' versioned downloads.
 - [Review method](manuscript/methodology.md) and [changelog](CHANGELOG.md)

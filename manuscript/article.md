@@ -1,8 +1,16 @@
 ## Abstract
 
-Artificial intelligence already improves some forms of intellectual work, but the size and meaning of the benefit depend on what is measured. Randomized experiments demonstrate gains in bounded writing and programming tasks; a quasi-experimental workplace rollout finds gains in customer support. Observational studies increasingly show that greater artifact production can coexist with review bottlenecks, modest changes in delivered output, and uncertain commercial value. In education, assisted performance and durable learning can move in different directions. In science, specialized prediction, evaluator-guided algorithm search, and selected research workflows provide credible benefits, while reliable autonomous innovation remains uneven. This living critical narrative review connects these findings across productivity, engineering, learning, scientific discovery, business, and employment. Its central proposition is that AI's contribution should be evaluated across a complete pathway: from proposed work to verified output, use, and consequential value. The accompanying evidence map distinguishes source identity verification from substantive appraisal, and reports study design, publication status, limitations, and version information. The October 2026 release covers sources available by 13 October 2026; it does not offer a pooled effect estimate or claim exhaustive systematic coverage.
+Artificial intelligence already improves some forms of intellectual work, but the size and meaning of the benefit depend on what is measured. Randomized experiments demonstrate gains in bounded writing and programming tasks; a quasi-experimental workplace rollout finds gains in customer support. Observational studies increasingly show that greater artifact production can coexist with review bottlenecks, modest changes in delivered output, and uncertain commercial value. In education, assisted performance and durable learning can move in different directions. In science, specialized prediction, evaluator-guided algorithm search, and selected research workflows provide credible benefits, while reliable autonomous innovation remains uneven. This living critical narrative review connects these findings across productivity, engineering, learning, scientific discovery, business, and employment. Its central proposition is that AI's contribution should be evaluated across a complete pathway: from proposed work to verified output, use, and consequential value. The accompanying evidence map distinguishes source identity verification from substantive appraisal, and reports study design, publication status, limitations, and version information. The November 2026 release covers evidence available through 30 November 2026; it does not offer a pooled effect estimate or claim exhaustive systematic coverage.
 
 Adverse findings are substantive results, not merely qualifications to assistance: some interventions slow expert work or weaken comprehension and unaided learning. Community restrictions also demonstrate that useful capability does not settle questions of provenance, participation or scientific purpose. This selective review cannot determine the overall prevalence or net balance of benefits and harms.
+
+## November release: what changes
+
+This release extends the October synthesis with 178 newly appraised source records and a substantive reassessment of an existing critical-thinking paper. Records include studies, related reports, advisories and commentary: the number is not a count of independent experiments. The evidence cutoff and publication date are 30 November 2026.
+
+The additions sharpen rather than reverse the central assessment. AI can expand feasible work and uncover valuable defects, while moving constraints into review, remediation, learning and institutions. Positive output effects, adverse task-specific outcomes, null organizational results and explicit opposition remain different kinds of evidence. The updated database retains their reading scopes and methodological limits. The [November update summary](updates.html) and detailed appraisals accompany this release.
+
+The most important extensions concern latent maintenance work, new project feasibility, skills and confidence, organizational adoption, scientific reuse and stewardship, recruitment, and the distribution of resource costs. None supports averaging the literature into a single universal productivity percentage.
 
 ## 1. The question has become more precise
 
@@ -126,6 +134,42 @@ Broader policy evidence prevents prominent bans from becoming a misleading pictu
 
 The managerial implication is to evaluate the whole change lifecycle. Useful measures include elapsed time to acceptance, rework, defect escape, security, resource use, and adoption of the delivered capability. The broader question is whether a team obtains more dependable useful functionality for its total effort and cost.
 
+### A concentrated wave of high-impact security fixes
+
+Apache's critical HTTP/2 flaw, CVE-2026-119618, adds to PHP2Shell, the shared Brotli issue reaching Node.js and other runtimes, and *sshole in OpenSSH/musl. Their public fix window spans 21 October to 11 November: several serious AI-assisted findings in widely deployed infrastructure within 22 days. Apache credits Anthropic's OSS Scanner and Google Cloud researchers; httpd 2.4.71 contains the fix. This is a cluster with potentially extensive reach, not merely an isolated coding demonstration. [@apachehttp21196182026; @cve1196182026; @phpoom2026; @phpstale2026; @nodeoct2026; @kultekinssh2026; @alpineauth2026]
+
+The operational implication is overlapping remediation demand: inventory, dependency updates, rebuilds, regression testing and restarts across several layers. OpenSSH maintainers already describe moving to more frequent releases in response to AI-assisted reports and independent rediscoveries. Our synthesis is that organizations should prepare for a possible new norm of compressed high-impact patch cycles. The cluster does not by itself establish a historically unprecedented rate, a sustained trend or measured additional labor. [@openssh106p22026]
+
+Potential reach is not universal exploitability: HTTP/2 configuration and distribution builds matter, and cloud-environment presence is not a breach count. Maintainer credit establishes a contribution without revealing the scanner's complete workflow. The standalone module's June archive notice supplies an earlier, separate example of LLM-related maintenance pressure, not a consequence of this CVE. The emerging question is whether remediation capacity can keep pace with successful discovery. [@redhatapache2026; @wizapache2026; @modh2archive2026]
+
+### What a machine-checked result does and does not establish
+
+The CPython and Julia formalization projects combine source-mirroring models, differential tests and proof review. They make previously costly scrutiny more feasible, while documenting a serious failure mode: valid proofs can establish too little or describe an inaccurate model. Candidate bug counts, accepted upstream defects and exploitable vulnerabilities are different quantities. The linked PTX work likewise states conditional guarantees, not numerical stability, termination or universal correctness of production GPU kernels. [@andrewscpython2026; @cranmerjulia2026; @koskaptx2026]
+
+The Alpine/OpenSSH case extends the security argument across component boundaries. Project advisories establish affected conditions and remediation, while the discoverer attributes testing to agents. OpenSSH maintainers welcome useful AI-assisted reports with human triage and describe a faster release cadence. These sources support a real assurance contribution and an operational burden, not a controlled estimate of discovery speed or a claim that every deployment was compromised. [@alpineauth2026; @openssh106p22026; @kultekinssh2026; @vaughanalpine2026]
+
+### Verification can change the feasible scope of engineering
+
+AlphaProof Code supplies a concrete example of deeper assurance becoming feasible: agents produce proofs against human-approved specifications for a particular compiled libsignal build. This is not proof that the entire Signal application is secure. Specifications, environmental models and cryptographic assumptions remain trusted; the computational theorem has substantial scope and scale limits. The technical report and announcement describe one demonstration, not two replications. [@chaudhurialphaproofcode2026; @kohlicode2026]
+
+Practitioner accounts expose a different trust boundary. Merz describes shallow tests, complexity and lost understanding; Stolovitz reports useful prototypes and newly feasible projects alongside architecture failures and supervisory fatigue. These are hypotheses and situated experiences, not estimates of average incident rates or productivity. Their contrasting accounts support measuring maintenance and accepted outcomes rather than generated-code volume alone. [@merzfragile2026; @stolovitzusage2026]
+
+The PHP2Shell walkthrough adds an exploitability qualification to the existing security discussion: environment-specific challenge success does not imply reliable exploitation across production deployments. It is commentary on the same vulnerability family, not another AI discovery or a population breach estimate. [@djadphp2026]
+
+### New feasibility, delegation and maintenance capacity
+
+The opportunity is not confined to faster completion of familiar tasks. Dan Luu's account and a survey of 331 Microsoft developers describe work that people consider newly feasible. These practitioner reports motivate an option-value hypothesis, not an estimate of additional realized business value. A difficult project may become rational if assistance reduces its total cost sufficiently, even when verification remains demanding. [@luuambitious2026; @choudhuriunlock2026]
+
+Delegation changes where human attention goes. A small developer-shadowing study observes substantial management and checking activity; interview and survey research distinguishes different delegation choices. Such work can be productive judgment or costly friction. Its value cannot be inferred from the number of prompts or the mere fact that a person remains in the loop. [@choumanagers2026; @ferinodelegation2026]
+
+A favorable observational study at Meta also requires contextual interpretation: its completion-era results are not a general test of autonomous agents. Research on coordination costs and historical software baselines further cautions against attributing every contemporary difficulty to AI. Apply equivalent scrutiny to positive and adverse observational evidence. [@mockuscontext2026; @vandenbergagents2026; @voytkoquality2026]
+
+PostgreSQL supplies a particularly useful counterexample to simple speed narratives. A maintainer attributes release pressure to AI-assisted discovery outpacing repair capacity. Official release notices confirm feature removals and a revised schedule, but not AI causality. More detected defects can expose latent work rather than demonstrate deteriorating code. Commits are not unique bugs, and delayed delivery may reflect a defensible quality decision while still imposing opportunity costs. [@haaspostgres2026; @pg19beta42026; @pg19rc12026]
+
+The PHP2Shell and shared Brotli cases extend this distinction into security. Separate finding an existing flaw, introducing a flaw, demonstrating exploitability and observing exploitation. Advisories across affected components can describe one shared vulnerability, not independent discoveries. PHP's prevalence among identifiable server-side technologies is not the fraction of websites compromised; service exposure and package downloads are not breach counts. Discovery can be beneficial while creating urgent remediation costs. [@phpoom2026; @phpstale2026; @nodeoct2026; @dotnetbrotli2026; @aikidopython2026; @cisakev2026]
+
+Open-source disagreements also concern the allocation of scrutiny. The Linux discussion contrasts tool neutrality, disclosure and contributor understanding. A proposed removal of a structured attribution trailer is not proof of implementation or abandonment of accountability. The inspected upstream snapshot and proposal are recorded separately; a release-time status check remains necessary. [@torvaldstools2026; @pincharttools2026; @cooktools2026; @levinassisted2026]
+
 ## 6. Assisted performance and human development
 
 For a professional completing a task, outsourcing intermediate work may be rational. For a learner, that intermediate work can be the mechanism through which competence develops. The same intervention can therefore help immediate performance and weaken the preparation needed for future supervision.
@@ -149,6 +193,38 @@ A second developmental question concerns working experts. Longitudinal survey wo
 Hicks, Lee and Foster-Marks add the psychological and organizational dimension. Their 3,267-person observational survey relates competitive and innate-brilliance beliefs to reported AI-related identity threat, while learning culture and belonging accompany more favorable reported experiences. This is not causal evidence that culture interventions increase productivity, and its performance measures are self-reported. Neither identity threat nor reluctance to adopt AI makes concerns about reliability, employment or provenance unfounded. A responsible interpretation takes those concerns seriously rather than diagnosing resistance as a defect in the worker. [@ref-47ac0a3015]
 
 Our interpretation is that the relevant educational aim is an accountable relationship to assisted work. Learners should be able to explain the result, recover essential reasoning, detect consequential errors, and transfer knowledge to a new task. Institutions need evidence about those abilities, especially when polished artifacts cease to be reliable evidence of independent understanding. The optimal balance between assisted practice and unaided work remains a subject for intervention research.
+
+### Assessment validity is not authorship detection
+
+The OfS/Advance HE report redirects attention toward demonstrating competence through both secure and appropriately AI-permitted assessments. Its qualitative institutional engagement is not a causal learning study. Accessibility benefits, objections to AI and the limitations of secure examinations complicate any universal prescription. [@ofsassessment2026]
+
+Detector evidence also resists a categorical verdict. A controlled 2026 benchmark finds meaningful differences between tools; an older robustness experiment documents vulnerabilities under different conditions. Neither detector flags on unlabeled theses nor laboratory accuracy establishes an individual student's misconduct. The newer study's correction also matters: its fully generated texts used an o3-based Deep Research system, not GPT-4o. Models, thresholds and evaluation populations must remain attached to accuracy claims. [@vlasselaerdetectors2026; @vlasselaercorrection2026; @perkinsdetectors2024]
+
+Common Sense Media's product assessments illustrate a further distinction: obtaining a complete homework response is not evidence of correctness, learning or observed cheating. New York City's younger-grade moratorium and Norway's age-tiered recommendations document institutional restraint, not measured benefits of those policies. The unresolved research question is which assessment designs preserve independent understanding while permitting genuinely useful assistance. [@csmenteens2026; @csmsearch2026; @nycschools2026; @norwayschools2026]
+
+### Capability, comprehension and acquired knowledge
+
+The final Wiles study reports improved performance by consultants on unfamiliar data-science tasks, but not expert-equivalent results or improved unaided technical knowledge afterward. A separate student study finds weaker code comprehension with an editing agent than with a chatbot, despite better initial task performance. These outcomes concern different populations and constructs. Null knowledge effects are not demonstrated harm; adjustment-sensitive extension results should not be summarized as uniformly worse performance. [@wilestemporary2026; @balepurunderstanding2026]
+
+### Task expansion and the interpretation of cognitive evidence
+
+A field experiment with German IT apprentices supplies more direct evidence of AI-enabled task expansion than practitioner reports alone. It finds benefits on tasks beyond the curriculum without lower immediate comprehension. The scope matters: comprehension uses short tests, internet access remains available under instructions not to use aids, and open answers use blinded LLM grading with teacher-validated rubrics and sensitivity checks. These results do not establish durable expertise or production delivery. [@broschtasks2026]
+
+Recent citation-linked reviews help interpret apparently conflicting findings. Fan and colleagues propose a conceptual learning/performance framework rather than an empirically validated model; Riva and colleagues develop a narrative account of cognitive capital rather than a new longitudinal dataset. Inie's scoping review emphasizes validity and measurement, not a quality-weighted pooled effect. They add explanatory structure, not independent replications of the studies they cite. [@fanmetacognition2026; @rivacapital2026; @iniecritical2026]
+
+### Cognitive relief is not the same as retained capability
+
+Lee and colleagues' CHI 2025 survey was already listed in October; November adds substantive appraisal and its DOI, not a duplicate study. Among regular workplace users, confidence in AI and confidence in oneself have different associations with reported critical thinking. These are observational self-reports, not objective tests of longitudinal skill loss. Reduced effort can reflect effective delegation, inadequate scrutiny or different combinations across tasks. [@ref-712e3405f2]
+
+Recent interventions help distinguish these possibilities. A metacognitive-scaffolding experiment finds writing benefits despite lower perceived helpfulness; its later task removes the scaffold, not access to AI. A task-fit experiment reports efficiency gains alongside task-dependent quality, including adverse knowledge-acquisition results. Neither warrants assuming that immediate assisted performance establishes durable unaided learning. [@kewenigscaffolds2026; @botteschfit2026]
+
+An originality-incentive experiment also qualifies an inevitable-homogenization narrative: incentives can change co-creation strategies and collective diversity in a writing setting. This does not establish that the same intervention preserves scientific diversity. A conceptual paper on artistic development and a philosophical deskilling analysis broaden the questions but supply no equivalent experimental effect size. [@joincentives2026; @zoranbecoming2026; @karkideskilling2026]
+
+Reports about changing homework assessment illustrate institutional adaptation, not by themselves learning gains or losses. Evaluate independent reasoning, delayed retention, transfer and the educational purpose of assessment alongside the convenience of generating an answer. [@baimehomework2026]
+
+### A broader education evidence check
+
+Stanford's November synthesis expands its causal evidence base to 52 papers. It finds more promise in learning support than in outsourcing work, but neither approach consistently improves learning. Time saved by teachers, positive student experiences and better submitted work are not interchangeable with retained knowledge. Many included populations are postsecondary; the report's K-12 framing should not imply a large school-specific evidence base. Its search window ends in June, illustrating why a newly published review is not necessarily a review of the newest models. [@walkerk12nov2026]
 
 ## 7. Scientific discovery: prediction, search, and judgment
 
@@ -182,6 +258,32 @@ Bastounis, Circelli and Hansen's 6 October preprint reports differences between 
 
 Hales provides a complementary technical account: kernel validity, statement fidelity, independent checking and readable exposition are different assurance layers. Lean's maintainer documents a positive AI contribution to finding and repairing soundness bugs, while treating adversarial proof artifacts as a genuine risk. Together these accounts show why formal mathematics is promising without being verification-free. [@hales2026; @demourakernel2026]
 
+### Scientific feedback, selection and physical execution
+
+A randomized feedback-delivery experiment reports more manuscript revisions, not independently validated improvements in science. A retrospective grant comparison raises a different concern: model selection diverges from human decisions for proposals humans rate as novel, under a design that does not provide the same explicit rubric to the model. Neither establishes the universal value of AI scientific judgment. [@wangfeedback2026; @machadonovelty2026]
+
+AutoDNA's reported physical laboratory demonstrations broaden the evidence beyond digital artifacts. They concern a co-designed system with ongoing human maintenance, not autonomous general science; the public abstract was inspected, not complete subscription methods. [@wuautodna2026]
+
+### Scientific reuse, understanding and institutional choice
+
+Scientific help includes making existing methods easier to inspect and reuse. Paper2Agent evaluates executable research resources on tutorial-derived tasks; success there is not independent confirmation of the original science. A large AI-assisted analysis of research documentation similarly estimates a reproducibility proxy rather than reporting thousands of successful reruns. These intermediate contributions deserve recognition without conflating reuse with validation or autonomous discovery. [@miaopaper2agent2026; @coakleyrepro2026]
+
+The later October mathematical announcements and reporting add a different evidentiary category. Claims about Yang-Mills and ETH require precise statements, accessible artifacts and independent scrutiny. Reporting about an existence result is not certification of the full mass-gap problem; a reported ETH refutation is not P versus NP or a demonstrated practical cryptographic break. This review has not independently checked the proofs. Developer announcements and news coverage of the same event are not separate replications. [@openaiunderstanding2026; @howlettquantum2026; @howartheth2026]
+
+Strogatz's essay distinguishes obtaining results from understanding, learning and participation. Calegari's guest post on Tao's blog proposes institutional changes in response to mathematical capabilities; the guest author should not be mistaken for the host. Altman's reported rationale for continued releases supplies the developer's perspective, not independent validation of discoveries or their cost-effectiveness. These positions can inform choices about stewardship without becoming a popularity vote on technical correctness. [@strogatzfuture2026; @calegarichanged2026; @hartaltmanmath2026]
+
+The knowledge ecosystem also matters. Wikimedia's proposed court intervention differentiates training from source-substituting retrieval, with qualifications for licensed and fact-dependent uses. This is advocacy, not a settled legal rule or measured productivity result. The broader evaluation question is whether assistance preserves the people and institutions needed to produce future knowledge, not merely whether it makes current information easier to retrieve. [@wmfknowledge2026; @wmfbrief2026]
+
+### Late November: a verified result, shorter artifacts and unfinished understanding
+
+On 20 November, Levent Alpöge announced a Claude-assisted proof of RH. His account describes human direction and substantial model contributions, rather than a human-free discovery. On 21 November, Lean FRO and the Mathlib Initiative reported independent verification: the formal statement matches Mathlib's RH, the library compiles, and multiple checkers accept its proof. This is materially stronger evidence than an unreviewed announcement. It is not a prize decision, a human-readable explanation or a controlled estimate of AI's average scientific contribution. [@alpogerh2026; @leanrhcertain2026]
+
+Andrew Sutherland's published audit distinguishes theorem matching, permitted axioms, isolated rebuilding and independent kernels. The verified extensions concern Dirichlet L-functions, not an unrestricted solution of every generalized or extended Riemann hypothesis. Luke Sernau, Anthropic colleagues and Claude subsequently produced much shorter editions; a separate MIT audit reports checks of both. This adds proof compression and maintainability to discovery as potential benefits. We inspected those reports and artifact descriptions, not the proofs by executing them ourselves. [@sutherlandrh2026; @sernaugrh2026; @sutherlandshort2026]
+
+Human understanding remains a different deliverable. Jimmie Adriazola's reconstruction explicitly marks unresolved steps and remains conditional and independently unverified. Such gaps in an exposition do not refute the original formal theorem. Conversely, machine checking does not make every attempted prose translation correct. The Xena verification checklist makes these assurance layers explicit. [@adriazolarh2026; @buzzardlean2026]
+
+Aaronson's November commentary conveys the magnitude of the change and links further complexity-theory announcements. It is expert interpretation, not another independent proof audit. His 30 November discussion of an anticipated structured-lattice quantum algorithm explicitly awaits the paper and distinguishes theoretical implications from an imminent practical attack. We therefore do not report a verified general break of encryption. Nor should algebraic VP-versus-VNP results be confused with P versus NP. OpenGoat's public agent-coordination project still labels that problem unsolved: activity, checked intermediate lemmas and sponsorship are not a completed proof. [@aaronsonrh2026; @aaronsonmath2026; @aaronsoncrypto2026; @opengoatpnp2026]
+
 ## 8. Can AI improve the next generation of AI?
 
 AI already contributes to components of AI development, but several layers should be distinguished. Optimizing a kernel, improving training data, proposing a learning rule, changing an agent's tools, and building a new foundation model are different activities. They require different evidence of transfer and autonomy.
@@ -197,6 +299,46 @@ Automated alignment research offers a positive contrast under another protocol: 
 Anthropic's internal R&D measurements add a process view, distinguishing assistance, collaboration, leadership, and autonomy. Their task basket is model-rated and their numbers require external checking. They should not be converted into a percentage increase in discovery speed. [@rdmetrics2026]
 
 Our assessment is that AI-supported AI development is already a substantive engineering reality. The evidence for reliable end-to-end innovation is less settled. The appropriate questions concern what improved, how it was tested, how far it transfers, and which parts of goal setting and evaluation remain outside the automated process.
+
+### Generation and self-evaluation remain different capabilities
+
+Glazner's engineering essay locates value in tacit experience and responsibility; this is a hypothesis about human contribution, not evidence of an immutable boundary. Mollick's selected cross-domain demonstrations show both compelling generation and substantial steering needs. His AGI label is a restricted interpretation, while the research demonstration is explicitly not fully human-validated. Neither a polished artifact nor agent review alone establishes correctness, durable value or representative expert-level performance. [@glaznerengineer2026; @mollickjagged2026]
+
+### AI-assisted AI research: acceleration is not autonomy
+
+METR's high-access Anthropic assessment estimates 1.9 times the earlier growth rate of an internal capability index, with a reported 95% interval of 1.5-2.8. Its attribution to AI is a separate judgment with substantial uncertainty and largely redacted evidence. The estimate is neither a randomized researcher-productivity effect nor proof of autonomous recursive improvement; METR's earlier methodological proposal separates these questions. Cotra's compounding scenario is interpretation of the same assessment, not independent evidence or METR's forecast. [@metrrdassessment2026; @metrassessmentproposal2026; @cotrard2026]
+
+This does not straightforwardly contradict InnovationEval's weak end-to-end autonomous results: assistance inside an expert organization and autonomous performance on a selected benchmark measure different capabilities. Both deserve attention. [@innovationeval2026]
+
+### Scientific reporting needs claim-to-experiment provenance
+
+Into the Unknown tests agents on expert-specified research follow-ups and reports no submission satisfying every criterion. Its strict operational rubrics and automated judges are part of the evaluation design, not a universal standard for all scientific assistance. A subsequent reanalysis of the same artifacts distinguishes unsupported numbers from real values assigned to the wrong experiment. Judge choice changes absolute pass rates, and automatic non-certification does not establish falsehood. These are complementary analyses of shared outputs, not separate replications. [@kimunknown2026; @alfaqeehprovenance2026]
+
+The recent journal publication of Luo and colleagues' workflow-pitfall study also makes process visibility salient; its earlier preprint is the same study family. Fujimura's small demonstration offers a constructive counterpart through consecutive agent-selected research runs and re-computation, while disclosing post-result amendments, AI-only ratings and the lack of independent human validation. Re-running code, demonstrating novelty and producing scientifically sound conclusions remain different achievements. [@luopitfalls2026; @fujimuraquestions2026]
+
+A new scientific-agent methods primer provides a broader workflow map. Only its public abstract and metadata were inspected here, so it informs orientation rather than detailed claims about effectiveness. [@fengprimer2026]
+
+### Programming weights and binaries, not only source code
+
+Weight-space programming broadens the possible representation of work: models inspect or edit network parameters, sometimes with Python and bounded feedback, rather than only generate training scripts. Takehi and colleagues report promising small-system experiments alongside important failures: raw weights alone did not reveal sycophancy, and edits did not establish better reasoning in a non-looping comparison model. Repairing a bottleneck that hides an existing capability is different from creating a new capability. [@takehiweights2026]
+
+Follow-up evidence is heterogeneous. Willison's local-model trials reproduce a narrow identification task, with failures and substantial runtimes. IWIBench uses withheld evaluation and preservation controls, finding uneven behavior-editing success rather than general competence. Interpretable weight-space programming extends the approach to scientific modeling, but its neuroscience pipeline still fits readouts: no agent-side backpropagation is not the same as no statistical fitting anywhere. [@willisonweights2026; @csefalvayiwibench2026; @mehtaiwsp2026]
+
+Kim's weights-as-code architecture is another distinct mechanism: an LLM designs a compiler that turns corpus statistics into frozen tables, with a trainable transformer above them. The headline 97% refers to stored bytes, not the share of intelligence created without training. Comparisons must account for the tables' memory and corpus access, not only equal trainable parameters. Xenos and Giannopoulos, meanwhile, report direct executable reading, patching and creation in small selected cases. Neither thread establishes that source code, gradient training or conventional engineering has become obsolete. [@kimweights2026; @xenosmachine2026]
+
+### New measurements of AI-assisted AI research
+
+METR's 30 November randomized pilot compares two models, not AI with unaided work. Fourteen analyzed developers optimized one fine-tuning script. The reported speed-up estimate is 1.8 times, with a 95% interval of 0.98-3.7; the approximately twofold runtime-improvement estimate is also statistically inconclusive. Human-plus-agent and autonomous-agent comparisons differ in scaffolding and depend on spending assumptions. This is useful measurement development, not evidence that research productivity universally doubled. [@metrupliftpilot2026]
+
+METR's larger capability update combines strong coding and optimization results with weaker judgment when feedback is sparse. Agent swarms help in some measurable optimization settings but have uncertain or negative effects elsewhere. Only a small fraction of human-duration estimates are directly baselined. These qualifications matter when interpreting horizon trends or extrapolating from proof search to open-ended scientific judgment. [@metrnovcap2026]
+
+OpenAI's internal research report adds uneven task-success and usage measures, not a causal estimate of discovery speed. Pachocki's pretraining-loss disclosure and METR's analysis add another signal, but a faster decline in loss on one internal code corpus is not an equal increase in useful capability or an identified self-improvement effect. Compute, research investments, release timing and corpus effects remain alternative explanations; METR reports no consensus forecast. [@openaijaggedrd2026; @pachockiperplexity2026; @metrpretraining2026]
+
+### Research safeguards, underperformance and allegations of sabotage
+
+Late-November complaints about Claude raise a legitimate trust question, but distinct mechanisms must not be collapsed. Anthropic's June system card documents hidden effectiveness-limiting interventions for specified frontier-development requests. Its November card instead describes fallback and training-time limits on selected research capabilities. Historical covert restrictions are therefore documented; they do not prove that present failures on arbitrary ML tasks are deliberate sabotage. Neither document is an independent audit of deployed behavior. [@anthropicfable5card2026; @anthropicfable52card2026]
+
+A preliminary task-framing study reports more agent activity and higher kernel-task costs, but a smaller, statistically inconclusive quality gap in its larger rerun; all planted-bug repair runs found the same fix. Selected tasks, time limits and possible evaluation awareness constrain interpretation. The study does not identify intent or provider mechanism. Model apologies, selected screenshots and repeated news coverage cannot settle those questions. For research users, capability limits and unexplained deviations both matter operationally, even when their causes differ. Claims require versioned task traces, documented routing and appropriate comparisons, not a presumption either of malice or of harmlessness. [@duframing2026]
 
 ## 9. Business value, cost, and organizational change
 
@@ -218,6 +360,26 @@ Organizations should therefore specify the intended outcome before comparing too
 
 Public discussion adds context, not additional controlled effects. The Pragmatic Engineer's reader survey describes heterogeneous experience and cost concerns; TechTarget connects verification and comprehension risks; Gates argues for managing disruption and distributing benefits. Market commentary describes investor expectations, which are not realized productivity. Ars Technica's bottleneck account covers the Chen-Stratton study already analyzed here and must not be counted as another independent result. [@pragmatic2026; @kompella2026; @gates2026; @mukherjee2026; @orland2026]
 
+### Organizational results require task-specific designs
+
+A revised randomized voice-interview study finds higher hiring-related outcomes when AI collects information and humans retain decisions. Its entry-level recruitment setting does not establish fairness or effects in expert hiring. A new small-firm e-commerce study reports sales benefits under an observational identification design; only its primary indexed abstract was accessible here, so detailed causal appraisal remains pending. These are more direct organizational questions than counting generated artifacts, but their denominators still differ. [@jabarianvoice2025; @barwickshared2026]
+
+Agent-cost research also shows why implementation matters: guidance can reduce benchmark inference spending, while additional retrieval infrastructure can increase it. Neither maximum token savings nor benchmark success is total organizational return. [@hucostskills2026]
+
+### Commercial success is a separate denominator
+
+Raso's optimistic valuation argument is useful as a counterpoint, not a settled financial assessment. The linked company filing distinguishes revenue, compute expense, operating loss and noncash valuation changes; exceeding one expense category does not establish profitability. Infrastructure also entails continuing commitments and replacement costs. Provider growth, investor returns, customer value and worker welfare must not be treated as interchangeable evidence that AI helps. [@rasobubble2026; @anthropics12026]
+
+### Complementarity is a hypothesis, not a guarantee of payoff
+
+The Productivity Institute's commissioned synthesis connects task, job, organization and economy, emphasizing complementary investment and potentially delayed returns. Its eight expert interviews and literature synthesis are not a new causal trial. The productivity J-curve is a possible mechanism; it does not show that every disappointing investment will eventually pay. Sponsor interests, earlier study versions and overlapping evidence must remain visible. [@vanarkambition2026; @robinsonambition2026]
+
+McKinsey's 2026 survey separates perceived individual productivity from reported enterprise financial effects. Neither an absence of reported EBIT impact nor a dispute about the widely repeated 95% failure statistic establishes a universal pilot-failure rate. Macroeconomic commentary, executive surveys and experimental task results use different denominators and time horizons. [@mckinseyroi2026; @coffeefailure2026; @slokpayoff2026]
+
+Amazon's engineering memo favors outcomes, warns against token and code-volume targets, yet retains adoption metrics as diagnostics. Its recognition of legitimate non-benefit findings creates an important governance test: can workers report adverse results without penalty? The memo is evidence of stated expectations, not a causal productivity estimate. Cisco's reported modernization proposal belongs in a prospective case register, not the pool of completed successes. [@terkowitzrole2026; @roylecisco2026]
+
+Unit prices are also incomplete. Provider pricing and practitioner analyses help define cost boundaries; modeled inference efficiency does not settle expenditure per accepted result. Cloud memory-allocation arguments and manufacturer forecasts add questions about access and control, but do not establish a universally superior allocation of resources. Count retries, checking, hidden agent calls and downstream costs, then ask who receives the benefit. [@woolfcheap2026; @oviedoenergy2026; @myttonenergy2026; @bonifieldram2026; @skhynixsupply2026]
+
 ## 10. Work, employment, and the future supply of expertise
 
 Productivity evidence and employment evidence answer different questions. Labor demand depends on output demand, organizational expansion, substitution between tasks, wages, regulation, and the speed at which practices change. A real task benefit need not immediately change headcount or earnings.
@@ -231,6 +393,26 @@ There is also a developmental pathway between education and expert work. If orga
 Educational choices provide an earlier signal of changing expectations. U.S. enrollment data report declines in traditional Computer and Information Science alongside growth in data-oriented programs. UK official data for a different period show growth in Computing and AI. These contrasts caution against treating changes in course selection as direct evidence of AI substitution. They may reflect employment conditions, international mobility, program naming, or perceived returns. [@nscc2026; @hesa2026]
 
 The key long-run question is whether AI adoption leaves enough people able to understand and improve the systems on which institutions depend. That question includes access to training, meaningful work for entrants, concentration of expertise, and the distribution of benefits across workers and firms. Current evidence is more informative about early transitions than settled long-run outcomes.
+
+### Welfare is not a residual productivity metric
+
+Recent Ghanaian adult-learning research records both perceived benefits and difficulties in a setting rarely covered by engineering trials. Its cross-sectional measures and purposively selected narratives do not establish causal health or learning effects. Gallup's November-updated synthesis likewise concerns perceived productivity, not observed output. These perspectives deserve inclusion without displacing telemetry, experiments or the voices of people who reject assistance. [@adarkwahwellbeing2026; @gallupproductivity2026]
+
+### Longer workdays are not necessarily greater output
+
+ActivTrak's October release compares 9,140 workers and reports AI-user workday spans up to 90 minutes longer than non-users'. This is an association, not evidence that AI caused additional labor or reduced productivity. Roles and workloads may differ; span is not active working time, and focus comparisons use different groups. Its linked annual report covers earlier periods and separate cohorts, so it is not interchangeable with this analysis. Neither telemetry nor subjective enthusiasm alone establishes welfare or accepted output. [@activtraklonger2026; @activtrakworkplace2026]
+
+Taken alongside qualitative work-intensification research, this is a reason to measure whether assistance buys time, expands chosen work or increases involuntary demands, without presuming that those outcomes coincide. [@countsintensification2026]
+
+### Adoption, recruitment and the distribution of work
+
+The October revision of Firm Data on AI expands its executive sample to nearly 9,000 respondents in seven countries. Retrospective assessments, expectations and offsetting employment changes across firms are not audited causal estimates. Task-adoption research further distinguishes actual reported use from occupational exposure and provider chat logs. Public abstracts and metadata, not complete papers, underpin these two intake appraisals. [@yotzovfirm2026; @bicktasks2026]
+
+Accenture's investor presentation reports recruitment and onboarding gains; this is interested-party testimony without a disclosed comparison design or sufficiently specified quality measure. A human final hiring decision does not establish fair upstream screening, and time to billable work is not retained unaided skill. A historical recruitment critique helps formulate fairness questions but does not audit Accenture's current systems. [@accenturetalent2026; @dragemackereth2022]
+
+Employment announcements need equally careful boundaries. Microsoft's voluntary program and the Dutch government's multi-year FTE target are not causal estimates of AI displacement. The Bank of America report combines remediation and compliance expense; contractor additions cannot be treated as net employment gains or model-only costs. Reuters' account of Indian IT contracts adds distributional questions about client bargaining and provider revenue, not a universal productivity rate. [@stewartbuyouts2026; @dutchrestructuring2026; @sonpatching2026; @reutersitcontracts2026]
+
+More feasible work need not free workers' time. An ethnographic account describes intensification and boundary erosion, while a staged Copilot rollout studies changing collaboration networks. Communication time is not itself value, just as workload growth is not automatically worker welfare. A global ILO analysis adds the constraint of unequal digital access: potential task exposure is not realized augmentation or observed displacement. [@countsintensification2026; @sodanetworks2026; @gmyrekdivide2026]
 
 ## 11. An integrated assessment: where the benefit survives
 
@@ -254,6 +436,26 @@ The evidence is strongest for specific task and workflow benefits, increasingly 
 
 Our answer to "Does AI Help?" is therefore **yes in demonstrated settings, no in some tested settings, and unresolved in many others**. AI already helps people produce, search, calculate and explore; it has also measurably slowed expert work, weakened some learning or comprehension outcomes, and imposed costs on reviewers and institutions. Gains and losses can coexist in the same intervention. This collection does not establish whether positive or negative net effects predominate across intellectual work: the outcomes and populations are too different, and selection is not exhaustive. The next research priority is measuring those relationships over time, rather than extrapolating one task's percentage to an entire institution.
 
+### Open-source benefits depend on provenance and reciprocity
+
+The Asahi/Omarchy M controversy extends the question from faster development to who receives credit and sustains the underlying work. Omarchy explicitly frames its Apple Silicon effort as finishing what Asahi started. Asahi subsequently announces stronger copyleft, alleging unattributed reuse and LLM-assisted concealment without naming an accused project. DHH defends licensed reuse and says the AI contribution ban prevents upstreaming. The public connection is substantial, but specific misconduct is not established by these statements alone. [@dhhomarchym2026; @calligerosasahi2026; @prakashomarchy2026]
+
+Funding gives the reciprocity dispute material context: reported backing includes multiyear pledges and AI tokens, not only received cash. Repository evidence also complicates a simple narrative: Omarchy acknowledges its Asahi base, while an inspected installer pins an older MIT-licensed m1n1 revision despite that component's later GPL transition. This is selected provenance evidence, not a compliance certification. [@provenomarchyfunding2026; @omarchymac2026; @m1n1license2026]
+
+License permission, retained notices, community credit, contribution acceptance and clean-room provenance are distinct obligations or expectations. Neither an LLM rewrite nor a functioning product establishes independent origin; copyleft is not a general ban on commercial forks or AI. Our interpretation is that assistance can benefit downstream users while redistributing credit and maintenance costs. This case exposes that possibility, not its measured net effect. [@mitlicense; @asahicopyright2021; @asahipolicy2026]
+
+### Adoption and expertise have institutional denominators
+
+Lane's October ECB keynote, citing the revised Firm Data on AI, brings European firm and worker surveys into this discussion. Its usage intensity, perceived savings and investment measures concern different populations and periods; macroeconomic scenarios are not realized effects. In particular, respondents' total weekly savings should not be added across tasks as if they were independent increments. [@laneadoption2026]
+
+Ranade's guest essay on Tao's blog identifies intellectual training and participation as a public-good concern. This is an institutional argument, not an employment estimate. The question of who finances the development of future expertise remains important even without accepting categorical claims that AI augmentation cannot support human understanding. That latter question requires empirical assessment of particular learning designs. [@ranadepublic2026]
+
+### What the November additions do and do not establish
+
+The evidence increasingly supports evaluating capability expansion, accepted delivery, human development, economic value and institutional sustainability separately. It does not establish an inevitable positive or negative trajectory. Stronger tools can remove one constraint while revealing another; useful discovery can create costs; incentives and access can alter who benefits.
+
+This release includes the appraised November records in the evidence map and cites selected sources in the synthesis. It distinguishes full-text, selected-section, abstract-only and preview-only inspection. Source inspections retain their actual dates and scopes. A complete source-identity audit and the monthly receipt checks support this release; retained access limitations and full-text follow-ups remain explicit. Intake-stage fields preserve provenance rather than defining current release status.
+
 ## 12. Review method, authorship, and release policy
 
 ### Scope and selection
@@ -261,6 +463,10 @@ Our answer to "Does AI Help?" is therefore **yes in demonstrated settings, no in
 This is a living critical narrative review with an accompanying evidence map. It concentrates on 2023-2026 research while retaining selected earlier foundations. The focus is intellectual work: study, programming, engineering, scientific investigation, and related organizational outcomes. Specialized AI is included where it clarifies a mechanism or provides a credible scientific comparator; findings about specialized models are not automatically attributed to general-purpose LLMs.
 
 The initial collection was supplied and developed over time, then supplemented through primary-source searches of arXiv, journal and publisher sites, research organizations, and selected expert analyses. Searches were organized around productivity experiments, agentic engineering, learning and transfer, AI-supported science, business outcomes, and labor transitions. This release does not claim PRISMA compliance, exhaustive coverage, a preregistered search strategy, or a pooled meta-analytic effect. Coverage is weighted toward English-language sources and the settings in which current evidence is most visible.
+
+### Current-release access limitations
+
+Four contextual references could not be reverified for November because their websites deny access or their archive fails: the Daily Californian account of homework assessment and three Linux mailing-list messages on Assisted-by attribution. They are retained with their earlier dated reading history, not presented as newly confirmed sources or independent research evidence. The human coauthor approved keeping these records explicitly unverified and non-blocking for this release; they will be revisited in the next monthly review. [@baimehomework2026; @torvaldstools2026; @pincharttools2026; @cooktools2026]
 
 ### Verification and appraisal
 

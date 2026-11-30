@@ -19,7 +19,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def load(path):
-    return json.loads((ROOT / path).read_text())
+    target = ROOT / path
+    if path in {'data/sources.json', 'data/release.json'}:
+        current = json.loads((ROOT / 'data/release.json').read_text())
+        if current['release'] != '2026-10':
+            target = ROOT / 'releases/2026-10.15' / Path(path).name
+    return json.loads(target.read_text())
 
 
 def assemble():
@@ -50,7 +55,10 @@ def assemble():
     dois = [r['doi'].lower().removeprefix('https://doi.org/') for r in records if r.get('doi')]
     if len(urls) != len(set(urls)) or len(dois) != len(set(dois)):
         raise ValueError('Duplicate canonical URL or DOI in assembled database')
-    article = (ROOT / 'manuscript/article.md').read_text()
+    baseline = ROOT / 'manuscript/article.md'
+    if json.loads((ROOT / 'data/release.json').read_text())['release'] != '2026-10':
+        baseline = ROOT / 'releases/2026-10.15/article.md'
+    article = baseline.read_text()
     old = 'The October 2026 release covers sources available by 13 October 2026;'
     if article.count(old) != 1:
         raise ValueError('October abstract anchor changed')

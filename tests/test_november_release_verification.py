@@ -14,11 +14,11 @@ spec.loader.exec_module(builder)
 
 class NovemberReleaseVerificationTests(unittest.TestCase):
     def test_doi_short_title_is_documented_without_changing_october(self):
-        original = (ROOT / 'data/sources.json').read_bytes()
+        original = (ROOT / 'releases/2026-10.15/sources.json').read_bytes()
         _, records, _ = builder.assemble()
         paper = next(r for r in records if r['id'] == 'gmyrekdivide2026')
         self.assertIn('Disruption without dividend?', paper['title_aliases'])
-        self.assertEqual(original, (ROOT / 'data/sources.json').read_bytes())
+        self.assertEqual(original, (ROOT / 'releases/2026-10.15/sources.json').read_bytes())
 
     def test_browser_history_is_append_only_and_keeps_access_limits(self):
         _, records, meta = builder.assemble()
@@ -56,7 +56,7 @@ class NovemberReleaseVerificationTests(unittest.TestCase):
     def test_gravity_updates_preserve_canonical_urls_and_pin_revisions(self):
         _, records, _ = builder.assemble()
         by_id = {r['id']: r for r in records}
-        base = {r['id']: r for r in json.loads((ROOT / 'data/sources.json').read_text())}
+        base = {r['id']: r for r in json.loads((ROOT / 'releases/2026-10.15/sources.json').read_text())}
         expected = {'gravityabout2026': ('2026-10-14', 'cfc74e6b3fcdb2f794fbf725464f27b506ad8d21'),
                     'gravitypolicy2026': ('2026-10-13', '2d7bbba836646caed9441ed998021b3f18c479da')}
         for key, (date, revision) in expected.items():

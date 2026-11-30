@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class OpenSourceSourceTests(unittest.TestCase):
     def setUp(self):
-        self.records = {r["id"]: r for r in json.loads((ROOT / "data/sources.json").read_text())}
+        self.records = {r["id"]: r for r in json.loads((ROOT / "releases/2026-10.15/sources.json").read_text())}
 
     def test_policies_are_checked_not_experiments(self):
         for key in ["gimppolicy2026", "netbsdpolicy2024", "zigpolicy2026", "redoxpolicy2026", "asahipolicy2026", "linuxgenerated2026", "linuxassistants2026", "gravitypolicy2026"]:
@@ -35,7 +35,8 @@ class OpenSourceSourceTests(unittest.TestCase):
 
     def test_pdf_repository_urls_are_breakable(self):
         tex = (ROOT / "latex/body.tex").read_text()
-        self.assertIn(r"\url{" + self.records['redoxpolicy2026']['url'] + '}', tex)
+        current = {r['id']: r for r in json.loads((ROOT / 'data/sources.json').read_text())}
+        self.assertIn(r"\url{" + current['redoxpolicy2026']['url'] + '}', tex)
         # Detailed source-revision provenance belongs to the evidence record.
         self.assertIn('03d6b8bc05bab7cf03490671cd3d23571214a720',
                       self.records['redoxpolicy2026']['version_note'])

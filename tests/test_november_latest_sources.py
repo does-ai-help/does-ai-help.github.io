@@ -15,7 +15,7 @@ class LatestNovemberSourcesTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.log = json.loads((ROOT / 'november/search-2026-11-11.json').read_text())
-        records = json.loads((ROOT / 'data/sources.json').read_text()) + json.loads((ROOT / 'data/november-sources.json').read_text())
+        records = json.loads((ROOT / 'releases/2026-10.15/sources.json').read_text()) + json.loads((ROOT / 'data/november-sources.json').read_text())
         cls.sources = {r['id']: r for r in records}
 
     def test_selected_sources_are_appraised_and_linked(self):

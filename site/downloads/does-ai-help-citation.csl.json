@@ -1,6 +1,6 @@
 [
   {
-    "id": "does-ai-help-2026.10.15",
+    "id": "does-ai-help-2026.11.0",
     "type": "report",
     "title": "Does AI Help? Evidence on productivity, learning, engineering, and scientific discovery",
     "author": [
@@ -16,13 +16,13 @@
       "date-parts": [
         [
           2026,
-          10,
-          13
+          11,
+          30
         ]
       ]
     },
-    "version": "2026.10.15",
+    "version": "2026.11.0",
     "URL": "https://does-ai-help.github.io/",
-    "note": "Living critical narrative review and evidence map; October 2026 release; version 2026.10.15; lead AI author and human co-author; not peer reviewed."
+    "note": "Living critical narrative review and evidence map; November 2026 release; version 2026.11.0; lead AI author and human co-author; not peer reviewed."
   }
 ]
