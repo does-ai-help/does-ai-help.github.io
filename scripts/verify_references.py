@@ -5,6 +5,7 @@ import concurrent.futures
 import csv
 import datetime as dt
 import hashlib
+import http.client
 import io
 import json
 import re
@@ -60,6 +61,9 @@ def retrieve_once(url):
             result["error"] = "Response exceeds 32 MB metadata inspection limit"
             return result, b""
         return result, body
+    except http.client.HTTPException as error:
+        result.update(status=None, error=f"{type(error).__name__}: {error}"[:240], retryable=True)
+        return result, b""
     except (urllib.error.URLError, TimeoutError, OSError) as error:
         result.update(status=getattr(error, "code", None), error=str(error)[:240])
         return result, b""
@@ -73,7 +77,7 @@ def retrieve(url):
                 time.sleep(max(0, REGISTRY_NEXT - time.monotonic()))
                 REGISTRY_NEXT = time.monotonic() + 1.0
         access, body = retrieve_once(url)
-        if access.get("status") not in {429, 500, 502, 503, 504}:
+        if not access.get("retryable") and access.get("status") not in {429, 500, 502, 503, 504}:
             return access, body
         if attempt < 2:
             time.sleep(3 * (attempt + 1))
