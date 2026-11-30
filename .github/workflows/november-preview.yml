@@ -43,7 +43,8 @@ jobs:
           cp -a preparation/preview/november deployment/preview/
           diff -qr published/site deployment --exclude=preview
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - id: package
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           name: november-preview-${{ github.run_id }}-${{ github.run_attempt }}
           path: deployment
@@ -66,6 +67,43 @@ jobs:
           echo "Deployment package did not become available: $ARTIFACT_NAME"
           exit 1
       - id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        name: Deploy exact uploaded package to Pages
+        uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+        env:
+          ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
         with:
-          artifact_name: november-preview-${{ github.run_id }}-${{ github.run_attempt }}
+          script: |
+            const artifactId = Number(process.env.ARTIFACT_ID);
+            if (!Number.isSafeInteger(artifactId) || artifactId <= 0) {
+              throw new Error('Missing uploaded Pages package ID');
+            }
+            const token = await core.getIDToken();
+            core.setSecret(token);
+            const params = { ...context.repo };
+            const { data } = await github.request('POST /repos/{owner}/{repo}/pages/deployments', {
+              ...params,
+              artifact_id: artifactId,
+              pages_build_version: context.sha,
+              oidc_token: token
+            });
+            const deploymentId = data.id || data.status_url?.split('/').pop() || context.sha;
+            core.setOutput('page_url', data.page_url || '');
+            const finalErrors = new Set([
+              'deployment_failed', 'deployment_content_failed',
+              'deployment_cancelled', 'deployment_lost'
+            ]);
+            for (let attempt = 0; attempt < 60; attempt++) {
+              await new Promise(resolve => setTimeout(resolve, 5000));
+              const { data: status } = await github.request('GET /repos/{owner}/{repo}/pages/deployments/{deploymentId}', {
+                ...params, deploymentId
+              });
+              core.info(`Pages deployment: ${status.status}`);
+              if (status.status === 'succeed') return;
+              if (finalErrors.has(status.status)) {
+                throw new Error(`Pages deployment failed: ${status.status}`);
+              }
+            }
+            await github.request('POST /repos/{owner}/{repo}/pages/deployments/{deploymentId}/cancel', {
+              ...params, deploymentId
+            });
+            throw new Error('Pages deployment timed out after five minutes');
