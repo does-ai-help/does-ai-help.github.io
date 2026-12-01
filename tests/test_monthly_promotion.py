@@ -12,6 +12,15 @@ class MonthlyPromotionTests(unittest.TestCase):
         for record in records:
             self.assertIn(record['editorial_priority'], allowed, record['id'])
 
+    def test_deployment_reuses_monthly_audit_without_live_publisher_checks(self):
+        workflow = (ROOT / '.github/workflows/publish.yml').read_text()
+        self.assertIn('--audit site/downloads/reference-verification.json', workflow)
+        self.assertNotIn('scripts/verify_references.py', workflow)
+        self.assertNotIn('scripts/check_links.py', workflow)
+        monthly = (ROOT / '.github/workflows/monthly-check.yml').read_text()
+        self.assertIn("cron: '0 8 1 * *'", monthly)
+        self.assertIn('scripts/verify_references.py', monthly)
+
     def test_default_release_metadata(self):
         meta = json.loads((ROOT / 'data/release.json').read_text())
         self.assertEqual(meta['version'], '2026.11.1')

@@ -53,7 +53,7 @@ class Links(HTMLParser):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--audit", type=Path, help="Require a complete matching identity audit no older than seven days")
+    parser.add_argument("--audit", type=Path, help="Require a complete matching monthly identity audit no older than 31 days")
     args = parser.parse_args()
     errors = []
     records = json.loads((ROOT / "data/sources.json").read_text())
@@ -75,7 +75,7 @@ def main():
         if audit.get("database_sha256") != hashlib.sha256((ROOT / "data/sources.json").read_bytes()).hexdigest():
             errors.append("Identity audit does not match the current database")
         age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(audit["checked_at"])
-        if age.total_seconds() < 0 or age.days > 7 or not audit.get("complete") or audit.get("blocking_ids"):
+        if not 0 <= age.total_seconds() <= 31 * 86400 or not audit.get("complete") or audit.get("blocking_ids"):
             errors.append("Identity audit is incomplete, stale, future-dated, or has unresolved release blockers")
         from verify_references import access_deferral_valid
         decisions = {d['id']: d for d in json.loads((ROOT / 'data/identity-exceptions.json').read_text())}
