@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-30T21:29:53.088521+00:00",
-  "retry_completed_at": "2026-11-30T21:30:55.554536+00:00",
+  "checked_at": "2026-11-30T21:58:19.460061+00:00",
+  "retry_completed_at": null,
   "scope": "Live access and bibliographic identity, not scientific validity or claim support. Similarity checks can miss errors; substantive and version warnings require editorial review.",
-  "database_sha256": "31cd2d27e20ab60e2b2d40bde83e3beb23ef4b29c1f83632c8e8e62b2c09b59d",
+  "database_sha256": "21b82a933f449e8eef5be27623b774445fa3a4b9b1138ff8b23acb0b9f93f935",
   "complete": true,
   "counts": {
     "confirmed": 366,
@@ -17,8 +17,8 @@
     "pincharttools2026",
     "cooktools2026"
   ],
-  "review_decisions_applied_at": null,
-  "review_decisions_only": false,
+  "review_decisions_applied_at": "2026-12-01T08:47:48.061879+00:00",
+  "review_decisions_only": true,
   "duplicate_dois": [],
   "records": [
     {
@@ -218,9 +218,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-026-10652-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-10652-y?error=cookies_not_supported&code=bbee8bc6-5f46-4aec-9356-c43ac728a645",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-10652-y?error=cookies_not_supported&code=743532f9-9b3c-44c8-9d7f-53fa6e18bace",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "1e8d1898512ca7df37f42a7afbfb9c02e7ed609345c0ff4827e4966c5eed44c0"
+            "sha256": "4dc566359dbc35256700ec7fbfdf5eda03999079c49658a974dc3371bbbf3e8a"
           },
           "titles": [
             "A multi-agent system for automating scientific discovery",
@@ -293,9 +293,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-026-10652-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-10652-y?error=cookies_not_supported&code=1d92353f-d1b3-40f6-bdc7-434d0e824f91",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-10652-y?error=cookies_not_supported&code=3b6d54f6-ccfb-4e36-b841-a17e59d134f2",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "a1cbbb65bc29f98253b3a2e794c1ab406b324dca7825178b5ac1ed8d97515b5a"
+            "sha256": "cb4250d9329d3a16e35e5cc625de54da93d73377361602f851bfbf10699c5c81"
           },
           "title_score": 0,
           "matched_title": null
@@ -347,7 +347,7 @@
             "status": 200,
             "resolved_url": "https://ramp.com/data/ai-jobs-impact",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "fd8d65cd931ec0cd925d01b37473f3fac64356a674bb702e18e38b14a006a9ee"
+            "sha256": "a3a343fdc40611863bedfa63f19e2e1cf451e1de7b13b38fd198d36e0fa0b4b9"
           },
           "titles": [
             "A New Look at AI’s Impact on Jobs"
@@ -545,9 +545,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-026-10644-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-10644-y?error=cookies_not_supported&code=ea619beb-7c61-4022-9113-493af858b52c",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-10644-y?error=cookies_not_supported&code=d38e6d75-da58-475a-8eb8-5e58b9cd0792",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "d8baba34e1dd4ddb41a7f6adcd17b8c3941c9c0684d2d577b6b68a22a83f9b3d"
+            "sha256": "bbc78996789b62eb87cf795b908ad68605d7c050a0e4ca4de520a61df60e1655"
           },
           "titles": [
             "Accelerating scientific discovery with Co-Scientist",
@@ -694,9 +694,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-026-10644-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-10644-y?error=cookies_not_supported&code=efc3182c-fc58-40a4-95aa-0a9fa8a7354d",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-10644-y?error=cookies_not_supported&code=4113527b-ba47-48e0-b50d-43922284307a",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "d84b198d90f300882c710ed6fd7cadbcbf839ed120d51672418092e71eeee132"
+            "sha256": "796f639af65f764a3db030b524ac51927a65962cd1058e5b57616b442bd402d6"
           },
           "title_score": 0,
           "matched_title": null
@@ -876,7 +876,7 @@
             "status": 200,
             "resolved_url": "https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "6dd0e46469adbb348d8dd51377b4921a4fcaf207f6f424404c29c351f5927df7"
+            "sha256": "1507e680a1512776e756396581af4a6c4ce9bf55ade2534886376409b51f2508"
           },
           "titles": [
             "AI coding agents generate more code, but not more software",
@@ -1297,7 +1297,7 @@
             "status": 200,
             "resolved_url": "https://github.com/ghostty-org/ghostty/blob/00c33eaf72af6c9b93d9fd8d54b6f7086612a95b/AI_POLICY.md",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "232ad6ce332bcbda01621bc24fbbca4de3479914bafc23b0f978f7c556a4deab"
+            "sha256": "0a823c710bbba95d7797987bf75a81bdbcc16ed3bd0a0da717c00d122e1dba03"
           },
           "titles": [
             "ghostty/AI_POLICY.md at 00c33eaf72af6c9b93d9fd8d54b6f7086612a95b · ghostty-org/ghostty",
@@ -1424,9 +1424,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-026-10658-6",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-10658-6?error=cookies_not_supported&code=b2fde5e0-a2ee-4539-ba8a-7d801781905a",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-10658-6?error=cookies_not_supported&code=5d8c8f01-6d32-44f6-bd12-5780f22480c2",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "3053997288d82a83441961d7b7cbbb5c973878e7500c7551d9e793bc5963642d"
+            "sha256": "0add4ed3de5f051b8c931b4121c471cd37a6095ffa41a1e44e9ca8d092e072ff"
           },
           "titles": [
             "An AI system to help scientists write expert-level empirical software",
@@ -1555,9 +1555,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-026-10658-6",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-10658-6?error=cookies_not_supported&code=cbbf9c26-824f-414d-b423-85901ba2d265",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-10658-6?error=cookies_not_supported&code=a1b6c4e1-2bf5-4cdb-8c42-248c8e3552cc",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "4bd71a86d5e705de446a10dd1f6476ea83c4157cfdf0172278bb84d9ead66d4c"
+            "sha256": "19c457955661b6ed6a883339e8195728db4633e9eb1f870f8c11c39674cd6a90"
           },
           "title_score": 0,
           "matched_title": null
@@ -1683,9 +1683,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-025-09922-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-025-09922-y?error=cookies_not_supported&code=3d7f824f-4ad9-4c5a-954c-78996e93329f",
+            "resolved_url": "https://www.nature.com/articles/s41586-025-09922-y?error=cookies_not_supported&code=e0c113f3-5267-4e9e-8654-6957d2d4b8d5",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "4729efda30fe528e0ead7be72baac97597c12935d9fc9d43e0b1374dee6c974d"
+            "sha256": "024d17d8a2d1ec8c4133160e8ce692acf5832008e065f4d9662db639ef9197fa"
           },
           "titles": [
             "Artificial intelligence tools expand scientists’ impact but contract science’s focus",
@@ -1738,9 +1738,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-025-09922-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-025-09922-y?error=cookies_not_supported&code=0bd3501d-b560-4671-bee7-bf13ceac7930",
+            "resolved_url": "https://www.nature.com/articles/s41586-025-09922-y?error=cookies_not_supported&code=a57914cb-5ea3-4d6b-8965-a2d56f790d44",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "eca98277da5a4602559540f09264c9c907391e575b3c3de13715624f452f7466"
+            "sha256": "83b321b97ba8db2a30239720d5f4d1ba1a27a773ef3a08bdad319eb943fbdf65"
           },
           "title_score": 0,
           "matched_title": null
@@ -1952,7 +1952,7 @@
             "status": 200,
             "resolved_url": "https://www.nber.org/papers/w35684",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "52d0f07bc3309cf11c5df5b36190a31363808806eaa11c2f8501eede30af2a47"
+            "sha256": "059016b50ac3e862e0bfe34fe11d863f4725304266206f7e709295367c9d5997"
           },
           "titles": [
             "Canaries in the Gold Mine: Early Productivity Gains from Artificial Intelligence Creating Organization Capital",
@@ -2028,7 +2028,7 @@
             "status": 200,
             "resolved_url": "https://www.techdirt.com/2026/06/09/ceos-who-think-ai-replaces-their-employees-are-just-bad-ceos/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "a0f19bfa0373fcc8b8dc1f6bb0f78466ed1bde614ad62a47fece16d6d4954627"
+            "sha256": "1c8a42ab77e14d9b48f569e72a5dddbbcaed910de0cefdf80d77c30b1b9503d2"
           },
           "titles": [
             "CEOs Who Think AI Replaces Their Employees Are Just Bad CEOs",
@@ -2131,9 +2131,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41599-026-07019-z",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41599-026-07019-z?error=cookies_not_supported&code=bf6d54ce-e27c-4013-ae66-afe0145dcc95",
+            "resolved_url": "https://www.nature.com/articles/s41599-026-07019-z?error=cookies_not_supported&code=2b149ed9-e660-486a-a362-a845be788d6b",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "f0be9ebc7202d3d509dfd747d5f6ccfa561f88dfbc8d63acde6003f973a34230"
+            "sha256": "a4463a833b6bb0915d8bcbf8e3c66e4c209e962bc4680af991c0892afcbaaecb"
           },
           "titles": [
             "ChatGPT’s impact on student learning outcomes: a meta-analysis of 35 experimental studies",
@@ -2186,9 +2186,9 @@
           "access": {
             "url": "https://doi.org/10.1057/s41599-026-07019-z",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41599-026-07019-z?error=cookies_not_supported&code=3ea070fd-a2d7-4b07-903c-5721421b22a7",
+            "resolved_url": "https://www.nature.com/articles/s41599-026-07019-z?error=cookies_not_supported&code=b2767844-e4a7-4545-a8af-7c8c6d098ca6",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "dbd38076c8ad158caa7d54c6939e1fdc6a8dda26f916f4ece76e37a2435d0ce8"
+            "sha256": "7cd658c9c2636165e7ba330e858e9b6287ad6556ab3f0031ee0b690365f200c4"
           },
           "title_score": 0,
           "matched_title": null
@@ -2293,7 +2293,7 @@
             "status": 200,
             "resolved_url": "https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "3d671b7fba04f2a1b63c154b9318285d0b2ffda50dbb93d57d1cc950b4f59c8f"
+            "sha256": "839dce85b47ebed7c07f84dace8a61e1e678fae453fdae1b2fd8007d7127625c"
           },
           "titles": [
             "Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify | Spotify Engineering",
@@ -2358,7 +2358,7 @@
             "status": 200,
             "resolved_url": "https://github.com/ghostty-org/ghostty/blob/22f9233a0f7b85747483ce713411c67be4643d8f/CONTRIBUTING.md",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "71bcc9bc120750a335c8c3ceff37c33b75da9af24eb54ae29683429f704b4d7b"
+            "sha256": "99d3bfe1ce88e58fd921e797e55ca9e61252d3135d29ddc2daf092a3624b3351"
           },
           "titles": [
             "ghostty/CONTRIBUTING.md at 22f9233a0f7b85747483ce713411c67be4643d8f · ghostty-org/ghostty",
@@ -2769,7 +2769,7 @@
             "status": 200,
             "resolved_url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "6916e0d95ba372d4973905d24bd5cc034815b02fb40f8283ae92162e9217e946"
+            "sha256": "7f21af7125385fd0af2c410e5a1381e89a117564dec0fbf73ee89a81dc1da062"
           },
           "titles": [
             "Does Working with AI Agents Change How Developers Code, Test, and Review?"
@@ -2826,7 +2826,7 @@
             "status": 200,
             "resolved_url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "479850ccce88ae5ffeb9c0213444084431f6e493b1792a6e9f0b3464b1ab199b"
+            "sha256": "68bb598a5e1b43d6e4a488726f587fdaa56867ee092207eeb1f645bb7cf655db"
           },
           "title_score": 0,
           "matched_title": null
@@ -2880,9 +2880,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1007/s10462-026-11665-9",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s10462-026-11665-9?error=cookies_not_supported&code=4181178d-3f8d-4d37-8097-8528ad2d8592",
+            "resolved_url": "https://link.springer.com/article/10.1007/s10462-026-11665-9?error=cookies_not_supported&code=e38e6884-b0e0-4ede-b41e-d91b0f843ec0",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "35d5be4594c3348046642004f23cecd1963480f0eaf279643217bab04440e5a7"
+            "sha256": "879ed010667493780378e991e78a70939980694566c5af0f2cdf04b74d26ab78"
           },
           "titles": [
             "Evidence of impact and interpretational limits of generative AI in STEM education: a systematic review and meta-analysis on cognitive learning outcomes",
@@ -2937,9 +2937,9 @@
           "access": {
             "url": "https://doi.org/10.1007/s10462-026-11665-9",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s10462-026-11665-9?error=cookies_not_supported&code=63e6fa87-f402-4d3a-969a-9a9979927a25",
+            "resolved_url": "https://link.springer.com/article/10.1007/s10462-026-11665-9?error=cookies_not_supported&code=5f4129b2-b228-4984-9fa7-9e15de3c7757",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "8dc625ab74abeed834b1826469970136ff7a62bf84d6895617b3afe5b28638d5"
+            "sha256": "f9a29848ff83042f1885b736cb286af7d3cfd7dcc689b16100e7a364875d4a6b"
           },
           "title_score": 0,
           "matched_title": null
@@ -3051,7 +3051,7 @@
             "status": 200,
             "resolved_url": "https://github.com/openai/NavierStokesAndEuler/tree/f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "8609ad3e21600e992a4a07adc30a3a1578cbc80e054bac8aaac74ca3c2e943f5"
+            "sha256": "36ea94a155cfb9dcc9a2d421c96eeb45a844e96320dcd7ec0809c7bb5e88ce84"
           },
           "titles": [
             "GitHub - openai/NavierStokesAndEuler at f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
@@ -3084,7 +3084,7 @@
             "status": 200,
             "resolved_url": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/56/Fragmented-Markers-Mixed-Results-A-Systematic-Review-of-AI-Coding-Assistants-and-De",
             "content_type": "text/html;charset=UTF-8",
-            "sha256": "e09e7515484292d9babdd6b0ee5a3d78c0af938df2bcd3d9c3b1bcb804332742"
+            "sha256": "9e2ae6b95107a08015dbb1f70c176e4934d068d025c24211268b3787fc010321"
           },
           "titles": [
             "Fragmented Markers, Mixed Results: A Systematic Review of AI Coding Assistants and Developer Productivity (ASE 2026 - Research Papers) - ASE 2026"
@@ -3260,7 +3260,7 @@
             "status": 200,
             "resolved_url": "https://github.com/SWE-bench/SWE-bench",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "ac4eed5a4b2436a0542e9d7a94dda9e745bee3c3bf83990b160446bfecde3075"
+            "sha256": "0f83d6b93c0019b979f87976ee273f41ca626e875f3bf48fcc06cd5d507943c2"
           },
           "titles": [
             "GitHub - SWE-bench/SWE-bench: SWE-bench: Can Language Models Resolve Real-world Github Issues?",
@@ -3524,7 +3524,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "add3c64ad0880cbe72a26bc67b582cf725770df2b1a335cd91f60e01bab5d2c0"
+            "sha256": "5f2cf3777229d9f56a156dab55a73ba2e6e4ec6cd709e4dd9a3a406a1a217824"
           },
           "titles": [
             "How AI is expanding what people do at work",
@@ -3572,7 +3572,7 @@
             "status": 200,
             "resolved_url": "https://www.nber.org/papers/w35143",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "d1f03646a6a7cc9ff2bb7fc7a213df59d63b62dc319bf3d76bc6dc24a6900cee"
+            "sha256": "212525f396c8bc22e6e9ea566cf4545a0c2b0a98416edbd7a976a3691e2947a4"
           },
           "titles": [
             "How Artificial Intelligence Shapes Science: Evidence from AlphaFold",
@@ -3721,9 +3721,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1186/s41239-026-00614-9?error=cookies_not_supported&code=38213fdf-ff11-48b9-a2ab-09c3d45101a0",
+            "resolved_url": "https://link.springer.com/article/10.1186/s41239-026-00614-9?error=cookies_not_supported&code=f86357eb-bae1-4591-a7fb-276a77ce0640",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "f18d004108d76e856059c3a2c5bd1ae4506e1f337653722b1e4b58e6bfcf84cb"
+            "sha256": "dcc07f714450481682bb0ae07cb438469dff12db02ac596b343611ac63f5e7ea"
           },
           "titles": [
             "Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation",
@@ -3768,9 +3768,9 @@
           "access": {
             "url": "https://doi.org/10.1186/s41239-026-00614-9",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1186/s41239-026-00614-9?error=cookies_not_supported&code=45713b34-d442-4f53-9940-86f4109fba8d",
+            "resolved_url": "https://link.springer.com/article/10.1186/s41239-026-00614-9?error=cookies_not_supported&code=fd0a403a-d3d9-4e6b-9ddf-b314f4797509",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "2442836c7e4672ff6c0fe631054b83f8c77a4e9135c9f67caa8e9d21cca41162"
+            "sha256": "194a9a9d38b060a944b76b47f5270c6239f0de08004d39fbc3f1f4e6af3aaab7"
           },
           "title_score": 0,
           "matched_title": null
@@ -3915,7 +3915,7 @@
             "status": 200,
             "resolved_url": "https://www.phoronix.com/news/Linus-Torvalds-Assoc-Array",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "8364c883ed0c2a713412172cf565be109f5b714b40445c3d912a374f9a2e8452"
+            "sha256": "0e56a99c24c1c9cd9dbc82092dc4d49708cca2c5f5b765019782673163f9def1"
           },
           "titles": [
             "Linus Torvalds \"Did What I Preach\", Used AI To Make Code Decipherable & Uncovered More Bugs",
@@ -4374,7 +4374,7 @@
             "status": 200,
             "resolved_url": "https://www.claymath.org/news/navier-stokes-announcement/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "e73aec9e8b6e13312b2076bfa5e11bd694bb1224f4ee46b3184577bbdea657c0"
+            "sha256": "b349ee3ea034ccd3e1e94322c6de45e7b3829634cc5a6f20552c83f34ccedae3"
           },
           "titles": [
             "Navier-Stokes Announcement - Clay Mathematics Institute"
@@ -4546,9 +4546,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-025-09833-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-025-09833-y?error=cookies_not_supported&code=ea3f2f71-21f1-4152-8433-adc5f4663703",
+            "resolved_url": "https://www.nature.com/articles/s41586-025-09833-y?error=cookies_not_supported&code=20aefe7c-b286-4ad2-9745-55e38bd163c7",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "8fbe0ad81480203e617aa84b3b9f47c114bd3ef224f885dd3fb5a22adc95f6b7"
+            "sha256": "253fc9ad6734bd5cf25d5ca04d5378333cf9bf87365357d9d9b448f00453c0ff"
           },
           "titles": [
             "Olympiad-level formal mathematical reasoning with reinforcement learning",
@@ -4671,9 +4671,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-025-09833-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-025-09833-y?error=cookies_not_supported&code=6c6f9723-8664-4a70-92bc-de0ec69fef25",
+            "resolved_url": "https://www.nature.com/articles/s41586-025-09833-y?error=cookies_not_supported&code=de2cdd53-8ee0-4e92-93cc-ab5571dc8b2e",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "7c4f8567af0deba194c215af5991ff6f0493b44b54983efe878ac6971e1b8feb"
+            "sha256": "34b17a7c8e3f8a56c14f84ebc758ada5695ee5c625f0b386703c21edea9f0c1e"
           },
           "title_score": 0,
           "matched_title": null
@@ -4697,7 +4697,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/navier-stokes-solution/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "5b0ae210b5d19fb9ff35dc99d6300118f19f427ae3a4c7fbe5b9c815def90091"
+            "sha256": "dcebaf5801c9515ea031902be71e1c4aa691e3468be945450bac69f1ed837d7f"
           },
           "titles": [
             "On the Navier–Stokes Millennium Prize Problem",
@@ -5086,7 +5086,7 @@
             "status": 200,
             "resolved_url": "https://fortune.com/2026/05/26/sam-altman-dario-amodei-walking-back-ai-jobs-apocalypse-prophecies-ipo/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "2668f1dd104f80eb5d810249987aa5c0670101921d6cf22e127ebd9729b2ba08"
+            "sha256": "438e588db2e5ae6ef434f21b6b584369ca9714d02898ca39fd6369906776a74f"
           },
           "titles": [
             "Sam Altman and Dario Amodei are both walking back their AI jobs apocalypse prophecies as they eye blockbuster IPOs | Fortune",
@@ -5165,7 +5165,7 @@
             "status": 200,
             "resolved_url": "https://finance.yahoo.com/sectors/technology/articles/sam-altman-says-ai-jobs-070000453.html",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "4cce7eff02d45970a0679824022234e80311eb507e2e4fb6ea8211e30f25fc8b"
+            "sha256": "f4514d643f25bf276449b693d013a46ae38ea81e92226c7f2faed0b54ba11bc5"
           },
           "titles": [
             "Sam Altman says the AI jobs apocalypse is not happening after all: 'Delighted to be wrong'"
@@ -5293,9 +5293,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-025-10072-4",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-025-10072-4?error=cookies_not_supported&code=fb434c0d-c4ae-47df-a337-8e476a38e3be",
+            "resolved_url": "https://www.nature.com/articles/s41586-025-10072-4?error=cookies_not_supported&code=ac06c6ca-ed7b-4b51-b4fc-4fd20578f964",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "39c4dd0e70e5744c508ea20d5c5e1239ce60454484d40f30fcd27c8e1a22e135"
+            "sha256": "98508c0fbfbb8b8d6fce3190a804bc4b744bfc5207b4041983fb6654985714c4"
           },
           "titles": [
             "Synthesizing scientific literature with retrieval-augmented language models",
@@ -5396,9 +5396,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-025-10072-4",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-025-10072-4?error=cookies_not_supported&code=adeea380-2e11-46c9-83de-27017b4f01ef",
+            "resolved_url": "https://www.nature.com/articles/s41586-025-10072-4?error=cookies_not_supported&code=03f51931-9f9a-4368-bdb6-f322e9cedd76",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "408573d3238fc0deae4bbe1372293756f8104ff7629d5555020e31384e7a5ff4"
+            "sha256": "37fa61f587cd0e675654f3f46696285e7ab75ac19bded553c0fe697d887cb1e5"
           },
           "title_score": 0,
           "matched_title": null
@@ -5422,7 +5422,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/ten-advances-in-mathematics/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "d3205dd585b86d6c9e6a46467a2982046a1e663f7ecb67d5e8ab3a53f00866d0"
+            "sha256": "e9a5b741ab00a2db7219c552834e6aa4019a6b315f1cafbe7ae371db213a23ad"
           },
           "titles": [
             "Ten advances in mathematics and theoretical computer science",
@@ -5548,7 +5548,7 @@
             "status": 200,
             "resolved_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "e6faeb8f75323bb378b4bd3da9e61f1a2de9dfeda106bc23f60505d0d9173b1f"
+            "sha256": "cb8fa34e8b4ad47248e00e90b9a3818efcb76daf32aa9c304f1b90ad67a0fadb"
           },
           "titles": [
             "The 2026 AI Index Report | Stanford HAI",
@@ -5953,7 +5953,7 @@
             "status": 200,
             "resolved_url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "7140e74c6004699f2fd2d9a864093ac44062225d4cb5b64c3e9ef34010e9bd94"
+            "sha256": "926913bf0eb9044692cd329191166064d1c9841317b6d209afaadf3e74e7625f"
           },
           "titles": [
             "The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks",
@@ -5987,7 +5987,7 @@
             "status": 200,
             "resolved_url": "https://www.techtarget.com/news/The-risks-of-AI-overreliance-in-software-engineering/833966/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "9086cfc995a04faca8a589edc2d2aaaba6404947b8f4bbea3dd7b43b07528879"
+            "sha256": "7e65d621a5ebb41decebfbf1eae26a72ee6eb759f7e726dc50089ed3abf30b64"
           },
           "titles": [
             "The risks of AI overreliance in software engineering",
@@ -6195,9 +6195,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-026-10265-5",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-10265-5?error=cookies_not_supported&code=20fb4340-8008-400f-b92b-625d6191538f",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-10265-5?error=cookies_not_supported&code=df3fddc8-4eef-4d79-858f-2a3f1e6856aa",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "734e62f80fc252fe2057531b5b6fee53b76b96ee5bc9c172b68b711299934266"
+            "sha256": "bfad07d430c1471ce938fbcbf180be1d8d948e5ca09eb9de0edc0e6b3c2eb07f"
           },
           "titles": [
             "Towards end-to-end automation of AI research",
@@ -6258,9 +6258,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-026-10265-5",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-10265-5?error=cookies_not_supported&code=2b132b33-b84c-4c01-b171-69e8730e5320",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-10265-5?error=cookies_not_supported&code=01781bd6-5a0c-4e9e-8bc6-a1c2df306d58",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "f83a579a15c6baf7668a411ab3ef0e0fa7ee7d939574f0f05d2488cff1b1666f"
+            "sha256": "71c7629e45ca9ffe003f2f2f650405fb269e1fa4d81162b5c835ade21cf7d342"
           },
           "title_score": 0,
           "matched_title": null
@@ -6316,7 +6316,7 @@
             "status": 200,
             "resolved_url": "https://fortune.com/2026/05/26/uber-coo-ai-spending-tokens-claude-code/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "96200a16002e38b61dfcc6c6897d72f46b2e10bc71f6709deaaa3dc43b94a2a8"
+            "sha256": "5e22e7e695343c16a2162842ecd03abd45c96544067ac9d5d9d339c2bb54f966"
           },
           "titles": [
             "Uber burned through its entire 2026 AI budget in four months. Now its COO is questioning whether it's worth it | Fortune",
@@ -6523,7 +6523,7 @@
             "status": 200,
             "resolved_url": "https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "1f8960e5489562de0d3b3349402341e0a0fc7f9fd89591d1bc4405e067fba0be"
+            "sha256": "173c1cc34e168fac5dfb5c734f3db8c149a32764a87b079234ad2be071cb8344"
           },
           "titles": [
             "What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI",
@@ -6679,7 +6679,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "dd8e67811bc4af1f4d18c216fab7816f8ec2674ce7c2c9e4c9d01bbc3833d91c"
+            "sha256": "6fa82682c74d929759f0fcdcf3c4fca0478137a41d8cf174d79717ee2b479924"
           },
           "titles": [
             "Why we no longer evaluate SWE-bench Verified",
@@ -6728,7 +6728,7 @@
             "status": 200,
             "resolved_url": "https://www.nber.org/papers/w35275",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "adcaf666ef864a3a91789a7036cd1beaefc00303e064c56cea18d226465e86b1"
+            "sha256": "26f55cc4e584f112be3aaf1bf652196dc667e3e0ce8bc5240561bfcd59508a15"
           },
           "titles": [
             "Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools",
@@ -7082,7 +7082,7 @@
             "status": 200,
             "resolved_url": "https://www.gitclear.com/ai_assistant_code_quality_2025_research",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "a7b9fdd5cb5f638e30aa33be49a256cd914b938e787107af88bac0121b466b5c"
+            "sha256": "cf46e33e5d4e6009b42a700fdd048fa88b5ced1984c9319fdea1075558b7c490"
           },
           "titles": [
             "AI Copilot Code Quality: 2025 Look Back at 12 Months of Data",
@@ -7873,9 +7873,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-025-09761-x",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-025-09761-x?error=cookies_not_supported&code=ecb4750f-8415-4c0a-9f23-44651d2d8065",
+            "resolved_url": "https://www.nature.com/articles/s41586-025-09761-x?error=cookies_not_supported&code=79acb85b-c5a7-4064-a1fe-fbae9f4f0632",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "2b153f96cafbe9a41537c6895ad3cde76a1031dea28579d32d675399387d7d86"
+            "sha256": "b33a6ef31e0d65a6878673e78f0714fd19313ee6fd3adb26074ec19397b1de85"
           },
           "titles": [
             "Discovering state-of-the-art reinforcement learning algorithms",
@@ -7938,9 +7938,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-025-09761-x",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-025-09761-x?error=cookies_not_supported&code=a306f47c-1467-4cf0-b040-6fec6712b120",
+            "resolved_url": "https://www.nature.com/articles/s41586-025-09761-x?error=cookies_not_supported&code=379f17a8-9bcd-404e-bcd9-49992c807ec7",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "be9b53689694f92810f970ba1fe5754efd75f2e11142c62c6b5ab97aca368f1e"
+            "sha256": "96beb44425480a51ff1067ca06ac98a55ed428415b1130f279a19d286a1b5cab"
           },
           "title_score": 0,
           "matched_title": null
@@ -7962,9 +7962,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1007/s10664-025-10658-6",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10658-6?error=cookies_not_supported&code=55895173-1264-478b-8ad5-a78bfea3f300",
+            "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10658-6?error=cookies_not_supported&code=79422857-76ac-4e77-abb1-3c9cf1829f62",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "5ea8a12334c96ed57e62be9e6715f83e1ed540239e496dca96fbb8256a3ace95"
+            "sha256": "afd6b01066183c09ff7bf9ec80483acd5ab875711b59e9e40261587f8a47e65c"
           },
           "titles": [
             "Do LLMs consider security? an empirical study on responses to programming questions",
@@ -8018,9 +8018,9 @@
           "access": {
             "url": "https://doi.org/10.1007/s10664-025-10658-6",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10658-6?error=cookies_not_supported&code=2e72299b-5966-4790-bed1-2ce5870a5296",
+            "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10658-6?error=cookies_not_supported&code=51e64ccd-763a-473f-860c-5d0a88508d72",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "004f147fc4b2f5cc7477e27fb340b2c8b37f1b958f283ef2185fa0612c41325b"
+            "sha256": "d51be5b670f7579f858410e75a23f89aaaa0097250e63761298c48c2cc8f1a25"
           },
           "title_score": 0,
           "matched_title": null
@@ -8452,7 +8452,7 @@
             "status": 200,
             "resolved_url": "https://www.cambridge.org/core/elements/abs/generative-ai-in-computer-science-education/0A22106CBD7FCB391FD120C56E21420F",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "404b6bd7ecd65a7cf52355827736c9f62eaec31042012749d515336905d8aa58"
+            "sha256": "5506c5fd6cff0463e9a07fcabd7f913be275d1a70456a989903c1e8e29c942f7"
           },
           "titles": [
             "Generative AI in Computer Science Education: Challenges and Opportunities",
@@ -8510,7 +8510,7 @@
             "status": 200,
             "resolved_url": "https://www.cambridge.org/core/elements/abs/generative-ai-in-computer-science-education/0A22106CBD7FCB391FD120C56E21420F",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "69a3247b7d4b4e087f1bc82e002fd581f3599a12bcb33ba5a611f596cdba3ebb"
+            "sha256": "511f9d91748f80b52aab4735ff5668832156b2d27734c038d51a4255606b3157"
           },
           "title_score": 0,
           "matched_title": null
@@ -8594,7 +8594,7 @@
             "status": 200,
             "resolved_url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "ff070f2fbfdebd090b5cabc816533e36d9b0604700b9d5f40bc4c54126438222"
+            "sha256": "1fdbfd40edea9552660470420cb5969c3a5e7b5d68cc2db861655416e6724f36"
           },
           "titles": [
             "How AI is transforming work at Anthropic",
@@ -8658,7 +8658,7 @@
             "status": 200,
             "resolved_url": "https://conf.researchr.org/details/icse-2025/icse-2025-software-engineering-in-practice/26/How-much-does-AI-impact-development-speed-An-enterprise-based-randomized-controlled-",
             "content_type": "text/html;charset=UTF-8",
-            "sha256": "ab5375e39293dabc2d93709c6e0905d3d0680d20b2c34893f0e69e0bc8679e36"
+            "sha256": "9e5b17576f693d2af43f475ec8b0e3de45a7071810f82d6914f9e517cdd51324"
           },
           "titles": [
             "How much does AI impact development speed? An enterprise-based randomized controlled trial (ICSE 2025 - Software Engineering in Practice (SEIP)) - ICSE 2025"
@@ -8955,9 +8955,9 @@
           "access": {
             "url": "https://doi.org/10.1007/s10664-025-10735-w",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10735-w?error=cookies_not_supported&code=8eb02121-ec20-4c41-a18c-e67bb281a322",
+            "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10735-w?error=cookies_not_supported&code=8a1bb782-9777-4388-80df-91887751747c",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "2379ac7f0614f69f6d6c5ddb659c37b37916c07bdf7801ebad4fd88c9891b286"
+            "sha256": "e6749e44974440cf9e115bfbd7a105bc47749ff296ede3940355af87d20b160b"
           },
           "title_score": 0,
           "matched_title": null
@@ -8981,7 +8981,7 @@
             "status": 200,
             "resolved_url": "https://www.sonarsource.com/resources/library/owasp-llm-code-generation/",
             "content_type": "text/html",
-            "sha256": "50e06e3d40fc20b7e2559dcd46d997728c3005a6ea1e1b870d489bcf0b0126cb"
+            "sha256": "222019f8f3ae702d9fab17cded8643f96dad9dd5b747e566e55293d62d282e48"
           },
           "titles": [
             "OWASP LLM Top 10 | AI Code Generation Security Risks",
@@ -9255,9 +9255,9 @@
           "access": {
             "url": "https://doi.org/10.1007/978-981-95-3537-8_9",
             "status": 200,
-            "resolved_url": "https://link.springer.com/chapter/10.1007/978-981-95-3537-8_9?error=cookies_not_supported&code=4718c0af-9a2b-4375-80b9-a18c6cec3df2",
+            "resolved_url": "https://link.springer.com/chapter/10.1007/978-981-95-3537-8_9?error=cookies_not_supported&code=b8c8ca7c-54d8-4979-b9d7-344601aa8ef8",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "652d5f6d65b54b19260af17afda3a9f53760f21e84fb18c2c6719a0c4c2f4b25"
+            "sha256": "dddf311ba5b18dca5eaed2ce882b8146b5a836ad12cdd19c93d5a966d7b65ce1"
           },
           "title_score": 0,
           "matched_title": null
@@ -9438,7 +9438,7 @@
             "status": 200,
             "resolved_url": "https://www.nber.org/papers/w33777",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "8ea64753ee63febce3fe1cdf22ccf1904b28efaef254d9972ecb0bc8c81d3339"
+            "sha256": "25651f46ecde4eafb8e4beeab8cc49fe1c94c8360c2b3aaad2bc4a9d39d598f2"
           },
           "titles": [
             "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI",
@@ -9879,7 +9879,7 @@
             "status": 200,
             "resolved_url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "0faa506599275f2982a5899973cfb32dec1b8a36ee75d43617fc6aa22b838c63"
+            "sha256": "24c61d2b71af6608406dd002c76ce447a493b88724f0d8b512484de8a5bd2730"
           },
           "titles": [
             "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
@@ -10112,9 +10112,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-024-07566-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=9ffeb57a-7a1b-4b4b-8416-9a3af9492bf7",
+            "resolved_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=40494685-292f-4c69-9c1d-993aadead236",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "a31fc434eec0507e64b169cb640f2d5c32a566a6ad43153d06c81bea5c75f432"
+            "sha256": "cf00c973c1b4bc9e2c1ab40370ac10d63d026c6876b4dc4b9ffdce32232b0642"
           },
           "titles": [
             "AI models collapse when trained on recursively generated data",
@@ -10171,9 +10171,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-024-07566-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=fa675146-066b-468a-bde2-2067b698af3c",
+            "resolved_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=8eb73080-bb6e-4435-84bd-68fd7c3b00bd",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "6316fa1da1abdc92c194873ab7291853ccd1dc33a00fcf895c359a97ba4138d2"
+            "sha256": "4acbc144bd6e759677490db66ce318d70301938f8e3ca8f174956f764c2b302e"
           },
           "title_score": 0,
           "matched_title": null
@@ -10195,9 +10195,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-024-07146-0",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-024-07146-0?error=cookies_not_supported&code=a950bb8d-72ce-4a22-a0a3-356a56170d06",
+            "resolved_url": "https://www.nature.com/articles/s41586-024-07146-0?error=cookies_not_supported&code=699ad319-8ae3-4fe0-98c9-5643e8ab564d",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "5494f4c6a2cf76ca4767f9d94b8506c47fd0e498ca31076786e3dbcbb2c2b221"
+            "sha256": "a6c4ae48f9031d5db199b44fd32ca47b22473e40dc916b603e816639d8d3bd1e"
           },
           "titles": [
             "Artificial intelligence and illusions of understanding in scientific research",
@@ -10246,9 +10246,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-024-07146-0",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-024-07146-0?error=cookies_not_supported&code=f2c127df-0469-4456-bd44-583c2d92c038",
+            "resolved_url": "https://www.nature.com/articles/s41586-024-07146-0?error=cookies_not_supported&code=292c8b6a-8469-4be8-92b2-29f85ea6d544",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "32024c9bc54d5acfedcaca83f3f71f4a94e56684705120b6633eeb6038d71e48"
+            "sha256": "c527dd05424ba14b84748bc2e8afb7c0bf7a49c86cb445c6bc2d695e3412d925"
           },
           "title_score": 0,
           "matched_title": null
@@ -10353,7 +10353,7 @@
             "status": 200,
             "resolved_url": "https://www.sei.cmu.edu/blog/generative-ai-and-software-engineering-education/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "61c7db7d6bba06fe896d31ce4a83780a0b65df570d5a9820bba7c4195ee20629"
+            "sha256": "b691f7b321c5663edc0812c927d773af01c52d4bcb7ea4fd277383f97a6d65ae"
           },
           "titles": [
             "Generative AI and Software Engineering Education | CMU Software Engineering Institute",
@@ -10410,7 +10410,7 @@
             "status": 200,
             "resolved_url": "https://www.sei.cmu.edu/blog/generative-ai-and-software-engineering-education/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "65718c517cee5224501dfa3df7e135a45265e56afaae0b8d6ac105c89427c2b1"
+            "sha256": "36e0fe6c99641795f24aaf5c0be89652d07cb84075aa9047bf22e736b2966377"
           },
           "title_score": 0,
           "matched_title": null
@@ -10485,7 +10485,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/introducing-swe-bench-verified/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "a0b35dc0777540ebeccea3af35d7cd88bbc3b620f06a0044244096a7f860981c"
+            "sha256": "11e964d2ef35739e677af3470a8573e674c5b7418944418efc0780e10f4320bf"
           },
           "titles": [
             "Introducing SWE-bench Verified",
@@ -10738,9 +10738,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-023-06924-6",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-023-06924-6?error=cookies_not_supported&code=d0b7bf8e-8be1-46f2-9b8d-dd6bb22ae8ab",
+            "resolved_url": "https://www.nature.com/articles/s41586-023-06924-6?error=cookies_not_supported&code=f02f2e15-8d44-4384-b778-fa97569ef593",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "27cd60d6693ae4ae8de4a51983b4e70c501ea7feee888c73a1ed3015b71a91c6"
+            "sha256": "640e02d80e9c5e741ba81f918cbff93b1f37bb9632fb436cba36fecff618e55f"
           },
           "titles": [
             "Mathematical discoveries from program search with large language models",
@@ -10809,9 +10809,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-023-06924-6",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-023-06924-6?error=cookies_not_supported&code=17d4ebfb-758d-4605-a80f-dac6a31fdf71",
+            "resolved_url": "https://www.nature.com/articles/s41586-023-06924-6?error=cookies_not_supported&code=e78a9698-8c1e-403e-b6ec-bfceeec28696",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "3b920fc8ecdfc238b3c1dc464afc846320637164b8aedaa51850b78bf4179f27"
+            "sha256": "e6f3c5a2d2ca3470f2d2401545d3903920f5ea3d0beaf7307d4c28a940120f88"
           },
           "title_score": 0,
           "matched_title": null
@@ -11101,9 +11101,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-021-03819-2",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=e5952804-70ea-4d97-98b7-6a4a284d86d2",
+            "resolved_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=a2422240-ce3f-4f4d-9fef-7d1f496f048e",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "614e480b7a7b9978460cb8dfdf8a809ca68ed3b7b122a51ae6bac06871b7a9a4"
+            "sha256": "d3b8001b3e793ebfa8aec3607ffbc74fe43a59c2c2c1067654d4215145496a2c"
           },
           "titles": [
             "Highly accurate protein structure prediction with AlphaFold",
@@ -11216,9 +11216,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-021-03819-2",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=53188df2-b23a-49cf-8813-f349aaa7f63d",
+            "resolved_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=a95c8893-a6a8-4670-b46f-ec77f6e3ac13",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "a9847d3fa6a7cfe45a8badf43fca23c42216ae4e0eb6b18f2e592a997e356ae0"
+            "sha256": "b1e5f3e32aced92763d7cc911bbd98b1f939fc1c10d9e27507c7953e29bbd683"
           },
           "title_score": 0,
           "matched_title": null
@@ -11300,9 +11300,9 @@
           "access": {
             "url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6",
             "status": 200,
-            "resolved_url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6?error=cookies_not_supported&code=a0e3d262-68e1-4d4f-8bec-c154b8868de8",
+            "resolved_url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6?error=cookies_not_supported&code=002a98e3-2717-4fe5-8f84-06685a6f3054",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "542478fb8f3e590ef049bb2faff17074e70bea3b4c208e33b65e3025f3f6773d"
+            "sha256": "4ce5cfa7f3f1c21010cb61878be8a3e3d04351e761e90b71971764838f663986"
           },
           "titles": [
             "Rethinking Productivity in Software Engineering",
@@ -11341,9 +11341,9 @@
           "access": {
             "url": "https://doi.org/10.1007/978-1-4842-4221-6",
             "status": 200,
-            "resolved_url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6?error=cookies_not_supported&code=db221df4-5b2e-41c9-bde3-72eb07d9e256",
+            "resolved_url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6?error=cookies_not_supported&code=fef787ef-7f6b-44ae-b9ab-94ab16179192",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "fa72d75f8587deb7d26bb60635f515fcb36d57d55c60ad0361960e64d5cc8bee"
+            "sha256": "05eb31241b0def64e91e54c28510d384aadcfa0c0da647c04b6473f6385adc04"
           },
           "title_score": 0,
           "matched_title": null
@@ -11401,7 +11401,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/how-agents-are-transforming-work/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "6c056a4130cddb1a457d9434047c90227dd0a53ee26674e99a8f86ce9de38665"
+            "sha256": "a022c51af519bc032acdc889269038abee54ea237e9743924e148390879c5240"
           },
           "titles": [
             "How agents are transforming work",
@@ -11434,7 +11434,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/scientific-computing-agentic-ai/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "10e9ec491981fcbb135283291e45122b1ed7a2140ce0c3127ef8f2e79c8f063a"
+            "sha256": "2e61a6f7196c05b58f9c9d20123573a0c950ff8e6ee37168220a27b8e007f517"
           },
           "titles": [
             "Scientific computing in the age of agentic AI",
@@ -11612,7 +11612,7 @@
             "status": 200,
             "resolved_url": "https://www.mdpi.com/2075-4698/15/1/6",
             "content_type": "text/html;charset=utf-8",
-            "sha256": "44cd9819fbcd9dccfc18a10fe637a333dc652530a7d4159e197ce10e5a60ec55"
+            "sha256": "06391edfb7708b58ec63cfe3b0a389352604a4e8d07a357ccf96220ebd664cb9"
           },
           "titles": [
             "AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking"
@@ -11897,7 +11897,7 @@
             "status": 200,
             "resolved_url": "https://access.redhat.com/security/cve/cve-2026-119618",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "a93d18bb921a4c571802b0024827eeb4da69c29d8e22c15eb2ff41ceccae9931"
+            "sha256": "0f691abe30eeb9bda8592c7f7a6d0c7489602dfc302979f3a06bb42d634ff18f"
           },
           "titles": [
             "CVE-2026-119618",
@@ -11942,20 +11942,25 @@
         {
           "access": {
             "url": "https://github.com/icing/mod_h2/blob/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md",
+            "status": 503,
+            "error": "HTTP Error 503: Service Unavailable"
+          },
+          "title_score": 0,
+          "matched_title": null
+        },
+        {
+          "access": {
+            "url": "https://raw.githubusercontent.com/icing/mod_h2/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md",
             "status": 200,
-            "resolved_url": "https://github.com/icing/mod_h2/blob/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md",
-            "content_type": "text/html; charset=utf-8",
-            "sha256": "548d80fc80180c645493d3c5f086a22a21a22ff24dd76f368dfc6c254896e182"
+            "resolved_url": "https://raw.githubusercontent.com/icing/mod_h2/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md",
+            "content_type": "text/plain; charset=utf-8",
+            "sha256": "0c1576b47fdf9177fa966d15fd2eb69776a72906f9f96025ba66107d5b4d8c64"
           },
           "titles": [
-            "mod_h2/README.md at f1417a5d8ac478273aba14ffc591b46e321085b1 · icing/mod_h2",
-            "README.md",
-            "mod_http2 - http/2 for Apache httpd",
-            "mod_h2/README.md at f1417a5d8ac478273aba14ffc591b46e321085b1 · icing/mod_h2 · GitHub"
+            "mod_http2 - http/2 for Apache httpd"
           ],
-          "authors": [],
-          "dates": [],
-          "doi": "",
+          "retrieval_method": "official-github-raw-file",
+          "bound_source_url": "https://github.com/icing/mod_h2/blob/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md",
           "title_score": 1.0,
           "matched_title": "mod_http2 - http/2 for Apache httpd",
           "identity_basis": "primary/registry title match"
@@ -12122,7 +12127,7 @@
             "status": 200,
             "resolved_url": "https://github.com/omacom/omarchy-mac/tree/667500c5eefab78424af66350f5ea7bf40fdede6",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "314814e938d8e90777e6afb9a2ecb2c8c1eb4fb7283538b995debf8cdb60a44b"
+            "sha256": "278797cedf911d78552e164fa4b89a3da0fbe64d99c1e2612cf5401a0ff07247"
           },
           "titles": [
             "GitHub - omacom/omarchy-mac at 667500c5eefab78424af66350f5ea7bf40fdede6",
@@ -12204,7 +12209,7 @@
             "status": 200,
             "resolved_url": "https://github.com/AsahiLinux/m1n1/commit/ce2b8a43cea4220b602af1005dc9dbfc59c9624e",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "eaf2d98eb5edcab2358e74dbb16432387cd3ea78e50f95fb5a4e4fc09f084a4a"
+            "sha256": "abbba2436e6c3a9ad4f65ee362691d03f18c107b9901c9e0ef623530653c4940"
           },
           "titles": [
             "all: Relicence under the terms of the GNU General Public License v2 · AsahiLinux/m1n1@ce2b8a4",
@@ -12253,7 +12258,7 @@
             "status": 200,
             "resolved_url": "https://opensource.org/license/mit",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "3ec68237bd109842bc1a42eb936331747b247f3ffe81777ce869e9888ed7ff7d"
+            "sha256": "2e4c3773bb20b044b2c9425bc0e172b7f859b8b674bbbb22bc801002a6545a17"
           },
           "titles": [
             "The MIT License",
@@ -12285,7 +12290,7 @@
             "status": 200,
             "resolved_url": "https://www.theregister.com/software/2026/09/17/omarchy-gains-185m-in-backing-fresh-converts-and-fierce-critics/5296780",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "5fcc6bbf64b6175d6373e3c54abc8174a5a956b4c1457cb569963d8b9f2d2e7e"
+            "sha256": "3ed602d97068b5abe10f584d3ddf6aecf29c039f7b8d132b84ccb9499314191f"
           },
           "titles": [
             "Omarchy gains $18.5M in backing, fresh converts – and fierce critics",
@@ -12316,8 +12321,8 @@
             "url": "https://gizmodo.com/universities-are-giving-up-on-trying-to-detect-ai-cheating-2000838311",
             "status": 200,
             "resolved_url": "https://gizmodo.com/universities-are-giving-up-on-trying-to-detect-ai-cheating-2000838311",
-            "content_type": "text/html; charset=UTF-8",
-            "sha256": "4f702c5fc73a89f21a9dab09c4d6f250746354e11afa60069835c8fba73d4fe9"
+            "content_type": "text/html",
+            "sha256": "d03aa6ffcfbe040d62685c7ff3990807b80de16294ae215bcf7dea216a1a7f03"
           },
           "titles": [
             "Universities Are Giving Up on Trying to Detect AI Cheating",
@@ -12330,7 +12335,28 @@
           "matched_title": "Universities Are Giving Up on Trying to Detect AI Cheating",
           "identity_basis": "primary/registry title match"
         }
-      ]
+      ],
+      "alternative_review": {
+        "id": "yildirimassessment2026",
+        "method": "local-chrome-native",
+        "release_month": "2026-11",
+        "checked_at": "2026-11-30T21:44:28+00:00",
+        "source_url": "https://gizmodo.com/universities-are-giving-up-on-trying-to-detect-ai-cheating-2000838311",
+        "source_fingerprint": "3e9e8db10192d058676cff27cb454f78b9df994ff5328acbd39a92ebd7e0cdfa",
+        "reviewer": "Codex (AI-assisted local Chrome inspection)",
+        "outcome": "identity-confirmed",
+        "observed": {
+          "title": "Universities Are Giving Up on Trying to Detect AI Cheating",
+          "authors": [
+            "Yildirim, Ece"
+          ],
+          "publication_date": "2026-11-11",
+          "resolved_url": "https://gizmodo.com/universities-are-giving-up-on-trying-to-detect-ai-cheating-2000838311"
+        },
+        "scope": "Publisher headline, Ece Yildirim byline, November 11, 2026 3:10 PM ET timestamp, accessible article body and outgoing primary-report link inspected through native Chrome accessibility output.",
+        "notes": "Supplementary deployment-time observation after GitHub's hosted audit received HTTP 403. The article distinguishes assessment reform from reliable AI detection. Linked reports were not re-appraised in this inspection; this receipt does not verify their scientific conclusions. The tagged November publication files remain immutable.",
+        "scientific_correctness_verified": false
+      }
     },
     {
       "id": "ofsassessment2026",
@@ -12349,7 +12375,7 @@
             "status": 200,
             "resolved_url": "https://www.officeforstudents.org.uk/publications/making-ai-work-for-students-reflections-on-institutional-practice/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "15690363565f6e604897a080cecc4f66b107689fefe832efb6e18f4503c1a18b"
+            "sha256": "f323110a145332ffb7188fc1fd73880dd2c78b56dc228f4d604336e441b033f4"
           },
           "titles": [
             "Making AI work for students: reflections on institutional practice - Office for Students",
@@ -12383,9 +12409,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1007/s40979-026-00226-w",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00226-w?error=cookies_not_supported&code=c626fa50-944c-41ae-bef7-6a1a4077a4bf",
+            "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00226-w?error=cookies_not_supported&code=96148daa-1bfa-4e06-b07c-4c2705feb709",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "30aaa3cbbf9fd40d521106de613e3055bf3de98839b6bc81fac5f4efc7fd914b"
+            "sha256": "929f6fc0496f4aed44459c395d3cd17a88a2a1b9f8aa9ccd824fd5fa258ac914"
           },
           "titles": [
             "Who wrote this? Evaluating the reliability of AI detection tools in higher education",
@@ -12434,9 +12460,9 @@
           "access": {
             "url": "https://doi.org/10.1007/s40979-026-00226-w",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00226-w?error=cookies_not_supported&code=f0335dff-c84d-423d-a1ed-01ecd69523d7",
+            "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00226-w?error=cookies_not_supported&code=e8ea0950-0c94-4d92-a0ab-ccfe09888140",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "831cd436b31b7cc7d3ae8ba02fecabd31efbb819ff8f60c1d40d5c4b32e8c592"
+            "sha256": "d9b203e2bb0dfa9ebfddbcf14f04b8eab45ea15c02f628ed85f267099e3c8484"
           },
           "title_score": 0,
           "matched_title": null
@@ -12458,9 +12484,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1007/s40979-026-00236-8",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00236-8?error=cookies_not_supported&code=4edc4aa6-7c52-4983-99e8-b6c54f3be831",
+            "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00236-8?error=cookies_not_supported&code=8a84b103-f92f-42ea-807d-768273430f0b",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "e3ae82aa0696ecb1d77b143ffa84837df7b387b5ca6fcd321ad7497ece35a41c"
+            "sha256": "73bbe2de1f4dd96f68f0135a62d2696ce583314fb55ae7853dbd5adadea276b0"
           },
           "titles": [
             "Correction: Who wrote this? Evaluating the reliability of AI detection tools in higher education",
@@ -12509,9 +12535,9 @@
           "access": {
             "url": "https://doi.org/10.1007/s40979-026-00236-8",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00236-8?error=cookies_not_supported&code=84c45215-9ba1-493c-8107-ee2a3a8570f8",
+            "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00236-8?error=cookies_not_supported&code=8c74289c-4c29-4910-a22e-863008ace6ca",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "cd341f0e510a02d2c0c7f958c6796c0863525b11e55a223d5f6e3e26dcc7fd1c"
+            "sha256": "70a44fd99bc40c8200222e0abcadba670fb0a8343f6a82d855de5bccbde62487"
           },
           "title_score": 0,
           "matched_title": null
@@ -12533,9 +12559,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1186/s41239-024-00487-w",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1186/s41239-024-00487-w?error=cookies_not_supported&code=0dea5eed-220d-43ca-a1f3-fd201af425c9",
+            "resolved_url": "https://link.springer.com/article/10.1186/s41239-024-00487-w?error=cookies_not_supported&code=414b06d0-0922-46a2-b3e8-35982646edcd",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "3457b3b1d932c72babd29953dcd2da5e47105bb7b8209ead61abda67ed0dd5ee"
+            "sha256": "cc9f6db2b78da6daa506b874e33dc35fe5bf2a85705e9a2a8d0769c3a73d99cc"
           },
           "titles": [
             "Simple techniques to bypass GenAI text detectors: implications for inclusive education",
@@ -12592,9 +12618,9 @@
           "access": {
             "url": "https://doi.org/10.1186/s41239-024-00487-w",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1186/s41239-024-00487-w?error=cookies_not_supported&code=10a5d3a7-d48e-4ab6-8ad2-e3b0a7a56e53",
+            "resolved_url": "https://link.springer.com/article/10.1186/s41239-024-00487-w?error=cookies_not_supported&code=9702e52f-9bcf-4256-81cb-bc885d55543b",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "1103959060e2212d919e037ab7283f2f44053f1936c56045beccef6ba7b2cade"
+            "sha256": "044780ae5dd49daba631bde4acdd29b4d37f949677286ff81818b989ea8bf49a"
           },
           "title_score": 0,
           "matched_title": null
@@ -12684,7 +12710,7 @@
             "status": 200,
             "resolved_url": "https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat",
             "content_type": "text/html;charset=utf-8",
-            "sha256": "41f6e0cec62e3c4abb9938260508ae37f30ddc26dbce0974d120baa169cee499"
+            "sha256": "f2c713d28d4d2394bd8d77242ddda42130780195b93e35cde142f7e5197cc1e6"
           },
           "titles": [
             "Mayor Mamdani and Chancellor Samuels Put Students First with Nation’s Broadest Generative AI Moratorium in Schools",
@@ -12753,9 +12779,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41562-026-02566-6",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41562-026-02566-6?error=cookies_not_supported&code=e1783f36-d1df-4f32-b818-6bf0bd4b4a80",
+            "resolved_url": "https://www.nature.com/articles/s41562-026-02566-6?error=cookies_not_supported&code=9cf2c053-2bf1-42a2-8187-ae485a9173ff",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "9a06910e9bca03b844315a60103b1eb7ba69f475a893b222f04f9354b7e57b1e"
+            "sha256": "0610d32c113a9e2e99485a46ea9bcad1bbfe69cdaf101cb8ddda8feeb5e08d0a"
           },
           "titles": [
             "Generative AI and the temporary upskilling of knowledge workers",
@@ -12815,9 +12841,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41562-026-02566-6",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41562-026-02566-6?error=cookies_not_supported&code=6a099ee1-5612-485d-a2f5-d01c814ae154",
+            "resolved_url": "https://www.nature.com/articles/s41562-026-02566-6?error=cookies_not_supported&code=e6411125-e11b-4b59-853b-3c15561f3396",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "03a9f833b0f20c40afc48307554a64163001b1deaa3bf264967107cfa679ddeb"
+            "sha256": "ea8d42da336466f14ca771367e77239720a6de7ff00fe24d477cfda759f31b6b"
           },
           "title_score": 0,
           "matched_title": null
@@ -12855,9 +12881,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-026-11228-6",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-11228-6?error=cookies_not_supported&code=03268a19-70e7-41f4-b702-e10bed8f1c01",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-11228-6?error=cookies_not_supported&code=035966ae-701b-4b6a-9e13-7b9a59e4caad",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "f34b8e2612a72b1389c3b0b9e2a2623ebe467089620e7ec5940b68bfbecf4479"
+            "sha256": "cc5ed76ff2ea6691dc790591c30afd4072c21e8e6d03a2837fd12b4f22d6e113"
           },
           "titles": [
             "An AI-native experimental laboratory for autonomous biomolecular operations",
@@ -12932,9 +12958,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-026-11228-6",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-11228-6?error=cookies_not_supported&code=045696ac-88c5-4162-bf58-f79ab43ac668",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-11228-6?error=cookies_not_supported&code=f239a444-53e8-4468-bcd1-528b09453073",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "e572e7d122b7b1cac33fd6e0eb9f52938c20d4894bde487b75e6b288dc62471b"
+            "sha256": "af5fac06fb3b03618fa62680c77121a34933943897d1c4cc04948954d0331f20"
           },
           "title_score": 0,
           "matched_title": null
@@ -12972,9 +12998,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1007/s11192-026-05792-x",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s11192-026-05792-x?error=cookies_not_supported&code=d434e8ef-ca44-4141-b4b4-2329175fbc9f",
+            "resolved_url": "https://link.springer.com/article/10.1007/s11192-026-05792-x?error=cookies_not_supported&code=b12b3563-bf24-4d0f-893b-13550fc9ee62",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "d16fa11758141037ea7dd1564c183cf8f78f85ad02bccd034179a9aca7e27e91"
+            "sha256": "30cf8e07af1f5f746c399e8ab315d6ee3f7526f756a28e1dc26cfac8a8d66f2f"
           },
           "titles": [
             "Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals",
@@ -13020,9 +13046,9 @@
           "access": {
             "url": "https://doi.org/10.1007/s11192-026-05792-x",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s11192-026-05792-x?error=cookies_not_supported&code=e259798a-f378-4400-87d6-8c24c2d059c0",
+            "resolved_url": "https://link.springer.com/article/10.1007/s11192-026-05792-x?error=cookies_not_supported&code=940ea6e7-e9ec-42a1-9ec6-94bb55bb7d28",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "6453f80af2a9c6ce71929dc0a0915d9a958582c00a35796b1f281a64a297b8b7"
+            "sha256": "e278625e2a20e172c5b991972a1846161e58bb389c1350a66305b42129e94ab1"
           },
           "title_score": 0,
           "matched_title": null
@@ -13044,9 +13070,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41598-026-78289-5",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41598-026-78289-5?error=cookies_not_supported&code=5e009384-3753-4304-a874-19cdb9631a88",
+            "resolved_url": "https://www.nature.com/articles/s41598-026-78289-5?error=cookies_not_supported&code=4d06314e-c3e4-46cd-87c7-53b117f4bda3",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "1263c06d45afb2a4bb2d79b1eecf66ba79c6b62188b5817f0ea0a7793ba8b53a"
+            "sha256": "823da00c1d9c49fca2fae039d347b14043c1201b577bcdc9600905cf58d40704"
           },
           "titles": [
             "Storying digital well-being and quality of life in Ghanaian adult learners’ use of generative AI",
@@ -13098,9 +13124,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41598-026-78289-5",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41598-026-78289-5?error=cookies_not_supported&code=f2020ca4-f939-49cd-afd4-5120b677f1a9",
+            "resolved_url": "https://www.nature.com/articles/s41598-026-78289-5?error=cookies_not_supported&code=5118acfb-60e2-444a-84cc-f7c2dcd2db9d",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "2750bb904270314ff4d04c2075d3d591cae49309c9f2be41ad8932a07431b977"
+            "sha256": "5a659c9e89c444785e0dada6d13357d8ab65af9cd4a5d8576ba545434f09c026"
           },
           "title_score": 0,
           "matched_title": null
@@ -13124,7 +13150,7 @@
             "status": 200,
             "resolved_url": "https://www.nber.org/papers/w36003",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "9c4d6c12bd1a5c48145aa7c8920571d5cef3ef3b3077f1667c02b0389865f812"
+            "sha256": "fce79a959396dd7224d92761f3a849ed06c07a85b49037882b8124519a3fd44b"
           },
           "titles": [
             "AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains",
@@ -13177,8 +13203,10 @@
         {
           "access": {
             "url": "https://doi.org/10.3386/w36003",
-            "status": null,
-            "error": "The read operation timed out"
+            "status": 200,
+            "resolved_url": "https://www.nber.org/system/files/working_papers/w36003/w36003.pdf",
+            "content_type": "application/pdf",
+            "sha256": "ef9d3fd42db8cbcbbaf9f08108f1547af3f5c8003e495d388f0ea6ce9560bb53"
           },
           "title_score": 0,
           "matched_title": null
@@ -13543,7 +13571,7 @@
             "status": 200,
             "resolved_url": "https://www.gallup.com/workplace/713063/ai-workplace-productivity.aspx",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "b5fd000595bb8bb27d3ece94c6c1642e56a7517d235a29cc56ddba656ce3ca6f"
+            "sha256": "773ddf30df7fee524d0801f1acadfdf67019a9c2a7acd0745681dd7d280d8b97"
           },
           "titles": [
             "AI and Workplace Productivity: What Leaders Need to Know",
@@ -13666,7 +13694,7 @@
             "status": 200,
             "resolved_url": "https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "31a81a9fc7ac38375082bd04c07696067b17de81373ec46a95bedcbd33044f27"
+            "sha256": "1f538e8b14474966438934b65cf43f24be60a4550ac03d0aaf8356b3a4dbb4dc"
           },
           "titles": [
             "Formalizing Julia in Lean (and finding 400+ bugs in Base)",
@@ -13814,7 +13842,7 @@
             "status": 200,
             "resolved_url": "https://www.zdnet.com/tech/alpine-linux-openssh-patch-flaw/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "1030059efaf8dd57c0c7c00ab831359a63c064fac689ef5508fdebcdf0da0903"
+            "sha256": "e6afb0960ff8ab5f77dacc51c72da4e81ec1a87f8f5246462b591abe9c046f9a"
           },
           "titles": [
             "Alpine Linux and OpenSSH patch flaw that's as bad as it can get - ZDNET",
@@ -14331,7 +14359,7 @@
             "status": 200,
             "resolved_url": "https://www.activtrak.com/news/productivity-lab-ai-users-longer-workdays/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "3e9fc9afc00450df29cef5b1f37b33219240d7d6963611b45e029b68a8aa494d"
+            "sha256": "35fdfdbf6ed862288744f422280d2b3c5e46cee042883dea91963e9cdb180cfd"
           },
           "titles": [
             "ActivTrak Productivity Lab: AI Users Have Workdays Up to 90 Minutes Longer Than Non-Users",
@@ -14363,7 +14391,7 @@
             "status": 200,
             "resolved_url": "https://www.activtrak.com/resources/state-of-the-workplace/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "262133aca61a705beac4b9020ba5003b292e30014919809587fb85c143096bc4"
+            "sha256": "786a6fc59e0cf4f263449a332608d418c6e57e1c66b1514e5f7b58c6aaf6c6e7"
           },
           "titles": [
             "2026 State of the Workplace",
@@ -14410,9 +14438,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s44271-026-00548-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s44271-026-00548-y?error=cookies_not_supported&code=cae7280d-7304-4b7d-a816-a14eeb3c3063",
+            "resolved_url": "https://www.nature.com/articles/s44271-026-00548-y?error=cookies_not_supported&code=02f30541-7ca2-436e-a1dc-f369ab81109d",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "6f72658b8e663241406ea12d4bee01093be2244f9a08fbd778f046018e7798bd"
+            "sha256": "303071d224246e94c272f0e2acfa427073d96263e20038b86425e768c5d60844"
           },
           "titles": [
             "A metacognitive approach to learning and performance in human-AI interaction",
@@ -14466,9 +14494,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s44271-026-00548-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s44271-026-00548-y?error=cookies_not_supported&code=f4899e54-9032-4dee-b0d7-1bf61e1810d9",
+            "resolved_url": "https://www.nature.com/articles/s44271-026-00548-y?error=cookies_not_supported&code=ab2b077e-8fda-4372-975e-90f2c914e4a4",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "efd66af20b335d3202dddc38fa989ba4a9c48f0b13aca522adbdf31edbdfea76"
+            "sha256": "7180f1c0eecdf437e4768380eb5e1a2518c22ee8a24bfe7d1ed0ab85844c44e4"
           },
           "title_score": 0,
           "matched_title": null
@@ -14946,7 +14974,7 @@
             "status": 203,
             "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/42832657/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "cc249ca3515d8d97630da0f7b9b2e6a9fec5e2a30780e91e751d23590782b969"
+            "sha256": "4035d35a3eefb6082490e1e1ce026f58803573e124f71e2758c61cc36dd75b55"
           },
           "titles": [
             "Cookies must be enabled",
@@ -15026,9 +15054,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s43586-026-00534-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s43586-026-00534-y?error=cookies_not_supported&code=68179f46-9dfc-4501-9b79-5865d4bbe3b4",
+            "resolved_url": "https://www.nature.com/articles/s43586-026-00534-y?error=cookies_not_supported&code=52eb1283-2e4c-4895-95f7-b3d03397f9fd",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "ff3aa391abc3b318614ea474f0af186cd5126278aa070f1f7dce751c87600483"
+            "sha256": "2d89b05342400a5fb9cbe56f4c4c1fa9cfaa37a73422f711824b7516dbb3244e"
           },
           "titles": [
             "Agentic AI systems for scientific discovery",
@@ -15110,9 +15138,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s43586-026-00534-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s43586-026-00534-y?error=cookies_not_supported&code=3127753c-d851-408d-bb03-29ba4f59760d",
+            "resolved_url": "https://www.nature.com/articles/s43586-026-00534-y?error=cookies_not_supported&code=7058cd88-c4a1-415b-b607-63d855cdf643",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "55b9ce760ad7156576a5c175174966e47d6c125958d79a75f386eaa78fc84382"
+            "sha256": "7a74bfb37eca7240f8920d69b83a293a45d274c0d4ed4a8182e0872438b9710c"
           },
           "title_score": 0,
           "matched_title": null
@@ -15174,7 +15202,7 @@
             "status": 200,
             "resolved_url": "https://terrytao.wordpress.com/2026/10/29/ai-mathematics-education-and-a-public-goods-problem/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "8233d0b3be56d0da847b8cd2543356ad3132e11f2bf0e3d310d1c6a4a2b977fb"
+            "sha256": "cea4038f5c68602326079021cafbe668d9977744746a0bc9b1cc131bd083ab49"
           },
           "titles": [
             "AI, Mathematics, Education, and a public goods problem",
@@ -15207,7 +15235,7 @@
             "status": 200,
             "resolved_url": "https://neon.com/blog/postgres-19-is-late-and-its-ais-fault",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "55e347a8f87b6e109e6716a5e8d58ec062baf4dbd8efabf6a1c6a1a1bc2c858b"
+            "sha256": "766482f9121542482cf5fe76252b4eceb3a89716308d95e2705f85dd373339d0"
           },
           "titles": [
             "Postgres 19 is late, and it's AI's fault - Neon",
@@ -15303,7 +15331,7 @@
             "status": 200,
             "resolved_url": "https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "54c6ae7bb3a5f566d74c8d04ddc4b72d07b91c50d299048774b1bf10c7606ec8"
+            "sha256": "0d1061c1afc47a8d8ecf9708801fd149ee0a9efd41292ec4feecb3c4cda330d1"
           },
           "titles": [
             "Cisco chief found a 27-year-old ex-founder ‘buried away in the organization doing something unstrategic’—now he's upgrading 98% of its code | Fortune",
@@ -15381,7 +15409,7 @@
             "status": 200,
             "resolved_url": "https://www.theregister.com/ai-and-ml/2026/10/30/ai-projects-not-paying-off-keep-at-it-says-uni-productivity-institute/5306581",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "c5050e50e819f22f4133d9838ca88f0481f796d0ae5105bf1d74e2f635d8ff51"
+            "sha256": "90306585d199c5380dacc68b7c3eabe3489358405ce4545b67389645001290d5"
           },
           "titles": [
             "AI projects not paying off? Keep at it, says Uni Productivity Institute",
@@ -15413,7 +15441,7 @@
             "status": 200,
             "resolved_url": "https://aiambitiongap.bytes.co.uk/download/",
             "content_type": "text/html",
-            "sha256": "4aaadf74afbf3eb4044bf0ab508a3c0cbc7804d1a7fa76f41c3b5d3a375d00bf"
+            "sha256": "7e36ac0a3a9b6825d03b02cf85abaaadfcd0373870b08af400df242ed560ba46"
           },
           "titles": [
             "89% of firms use AI. Just 6% get real value from it.",
@@ -15462,7 +15490,7 @@
             "status": 200,
             "resolved_url": "https://www.theregister.com/ai-and-ml/2026/10/30/accenture-ai-agents-are-sifting-through-applicants/5306460",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "8a20940d1e94b7e1decad69658534cf1d2cb32f78940d3204892d08ec924f6cd"
+            "sha256": "545ba492831f0fdbd2da77713c55c2acc1a38331bf805fe5e20b38f446e1f29d"
           },
           "titles": [
             "Accenture AI agents are sifting through applicants",
@@ -15536,9 +15564,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1007/s13347-022-00543-1",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s13347-022-00543-1?error=cookies_not_supported&code=4df1f6b2-7926-4e37-a92f-e5ae13355eb1",
+            "resolved_url": "https://link.springer.com/article/10.1007/s13347-022-00543-1?error=cookies_not_supported&code=b3ffaaad-01a8-41cf-afc8-6fb6a5eb2aaf",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "a6fd948f4052c4af97290577d3630cf05226742d9a2637f72b43c987b4285c1f"
+            "sha256": "740155bd534ad8b861dca041f8d7823d5964e59e37f98e9a451bcd2fe5c4a314"
           },
           "titles": [
             "Does AI Debias Recruitment? Race, Gender, and AI’s “Eradication of Difference”",
@@ -15586,9 +15614,9 @@
           "access": {
             "url": "https://doi.org/10.1007/s13347-022-00543-1",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s13347-022-00543-1?error=cookies_not_supported&code=4d09afa3-34a6-43ae-9be5-afed78fe7b20",
+            "resolved_url": "https://link.springer.com/article/10.1007/s13347-022-00543-1?error=cookies_not_supported&code=36d7fef4-37dd-4165-bf39-e3561411e856",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "b445aeebc8b034f3270dfdd3b35b27c1410e9b21a7d86635d1e325a325fab94b"
+            "sha256": "b217d85b914de0f5fddfccdcae6dd546d8ee267ef3f6d2e3952e70795944ef0e"
           },
           "title_score": 0,
           "matched_title": null
@@ -15612,7 +15640,7 @@
             "status": 200,
             "resolved_url": "https://www.theverge.com/ai-artificial-intelligence/1023054/altman-cheeky-pint-ai-math-interview",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "2fbe89079a5010f6f9b18e858993e02ce5072ff026103fadf5f80f57168fd569"
+            "sha256": "963c818fd5cc89220b7f791f041559bea4578009a8be5ce9d0d09ee72a65fa19"
           },
           "titles": [
             "Sam Altman sympathizes with mathematicians, but says OpenAI’s math onslaught won’t stop",
@@ -15675,7 +15703,7 @@
             "status": 200,
             "resolved_url": "https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "f9f782c8620f69130200c91bdb180d840521f8b19b88bc726813fe9b9542360f"
+            "sha256": "359c59bdc139a310b3ea2be2a43db84182ee87bcf416106647a37cd49ec68c42"
           },
           "titles": [
             "Sam Altman says it’s better for RAM to be in a data center than on your desk",
@@ -15772,7 +15800,7 @@
             "status": 200,
             "resolved_url": "https://www.theverge.com/policy/1022880/wikipedia-openai-new-york-times-copyright",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "d749dc24a0d849bdae6d1310dadc26e72df3cbfeafadb0524743e531f6b64d08"
+            "sha256": "9fe8dca4eb17e3b4dd03ffaed0708754bf2e878f1c3fffd63dd71c7439c725c8"
           },
           "titles": [
             "Wikipedia’s operator says a bad AI copyright ruling could threaten the open web",
@@ -15903,7 +15931,7 @@
             "status": 200,
             "resolved_url": "https://wikimediafoundation.org/news/2026/10/30/wikimedia-foundation-amicus-brief-new-york-times-v-open-ai-case/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "699a84d92b240aa1a1569f20d191a162ba76019ce6ffd299db43860b5aa0e66b"
+            "sha256": "51aa98a880524183d3dfec8d6a9e36be4d6bf6e19eb58f1d6b4b21a27aee499e"
           },
           "titles": [
             "The Wikimedia Foundation files to protect open knowledge in New York Times v OpenAI case – Wikimedia Foundation",
@@ -15983,7 +16011,7 @@
             "status": 200,
             "resolved_url": "https://coffeecupai.com/blog/95-ai-failure-stat-one-year-later-junk/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "4458b2d030e3d2b292b6fac8f06a269b10c3727f93a145dbb840043f8d78a223"
+            "sha256": "d319c90ea8169f4d0304a8b156d63655d1b059b86b8a5ebebbb7ee32078dac69"
           },
           "titles": [
             "The 95% AI failure stat, one year later: junk number, real problem",
@@ -16031,7 +16059,7 @@
             "status": 200,
             "resolved_url": "https://www.scientificamerican.com/article/openai-just-scooped-human-researchers-on-a-million-dollar-quantum-math-problem/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "b8fba885bd2459fdff70bb79d18c67a451d4ab260d2e826a1ba45350b8d1afc7"
+            "sha256": "e5ca894ee0e2c96e42571f215a78f3814fb75528d94bc43337df014385656104"
           },
           "titles": [
             "OpenAI just scooped mathematicians’ work on another million-dollar problem",
@@ -16147,9 +16175,9 @@
           "access": {
             "url": "https://link.springer.com/article/10.1007/s00146-026-03379-x",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s00146-026-03379-x?error=cookies_not_supported&code=3f36e60c-c138-4660-9373-9bfa2d63c97d",
+            "resolved_url": "https://link.springer.com/article/10.1007/s00146-026-03379-x?error=cookies_not_supported&code=62581b20-8dee-4e31-a182-2c45af499c39",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "0681caac43d8d29ce9c086eacef54af8352787c6905900e65770dba746d68d98"
+            "sha256": "655d7329ebc80cd678455d8c0082f6215ab5a1cced4a54af9c9d5bc4bb07ae5b"
           },
           "titles": [
             "More than we can make: generative AI, artistic forms, and artistic becoming",
@@ -16194,9 +16222,9 @@
           "access": {
             "url": "https://doi.org/10.1007/s00146-026-03379-x",
             "status": 200,
-            "resolved_url": "https://link.springer.com/article/10.1007/s00146-026-03379-x?error=cookies_not_supported&code=a4f19c17-32d4-440c-824e-c7b04a59eede",
+            "resolved_url": "https://link.springer.com/article/10.1007/s00146-026-03379-x?error=cookies_not_supported&code=ccfbb219-3d81-4c8d-95a3-fcb10c0d3090",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "258b19710373f39ac7955d6f309c37897c8b907aacd1415e921409bf36f11f51"
+            "sha256": "eeb9200ad7e9321b8d9e1ad545663dcc903ece288d6a30e86a514e951b790afb"
           },
           "title_score": 0,
           "matched_title": null
@@ -16220,7 +16248,7 @@
             "status": 200,
             "resolved_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/10/26/kabinet-werkt-aan-slagvaardige-overheid-eenvoudiger-slimmer-en-kleiner",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "4e30805e5640e76692ead82afe7e93cc1f5f963b70bcf2c915c30a57a774b3d0"
+            "sha256": "4235dd9c87a0afb091fd6f397972b4a475a6202a90b10ab1b6f9347dbb22e165"
           },
           "titles": [
             "Kabinet werkt aan slagvaardige overheid: eenvoudiger, slimmer en kleiner | Rijksoverheid.nl",
@@ -16306,7 +16334,7 @@
             "status": 200,
             "resolved_url": "https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "faee88a83a81399bd26e436a30b043fb5f32b940f62b5ae590641f650ea9616f"
+            "sha256": "07d664b5d59443d682cbc572d8b83e89a00e5629fc53987a17ef983612a16157"
           },
           "titles": [
             "Mathematics has changed. Let’s act like it",
@@ -16575,7 +16603,7 @@
             "status": 200,
             "resolved_url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.93",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "52a18abdaadcd7f83bce48daf2b00dc6223ff8271493b2cce3f8e530907b3dce"
+            "sha256": "3d320e95d52cd71136cf18ad87bddc1a127f628e1d36fcbcac8943d2eaab5abb"
           },
           "titles": [
             "A Preliminary Analysis of the Impact of AI Assisted/Generated Code on Quality, Centrality and Review Time at Scale"
@@ -16636,7 +16664,7 @@
             "status": 200,
             "resolved_url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.93",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "dee2659edcd1a1d08e132fbc7752fd2f6db48db6b198477f8f70d8f7d95602e6"
+            "sha256": "4d7687f840c6909dcfdaf655c7d7dcf7564134d85170fa85af37ac5249eb9a04"
           },
           "title_score": 0,
           "matched_title": null
@@ -16751,7 +16779,7 @@
             "status": 200,
             "resolved_url": "https://www.nber.org/papers/w34836",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "fb9381fd2f10e87a89fb29a375ed140b379bb3d25cc0fd088cf001103cf084d2"
+            "sha256": "6647f86d443e6f7571a05efa9e906f1203b73d9cac49a53dbfb83c68426f03f3"
           },
           "titles": [
             "Firm Data on AI",
@@ -16871,7 +16899,7 @@
             "status": 200,
             "resolved_url": "https://www.nber.org/papers/w35677",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "2ae06f784872d19f8a92c190f976214fcf9e2d3dd90a63b5ca65db21c42b0082"
+            "sha256": "4886bd2705f0b05b47adf4d6e0f4aa7b42b77a6fff10fc90bfdb14493cd43a64"
           },
           "titles": [
             "What Work Does Generative AI Do?",
@@ -16995,9 +17023,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s44488-026-00015-x",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s44488-026-00015-x?error=cookies_not_supported&code=566d7c51-c6b4-4581-a6c2-5d9e497dfcb1",
+            "resolved_url": "https://www.nature.com/articles/s44488-026-00015-x?error=cookies_not_supported&code=feeb3d34-a739-4f4f-8ad9-9018cf696819",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "028a8a81c82b426dc7b444b9d317f2820618bbbb7d9a0cd411bad5a0d4a183ad"
+            "sha256": "e3b205c5c6623b9cdd68ac0661e9bea2436016d69784b46b174f42b82c61c433"
           },
           "titles": [
             "The shift toward open and reproducible AI research",
@@ -17049,9 +17077,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s44488-026-00015-x",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s44488-026-00015-x?error=cookies_not_supported&code=e2745ae3-e75b-4c78-93ef-b9297f9817c4",
+            "resolved_url": "https://www.nature.com/articles/s44488-026-00015-x?error=cookies_not_supported&code=bd49184f-fb25-4314-b019-978a0e31432a",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "711bfc8a200b2c349932dbf065bac8c519be75b81c927a1e944185fa50f51c26"
+            "sha256": "c33f59f0182aa188232968856c62e7eca8a24a6ee5b51030e45efc2a31177d9b"
           },
           "title_score": 0,
           "matched_title": null
@@ -17073,9 +17101,9 @@
           "access": {
             "url": "https://www.nature.com/articles/s41586-026-11044-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-11044-y?error=cookies_not_supported&code=45c829b0-b1ac-424e-b648-8df3ce113798",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-11044-y?error=cookies_not_supported&code=2bf4f044-68c0-4102-9a81-1a9a24ed1a6b",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "267170ea680bbab6eaa5d53afcdc6caf65be78904bae254cbf50774ac93c9a0d"
+            "sha256": "cea952dc8df3e229fd43239bbedc6314e910fb82bdcfe2fd912c5240a40b096e"
           },
           "titles": [
             "Reimagining research papers as interactive and reliable AI agents",
@@ -17130,9 +17158,9 @@
           "access": {
             "url": "https://doi.org/10.1038/s41586-026-11044-y",
             "status": 200,
-            "resolved_url": "https://www.nature.com/articles/s41586-026-11044-y?error=cookies_not_supported&code=b54007ac-013e-438f-84f7-bcb5d9076e1d",
+            "resolved_url": "https://www.nature.com/articles/s41586-026-11044-y?error=cookies_not_supported&code=1671ff5d-e423-49fc-a803-af50e367ca89",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "e69bb18f4f728c069205bbd30e2fbed54b1dd97e25e390b24ef3182696516a79"
+            "sha256": "03f39537eb59e6b2cb35e03c3976bab9a2a402ba19d97a0051ab1e7a09739df3"
           },
           "title_score": 0,
           "matched_title": null
@@ -17390,7 +17418,7 @@
             "status": 200,
             "resolved_url": "https://github.com/advisories/GHSA-9v8h-qqgm-4m35",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "74c953a2bcc15f33a50232a129bcbdfa049365f29812c51404a2b5fe4cc6d368"
+            "sha256": "07c4496cc3d8a033f2f1bc3429df6fc5c676a8c0211f208d5bdb6ee739c3d767"
           },
           "titles": [
             "CVE-2026-111497 - GitHub Advisory Database",
@@ -17427,7 +17455,7 @@
             "status": 200,
             "resolved_url": "https://www.tenable.com/blog/brotli2shell-frequently-asked-questions-for-google-brotli-decoder-cve-2026-111497",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "0f3e632c2a92397dda0512e647eceb6640cd8caf826e583ede3176d84c2b14da"
+            "sha256": "c2ba70783ff42813029a45391918c60cfff72940d1c0ec6dac6eddccc3191411"
           },
           "titles": [
             "Brotli2Shell: Google Brotli decoder (CVE-2026-111497) | Tenable®",
@@ -17476,7 +17504,7 @@
             "status": 200,
             "resolved_url": "https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "953de9dc59728692cff1ec9c5b053f47a95e40d7a6d4a394f28d5fea71648e03"
+            "sha256": "9bd7460afc017d7e01ad0cb392a0dd8f591f1f14878a2c05ad3e710d05625989"
           },
           "titles": [
             "RCE via OOM corruption",
@@ -17511,7 +17539,7 @@
             "status": 200,
             "resolved_url": "https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "b6e6c02387ac6b18eeedb0c8d870b0efc13b2f7bf5ae774b3064f193e6cf0543"
+            "sha256": "56459131f8f4c020d8d2372eebd7c3d51a8d3ba99fdf997ed8392a564508fdd5"
           },
           "titles": [
             "RCE via stale global state",
@@ -17685,7 +17713,7 @@
             "status": 200,
             "resolved_url": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/",
             "content_type": "text/html;charset=UTF-8",
-            "sha256": "6b8e04c9584c8a603e0b3e8770329cee91bacf155260dc1be18ba1ebc4f15d2a"
+            "sha256": "75ebb1bbfbff36c9a8bcfc36f8b3694fd8cc1d46ffa5b5ee238112b4882dd8e2"
           },
           "titles": [
             "Amazon Threat Intelligence identifies PHP2Shell exploitation prior to public disclosure in MadPot | Amazon Web Services",
@@ -17727,7 +17755,7 @@
             "status": 200,
             "resolved_url": "https://www.crowdstrike.com/en-us/blog/obstacles-to-weaponizing-php2shell-likely-constrain-exploitation/",
             "content_type": "text/html;charset=utf-8",
-            "sha256": "b0c191614a76445013da0d2cc9215704ed116858560fe675e6203be8dc41bec4"
+            "sha256": "943ca1c7a1cbffdaae15c6f05620ca86603b8903634f5f7382acb0dbe489f3c2"
           },
           "titles": [
             "PHP2Shell: Obstacles to Weaponizing Likely Constrain Immediate Exploitation",
@@ -17936,7 +17964,7 @@
             "status": 200,
             "resolved_url": "https://github.com/dotnet/runtime/security/advisories/GHSA-p3jp-9v83-76w9",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "55dea602846cc68282a270edc7928b8a4a08eb49116342373038f321cf7588f2"
+            "sha256": "c3edbd8c6c2ee95613a2f9c2fb829271fdac8805fde4b0e3d1705876ab510e4b"
           },
           "titles": [
             "Microsoft Security Advisory CVE-2026-111497 - .NET Brotli Decoder Out-of-bounds Write Vulnerability",
@@ -18069,7 +18097,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "7a21c647e49faca93376939b9defd1bae9922d01ad3678a6d2be12da386a0db6"
+            "sha256": "f0099adfb2cb67a66f204c0337c3fda8f6b84f2896379db74b1ae536c231d313"
           },
           "titles": [
             "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
@@ -18289,7 +18317,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "c2ed451611c02fc83d4336e0614a8ddcc8ae0450cfcef2cb38ab22c7cfcd1f8f"
+            "sha256": "b49bf7775d0eb0de76a1ef1d615dc053d61c94ec08dd1aa527feeef749d74397"
           },
           "titles": [
             "Working with academic communities to build scientific understanding",
@@ -18527,7 +18555,7 @@
             "status": 200,
             "resolved_url": "https://www.geekwire.com/2026/microsoft-makes-new-voluntary-exit-offer-to-more-than-a-quarter-of-its-workforce-including-some-execs/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "5c62d11d16b6674aa98bd428597a88b446c81f1cdaa5c44549475db9c6351df6"
+            "sha256": "6a1e642a5c2ced7333f543f672d6592d5a87593630eb559ec864491c03f6ece0"
           },
           "titles": [
             "Microsoft makes new ‘voluntary exit’ offer to about a quarter of its workforce, including some execs",
@@ -18591,7 +18619,7 @@
             "status": 200,
             "resolved_url": "https://minimaxir.com/2026/10/cheap-llms/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "e7e585fe064c5683569a79c1c004f0de98c2e83f486c86a3ecfbe6618087062d"
+            "sha256": "358010d8ca1f0fc387a804c6b8ab58837b0f27dd59355825a52d4205ae8fb4e8"
           },
           "titles": [
             "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
@@ -18684,10 +18712,11 @@
       "access_deferral": {
         "release_month": "2026-11",
         "decision": "retain-unverified-access-blocked",
-        "approved_on": "2026-11-13",
-        "expires_on": "2026-11-30",
+        "approved_on": "2026-12-01",
+        "expires_on": "2026-12-01",
+        "publication_day_extension": true,
         "approved_by": "Witold Bołt, human coauthor",
-        "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+        "approval_basis": "Original retain-unverified instruction renewed by the human coauthor on 1 December (Publish1, the retain-unverified option).",
         "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
         "id": "baimehomework2026",
         "expected_title": "AI use leads UC Berkeley math professor to see ‘no point’ in grading homework",
@@ -18712,7 +18741,7 @@
             "status": 200,
             "resolved_url": "https://www.thestar.com.my/tech/tech-news/2026/08/21/ai-reshapes-india039s-it-services-sector-contracts-as-clients-demand-more-for-less",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "0fb20f689b648c957874efd6c9ab592b4f788abe0f7497ccb3bbec7ca5372466"
+            "sha256": "816b6d4cc6a6a18b55816aa12bd8c870e98e83d6500d0e53f06a73a59e80b548"
           },
           "titles": [
             "AI reshapes India's IT services sector contracts as clients demand more for less",
@@ -18748,7 +18777,7 @@
             "status": 200,
             "resolved_url": "https://www.anthropic.com/claude-opus-5-5",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "4a02cd0802a31b9be3b195cdea5a6562eaf2e93cc69e7ae24c9c88e260bd3e55"
+            "sha256": "e4f48041b8dbf8baaaa6c52826bfbbc1d0a53830cbc13461faac2eaffb196888"
           },
           "titles": [
             "Introducing Claude Opus 5.5",
@@ -18781,7 +18810,7 @@
             "status": 200,
             "resolved_url": "https://vercel.com/blog/ai-gateway-production-index-october-2026",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "15c0cd1032d71bd506adf27c44ed4b39ec12f5218dfd1a543188905bd6b59c0b"
+            "sha256": "467824e3da95a4a603942cc05c08e55b486263cb48eacb160c01201359083ffa"
           },
           "titles": [
             "Open weight takes 71.5% of tokens and 23% of spend",
@@ -18931,10 +18960,11 @@
       "access_deferral": {
         "release_month": "2026-11",
         "decision": "retain-unverified-access-blocked",
-        "approved_on": "2026-11-13",
-        "expires_on": "2026-11-30",
+        "approved_on": "2026-12-01",
+        "expires_on": "2026-12-01",
+        "publication_day_extension": true,
         "approved_by": "Witold Bołt, human coauthor",
-        "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+        "approval_basis": "Original retain-unverified instruction renewed by the human coauthor on 1 December (Publish1, the retain-unverified option).",
         "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
         "id": "torvaldstools2026",
         "expected_title": "Re: [PATCH] docs: remove Assisted-by references",
@@ -18982,10 +19012,11 @@
       "access_deferral": {
         "release_month": "2026-11",
         "decision": "retain-unverified-access-blocked",
-        "approved_on": "2026-11-13",
-        "expires_on": "2026-11-30",
+        "approved_on": "2026-12-01",
+        "expires_on": "2026-12-01",
+        "publication_day_extension": true,
         "approved_by": "Witold Bołt, human coauthor",
-        "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+        "approval_basis": "Original retain-unverified instruction renewed by the human coauthor on 1 December (Publish1, the retain-unverified option).",
         "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
         "id": "pincharttools2026",
         "expected_title": "Re: [PATCH] docs: remove Assisted-by references",
@@ -19033,10 +19064,11 @@
       "access_deferral": {
         "release_month": "2026-11",
         "decision": "retain-unverified-access-blocked",
-        "approved_on": "2026-11-13",
-        "expires_on": "2026-11-30",
+        "approved_on": "2026-12-01",
+        "expires_on": "2026-12-01",
+        "publication_day_extension": true,
         "approved_by": "Witold Bołt, human coauthor",
-        "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+        "approval_basis": "Original retain-unverified instruction renewed by the human coauthor on 1 December (Publish1, the retain-unverified option).",
         "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
         "id": "cooktools2026",
         "expected_title": "Re: [PATCH] docs: remove Assisted-by references",
@@ -19093,7 +19125,7 @@
             "status": 200,
             "resolved_url": "https://www.phoronix.com/news/Linux-Dropping-Assisted-By-Req",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "d4c0ad9c9cc3527e88da59489f1d99b592e755aaca7fd18529950466782646be"
+            "sha256": "59c1f19cd8b710942da7107d37f927bbe9a2e11999d5d0065f2d450f022664b2"
           },
           "titles": [
             "Linux Kernel Developers Plan To Remove \"Assisted-By\" Tag Requirement For AI/LLM Usage",
@@ -19125,7 +19157,7 @@
             "status": 200,
             "resolved_url": "https://hackaday.com/2026/10/15/linux-kernel-drops-ai-tag-requirement-uses-meta-ai-for-code-reviews/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "d6e00446caa5d347e2d9af552ea35f07f0a17150286cb8223a82d3eafcdb56aa"
+            "sha256": "6789932bc0db2c5e62351695f3e619adb2bc5d6c3697a9cfde5a50dc49c44cfe"
           },
           "titles": [
             "Linux Kernel Drops AI Tag Requirement, Uses Meta AI For Code Reviews",
@@ -19260,7 +19292,7 @@
             "status": 200,
             "resolved_url": "https://github.com/lsernau/grh-lean",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "ede207bb7cad4131888821875b43f0ef8e26af063526e923b71b2f366ec1d642"
+            "sha256": "3b72f4914f750c51ad7b3751037e85d95e7c93ad913031b70b1cd96a4034e6a5"
           },
           "titles": [
             "GitHub - lsernau/grh-lean: A short Lean 4 proof of the Generalized Riemann Hypothesis",
@@ -19325,7 +19357,7 @@
             "status": 200,
             "resolved_url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "04cf9bf7a0f069ec8c05a27c0222fce3122cccb1522aea9bb12f7fa545f4580a"
+            "sha256": "ea2f41f9e13db2da380d299247394564fe34ae76865c405b436ddbf02109c7af"
           },
           "titles": [
             "GitHub - jimjamzola/RH-Alpoge-Reconstruction: An attempt to make the proof of the Riemann hypothesis human readable",
@@ -19358,7 +19390,7 @@
             "status": 200,
             "resolved_url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "45424ddde83cb975e84f22aa3f00d288263e7114a3d286e4fa135a79c5aadd83"
+            "sha256": "c5bb1fbffc2f486565179fcc605bc0a081687b43c61648cc227d1689df67c891"
           },
           "titles": [
             "“…and the proof is checked in Lean”",
@@ -19423,7 +19455,7 @@
             "status": 200,
             "resolved_url": "https://scottaaronson.blog/?p=10379",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "24c2ef307a1c885a34b05df77a479d6e4cd232a4dcf0494af6d67aa72f34379e"
+            "sha256": "057f1e6da01d2f917abccff5289c9272d368660947f8a4e34ca85cf0446a6010"
           },
           "titles": [
             "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
@@ -19456,7 +19488,7 @@
             "status": 200,
             "resolved_url": "https://scottaaronson.blog/?p=10405",
             "content_type": "text/html; charset=UTF-8",
-            "sha256": "13019085ad6554513a47ccd63e845a38183fb9055ad47e7b96a80219707a7866"
+            "sha256": "98f67de313e6b37cdac886bb8fc40a39ee7bb478fbdc91d39345c6ba4de04f97"
           },
           "titles": [
             "Now It Can Be Told",
@@ -19489,7 +19521,7 @@
             "status": 200,
             "resolved_url": "https://pequalnp.com/pnp",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "647ff30c1c29faa21c2748bd199a71b64d1ad323418d08a726665e33f5724786"
+            "sha256": "cd03406cb10472bb6ceef31c6d6aba4c1828092c54cd148dd10d3e8feb4449fd"
           },
           "titles": [
             "Does P = NP? An AI agent fleet is attacking it, live",
@@ -19956,7 +19988,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/perplexity-and-intelligence/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "943afc243b874fd227a093b0cf35de07bd3aaba3168e5f1f79859798c22fe9ad"
+            "sha256": "4d61b97c3a694a0761487ab923f2c0b01abd81468cd9e7b11302f75284ba1c37"
           },
           "titles": [
             "Perplexity and Intelligence",
@@ -19988,7 +20020,7 @@
             "status": 200,
             "resolved_url": "https://openai.com/index/research-acceleration-jagged-frontier/",
             "content_type": "text/html; charset=utf-8",
-            "sha256": "88169165c6cc1f50382437f928661001394fb0e44b3b0c82fcd2dcc14f79a098"
+            "sha256": "aa7f6f6c3ccb3b4e938f639b8849441f6add5134a2ff456920a2ad668b07fd46"
           },
           "titles": [
             "Research acceleration: The jagged frontier",

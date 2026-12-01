@@ -2,7 +2,9 @@
 
 **Does AI Help?** Changes from the October edition to the November monthly release.
 
-**Status:** published monthly release **2026.11.0**, dated **30 November 2026**, with evidence cutoff **30 November**. Approved for publication by the human coauthor.
+**Status:** published November monthly release **2026.11.1**, dated **1 December 2026**, with evidence cutoff **30 November**. Approved for publication by the human coauthor.
+
+Version 2026.11.1 includes a publication-time metadata correction: one preview-era editorial-priority label is normalized to the core category. It also packages a supplementary native Chrome source inspection and uses an audit checker that retries interrupted responses without accepting partial evidence. No substantive conclusion or evidence cutoff changed. The earlier 2026.11.0 tag and files are retained unchanged.
 
 [Read the November review](./) · [Browse the evidence map](bibliography.html) · [Short update summary](updates.html) · [Archived October edition](https://does-ai-help.github.io/editions/2026-10/)
 
@@ -134,7 +136,7 @@ These are changes in emphasis and integration, not a numerical verdict obtained 
 
 ## 12. Verification and Continuing Follow-up
 
-The final release retains the complete 407-record source-identity audit, 538-URL access check and monthly receipt validation from 30 November. The four approved contextual records remain visibly unverified; the decision is not manual confirmation and has not been silently extended into December. Prior browser receipts retain their original dates.
+The final release retains the complete 407-record source-identity audit, 538-URL access check and monthly receipt validation. The four contextual records remain visibly unverified, not manually confirmed. On 1 December the human coauthor explicitly renewed their retention for the publication day only; the decision does not carry forward to another monthly edition. Prior browser receipts retain their original dates.
 
 Reading limits for abstracts, previews, redacted reports and unavailable underlying data remain explicit. Additional full-text appraisal can strengthen later editions; this release does not claim independent reproduction of experiments, exploits or proofs. Candidate records remain separate from checked citations.
 

@@ -14,6 +14,7 @@ from export import to_csl
 class AccessDeferralTests(unittest.TestCase):
     def setUp(self):
         _, records, self.release = assemble()
+        self.release = json.loads((ROOT / 'data/release.json').read_text())
         self.sources = {r['id']: r for r in records}
         policy = json.loads((ROOT / 'november/access-deferrals.json').read_text())
         common = {k: v for k, v in policy.items() if k != 'records'}
@@ -23,9 +24,10 @@ class AccessDeferralTests(unittest.TestCase):
         self.result = {'id': self.source['id'], 'identity_status': 'unresolved', 'conflicts': [],
                        'observations': [{'access': {'status': 403}}]}
 
-    def valid(self, decision=None, result=None, source=None, release=None, today='2026-11-13'):
+    def valid(self, decision=None, result=None, source=None, release=None, today=None):
         return access_deferral_valid(decision or self.decision, result or self.result,
-                                     source or self.source, release or self.release, today)
+                                     source or self.source, release or self.release,
+                                     today or self.decision['approved_on'])
 
     def test_explicit_decision_does_not_assert_identity_confirmation(self):
         self.assertTrue(self.valid())
@@ -41,7 +43,7 @@ class AccessDeferralTests(unittest.TestCase):
         self.assertFalse(self.valid(result={**self.result, 'conflicts': ['Wrong DOI']}))
 
     def test_expired_changed_and_unapproved_records_are_not_deferred(self):
-        self.assertFalse(self.valid(today='2026-12-01'))
+        self.assertFalse(self.valid(today='2026-12-02'))
         self.assertFalse(self.valid(today='2026-11-12'))
         self.assertFalse(self.valid(release={**self.release, 'release': '2026-12'}))
         for key in ['approved_by', 'approval_basis', 'reason', 'source_fingerprint']:

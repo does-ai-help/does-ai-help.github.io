@@ -38,7 +38,7 @@ class LateNovemberTests(unittest.TestCase):
 
     def test_month_end_metadata_and_deferral_expiry_are_distinct(self):
         config = json.loads((ROOT / 'november/preview.json').read_text())
-        policy = json.loads((ROOT / 'november/access-deferrals.json').read_text())
+        policy = json.loads((ROOT / 'releases/2026.11.0/access-deferrals.json').read_text())
         self.assertEqual(config['cutoff'], '2026-11-30')
         self.assertEqual(config['release_date'], '2026-11-30')
         self.assertEqual(policy['expires_on'], '2026-11-30')

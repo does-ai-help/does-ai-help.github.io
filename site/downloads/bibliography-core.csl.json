@@ -5414,6 +5414,64 @@
     }
   },
   {
+    "id": "ref-712e3405f2",
+    "type": "paper-conference",
+    "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+    "URL": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "Hao-Ping (Hank)"
+      },
+      {
+        "family": "Sarkar",
+        "given": "Advait"
+      },
+      {
+        "family": "Tankelevitch",
+        "given": "Lev"
+      },
+      {
+        "family": "Drosos",
+        "given": "Ian"
+      },
+      {
+        "family": "Rintel",
+        "given": "Sean"
+      },
+      {
+        "family": "Banks",
+        "given": "Richard"
+      },
+      {
+        "family": "Wilson",
+        "given": "Nicholas"
+      }
+    ],
+    "abstract": "Survey of 319 weekly GenAI users with 936 retained work examples associates greater task-specific AI confidence with less reported critical thinking and self-confidence with more. Describes verification, integration and stewardship as changing cognitive work.",
+    "keyword": "cognition; judgment; trust; work; learning; verification; methods",
+    "note": "Method: cross-sectional-self-report-survey-with-mixed-effects-models-and-qualitative-analysis. Status: peer-reviewed-conference. Verification: content-checked (ACM full-text endpoint returned 403. Institutional page verified title, seven authors, DOI, proceedings and published citation. Public author PDF inspected for abstract, recruitment, repeated-measures models, selected findings, discussion and limitations; complete references and appendices not appraised. Author PDF has 23 pages; institutional published citation specifies 1-22. No local Chrome check performed or claimed.). Limitations: Self-report, selected examples and observational associations; not an objective skill test, randomized AI intervention or longitudinal measure of decline. Participants may conflate reduced effort with less critical thinking. English-speaking regular-user sample limits generalization; self-confidence need not equal expertise. Most authors are affiliated with Microsoft Research. Date basis: Microsoft Research publication page identifies CHI 2025, April 2025. Month precision retained: first-of-month page metadata is not evidence of an exact publication day; the author PDF's January creation date is not publication date.",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1145/3706598.3713778",
+    "container-title": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems"
+  },
+  {
     "id": "ref-59e035c44a",
     "type": "manuscript",
     "title": "The Impact of LLM-Assistants on Software Developer Productivity: A Systematic Review and Mapping Study",

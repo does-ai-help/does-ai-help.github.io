@@ -1,0 +1,98 @@
+{
+  "searched_on": "2026-11-30",
+  "target_release": "2026-11",
+  "exhaustive": false,
+  "approach": "Reader-led citation chaining plus targeted recent-study and companion-review searches; source authentication and appraisal, not scientific replication.",
+  "selected_count": 26,
+  "selected_ids": [
+    "alpogerh2026",
+    "leanrhcertain2026",
+    "sutherlandrh2026",
+    "sernaugrh2026",
+    "sutherlandshort2026",
+    "adriazolarh2026",
+    "buzzardlean2026",
+    "aaronsonrh2026",
+    "aaronsonmath2026",
+    "aaronsoncrypto2026",
+    "opengoatpnp2026",
+    "takehiweights2026",
+    "xenosmachine2026",
+    "kimweights2026",
+    "mehtaiwsp2026",
+    "csefalvayiwibench2026",
+    "willisonweights2026",
+    "metrupliftpilot2026",
+    "metrpretraining2026",
+    "metrnovcap2026",
+    "pachockiperplexity2026",
+    "openaijaggedrd2026",
+    "anthropicfable5card2026",
+    "anthropicfable52card2026",
+    "duframing2026",
+    "walkerk12nov2026"
+  ],
+  "queries": [
+    "site:leanprover-community.github.io Riemann November 2026",
+    "site:metr.org November 2026 uplift pretraining",
+    "weight-space programming weights-as-code primary sources",
+    "November 2026 generative AI productivity randomized field experiment education skill retention study",
+    "November 2026 AI science productivity randomized research study review negative results"
+  ],
+  "reused_existing_ids": [
+    "ref-c97b313435"
+  ],
+  "reading_scope": "Selected sections for the system cards, primary experimental reports, technical analyses, project READMEs and audit summaries; abstract plus repository/project results for Kim; no full reproduction or cryptanalytic certification.",
+  "alternative_access": {
+    "method": "direct-public-https-download",
+    "resources": [
+      "https://weights-as-code.pages.dev/",
+      "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
+    ],
+    "note": "Used for a reader-tool failure or PDF size limit. Not local Chrome verification. Local Chrome was not exposed in the available browser inventory."
+  },
+  "discovery_only": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+      "decision": "Followed primary announcement, institutional checks, published audit and artifacts; do not treat Wikipedia as independent validation."
+    },
+    {
+      "url": "https://x.com/RealAstropulse/status/2126119408997466389",
+      "decision": "Direct access blocked; allegation provenance followed via the framing study. No verified intent or independent replication inferred."
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50664325",
+      "decision": "Discussion inspected for primary links; comments not counted as scientific confirmation."
+    },
+    {
+      "url": "https://medium.com/codeelevation/breaking-claude-accused-of-deliberately-sabotaging-ai-research-a939d8824915",
+      "decision": "Member-only preview; primary system cards and preliminary study preferred."
+    },
+    {
+      "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+      "decision": "Discovery only; primary documents preferred."
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "decision": "Followed Aaronson link; repository PDF wrapper only inspected, not appraised as a verified result."
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf",
+      "decision": "Repository wrapper inspected; not a separate certified theorem admission."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-026-81859-2",
+      "decision": "Potentially relevant prompting-skill RCT; publisher reader access redirected to identity service. Search metadata alone insufficient for full-text appraisal; deferred."
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-researchers-sandbag/",
+      "decision": "Read as historical context: prompted adversarial simulations, not evidence of spontaneous production sabotage. Not newly counted in this intake."
+    },
+    {
+      "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+      "decision": "Access unavailable; do not use to verify an unreleased algorithm."
+    }
+  ],
+  "source_family_policy": "RH announcement, formal audits, refactoring, reconstructions and commentary are related records, not independent discoveries. Kim's website, repository and preprint form one study family. Duplicate education preprint already present is not counted again."
+}

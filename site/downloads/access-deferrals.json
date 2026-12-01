@@ -1,10 +1,11 @@
 {
   "release_month": "2026-11",
   "decision": "retain-unverified-access-blocked",
-  "approved_on": "2026-11-13",
-  "expires_on": "2026-11-30",
+  "approved_on": "2026-12-01",
+  "expires_on": "2026-12-01",
+  "publication_day_extension": true,
   "approved_by": "Witold Bołt, human coauthor",
-  "approval_basis": "Explicit instruction: We will not be able to fix this soon. So let's just flag this as unverified and continue.",
+  "approval_basis": "Original retain-unverified instruction on 13 November; renewed on 1 December by selecting the first publication option (Publish1) after an explicit retain-or-remove question.",
   "reason": "Current article/message content cannot be reverified because access is denied or the archive fails. Retain earlier dated reading history as contextual material, label current access unverified, and do not block this November release solely on these four access failures. Revisit in the next monthly release; this is not manual identity confirmation.",
   "records": [
     {"id": "baimehomework2026", "expected_title": "AI use leads UC Berkeley math professor to see ‘no point’ in grading homework", "url": "https://www.dailycal.org/news/campus/academics/ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading-homework/article_bdf1eae2-c08b-491f-b9f1-81a7cea177de.html", "source_fingerprint": "6fcd5c709f50f55275ac5f55de25e9b6980627cab28a29408774efa98990dcdf"},

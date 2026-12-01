@@ -8515,7 +8515,7 @@
     "year": 2025,
     "date_basis": "Microsoft Research publication page identifies CHI 2025, April 2025. Month precision retained: first-of-month page metadata is not evidence of an exact publication day; the author PDF's January creation date is not publication date.",
     "verified": true,
-    "editorial_priority": "core-context",
+    "editorial_priority": "core",
     "added_in": "2026-10",
     "doi": "10.1145/3706598.3713778",
     "container_title": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",

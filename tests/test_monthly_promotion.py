@@ -6,11 +6,17 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class MonthlyPromotionTests(unittest.TestCase):
+    def test_priorities_are_normalized_for_public_exports(self):
+        records = json.loads((ROOT / 'data/sources.json').read_text())
+        allowed = {'core', 'supporting', 'pending'}
+        for record in records:
+            self.assertIn(record['editorial_priority'], allowed, record['id'])
+
     def test_default_release_metadata(self):
         meta = json.loads((ROOT / 'data/release.json').read_text())
-        self.assertEqual(meta['version'], '2026.11.0')
+        self.assertEqual(meta['version'], '2026.11.1')
         self.assertEqual(meta['release_status'], 'final')
-        self.assertEqual(meta['release_date'], '2026-11-30')
+        self.assertEqual(meta['release_date'], '2026-12-01')
         self.assertEqual(meta['cutoff'], '2026-11-30')
         self.assertEqual(meta['canonical_url'], 'https://does-ai-help.github.io/')
 
@@ -37,13 +43,14 @@ class MonthlyPromotionTests(unittest.TestCase):
         page = (ROOT / 'site/bibliography.html').read_text()
         decisions = json.loads((ROOT / 'november/access-deferrals.json').read_text())
         self.assertEqual(len(decisions['records']), 4)
-        self.assertEqual(decisions['expires_on'], '2026-11-30')
+        self.assertEqual(decisions['expires_on'], '2026-12-01')
+        self.assertTrue(decisions['publication_day_extension'])
         self.assertGreaterEqual(page.count('Currently unverified for November'), 4)
-        self.assertTrue((ROOT / 'site/downloads/does-ai-help-access-deferrals-2026.11.0.json').exists())
+        self.assertTrue((ROOT / 'site/downloads/does-ai-help-access-deferrals-2026.11.1.json').exists())
 
     def test_final_pdf_metadata_and_affiliation(self):
         from pypdf import PdfReader
-        pdf = PdfReader(ROOT / 'site/downloads/does-ai-help-2026.11.0.pdf')
+        pdf = PdfReader(ROOT / 'site/downloads/does-ai-help-2026.11.1.pdf')
         first = pdf.pages[0].extract_text()
         self.assertIn('November 2026', first)
         self.assertNotIn('draft preview', first.lower())

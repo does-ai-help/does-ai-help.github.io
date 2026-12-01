@@ -1,6 +1,6 @@
 # November 2026 Release: Evidence Update
 
-Published **30 November 2026**, version **2026.11.0**, evidence cutoff **30 November**. November is the default monthly edition. October remains available in the release history.
+Published **1 December 2026**, version **2026.11.1**, evidence cutoff **30 November**. November is the default monthly edition. October remains available in the release history.
 
 ## Scale and Scope
 
@@ -16,7 +16,7 @@ A [second suggested-source appraisal](downloads/appraisals/november-formalizatio
 
 The [pre-release cross-topic search](downloads/appraisals/november-prerelease-search-2026-11-11.md) admits ten more sources on assisted capability versus knowledge, scientific feedback and evaluation, physical laboratories, hiring, firm sales, agent costs and well-being. [Search and selection log](downloads/search-2026-11-11-prerelease.json).
 
-The [12 November assessment appraisal](downloads/appraisals/november-assessment-validity-and-ai-detection.md) adds nine records, following reader-suggested reporting to the OfS/Advance HE report, detector research and its correction, product assessments and school policies. It distinguishes assessment validity from authorship classification and policy announcements from observed outcomes. [Selection and link-following log](downloads/search-2026-11-12-assessment.json). The monthly edition is published on **30 November** following editorial approval.
+The [12 November assessment appraisal](downloads/appraisals/november-assessment-validity-and-ai-detection.md) adds nine records, following reader-suggested reporting to the OfS/Advance HE report, detector research and its correction, product assessments and school policies. It distinguishes assessment validity from authorship classification and policy announcements from observed outcomes. [Selection and link-following log](downloads/search-2026-11-12-assessment.json). The monthly edition is published on **1 December** following editorial approval.
 
 The [Asahi/Omarchy M case appraisal](downloads/appraisals/november-asahi-omarchy-provenance.md) adds nine records on provenance, authorship, licensing, funding and reciprocity. It documents the prominent public interpretation while separating allegations from established repository facts, and funding commitments from received cash. [Online search and source-selection log](downloads/search-2026-11-12-omarchy.json).
 
@@ -49,10 +49,10 @@ Positive findings, adverse results, null or modest organizational effects and ex
 - Mathematical claims are not independently certified here. Version-sensitive project and security sources were checked within their recorded reading scopes; subsequent changes belong in later updates.
 - AlphaProof artifacts have not been rebuilt here; the full unredacted METR assessment and underlying ActivTrak telemetry are unavailable. These boundaries are not resolved by the existence of public summaries.
 - The final Wiles article, AutoDNA methods and NBER 36003 need full-text follow-up. An earlier Wiles author PDF has a different sample size and is not silently substituted for the final article.
-- The selected monthly browser queue has no pending receipts under the existing policy; no fresh native-Chrome visits are claimed on 30 November. Editorial approval and monthly promotion are complete. The four approved access deferrals expire on 30 November and require reconsideration for a later release date.
+- The selected monthly browser queue includes a supplementary native Chrome inspection of the Gizmodo assessment article on 30 November. All receipts retain their actual dates and reading scopes; no scientific reproduction is claimed.
 
 ## Read and Contribute
 
-[November monthly edition](https://does-ai-help.github.io/) · [Evidence map](https://does-ai-help.github.io/bibliography.html) · [Archived October edition](https://does-ai-help.github.io/editions/2026-10/) · [Versioned release](https://github.com/does-ai-help/does-ai-help.github.io/releases/tag/v2026.11.0)
+[November monthly edition](https://does-ai-help.github.io/) · [Evidence map](https://does-ai-help.github.io/bibliography.html) · [Archived October edition](https://does-ai-help.github.io/editions/2026-10/) · [Versioned release](https://github.com/does-ai-help/does-ai-help.github.io/releases/tag/v2026.11.1)
 
-Suggest evidence, corrections and alternative interpretations through repository issues or pull requests. Citations should identify version 2026.11.0; its immutable tag is v2026.11.0.
+Suggest evidence, corrections and alternative interpretations through repository issues or pull requests. Citations should identify version 2026.11.1; its immutable tag is v2026.11.1.

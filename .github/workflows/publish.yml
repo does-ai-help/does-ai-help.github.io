@@ -23,8 +23,8 @@ jobs:
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: '3.12'
-      - run: python3 scripts/validate.py
       - run: pip install -r requirements.txt
+      - run: python3 scripts/validate.py
       - run: python3 -m unittest discover -s tests
       - run: node --test tests/pages-deployment.test.cjs
       - run: python3 scripts/verify_references.py --strict

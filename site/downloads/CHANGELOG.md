@@ -1,3 +1,11 @@
+# November Publication Patch
+
+Version 2026.11.1; published 1 December 2026; unchanged 30 November evidence cutoff.
+
+- Normalize one inherited editorial-priority label to the supported core category.
+- Include a supplementary native Chrome verification of the Gizmodo assessment article after hosted access was blocked.
+- Retry incomplete HTTP responses without accepting partial citation evidence. The 2026.11.0 tag and files are retained unchanged.
+
 # November 2026 Monthly Release
 
 Version 2026.11.0; published 30 November 2026; evidence cutoff 30 November.

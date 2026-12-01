@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T21:30:35.521710+00:00",
+  "checked_at": "2026-11-30T21:57:18.456838+00:00",
   "interpretation": "Access checks only. Failure may reflect a paywall, bot restriction, redirect, timeout or unavailable resource; it is not a scientific-validity verdict.",
   "deferred_publication_urls": [
     "https://does-ai-help.github.io/",
@@ -7,7 +7,7 @@
     "https://does-ai-help.github.io/release-notes.html",
     "https://does-ai-help.github.io/updates.html",
     "https://does-ai-help.github.io/cite.html",
-    "https://github.com/does-ai-help/does-ai-help.github.io/releases/tag/v2026.11.0",
+    "https://github.com/does-ai-help/does-ai-help.github.io/releases/tag/v2026.11.1",
     "https://does-ai-help.github.io/releases.html",
     "https://does-ai-help.github.io/bibliography.html"
   ],
@@ -28,7 +28,7 @@
       "id": "robin2026",
       "url": "https://www.nature.com/articles/s41586-026-10652-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-10652-y?error=cookies_not_supported&code=eddbb8bd-faca-43bd-8d8e-782f86174b60"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-10652-y?error=cookies_not_supported&code=b4407aed-f124-42f3-8789-4783f54f1aab"
     },
     {
       "id": "ramp2026",
@@ -64,7 +64,7 @@
       "id": "coscientist2026",
       "url": "https://www.nature.com/articles/s41586-026-10644-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-10644-y?error=cookies_not_supported&code=d57beb67-e488-4673-bc20-2d1075447fff"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-10644-y?error=cookies_not_supported&code=72e99191-7f61-43cc-b810-25df6451301d"
     },
     {
       "id": "murphyhill2026",
@@ -160,7 +160,7 @@
       "id": "era2026",
       "url": "https://www.nature.com/articles/s41586-026-10658-6",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-10658-6?error=cookies_not_supported&code=d39e7eb1-1745-4cb4-bf6c-223729d87fe9"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-10658-6?error=cookies_not_supported&code=d9ccce95-dd9b-4bcb-995e-ee85afa81d47"
     },
     {
       "id": "ref-4336e76ca7",
@@ -184,7 +184,7 @@
       "id": "hao2026",
       "url": "https://www.nature.com/articles/s41586-025-09922-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-025-09922-y?error=cookies_not_supported&code=959ce99c-7206-4bcc-8c55-118faf80ba3b"
+      "resolved_url": "https://www.nature.com/articles/s41586-025-09922-y?error=cookies_not_supported&code=4cc01576-bb81-4a08-84a7-89298dfc8105"
     },
     {
       "id": "alignment2026",
@@ -238,7 +238,7 @@
       "id": "wulearning2026",
       "url": "https://www.nature.com/articles/s41599-026-07019-z",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41599-026-07019-z?error=cookies_not_supported&code=7229b9c2-950f-4680-847f-300bc6f1b3e5"
+      "resolved_url": "https://www.nature.com/articles/s41599-026-07019-z?error=cookies_not_supported&code=39f574a8-3c34-43d0-8694-51a770ca0389"
     },
     {
       "id": "coslr2026",
@@ -267,8 +267,8 @@
     {
       "id": "ghosttycontribution2026",
       "url": "https://github.com/ghostty-org/ghostty/blob/22f9233a0f7b85747483ce713411c67be4643d8f/CONTRIBUTING.md",
-      "status": 206,
-      "resolved_url": "https://github.com/ghostty-org/ghostty/blob/22f9233a0f7b85747483ce713411c67be4643d8f/CONTRIBUTING.md"
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "redoxpolicy2026",
@@ -334,7 +334,7 @@
       "id": "boolzen2026",
       "url": "https://link.springer.com/article/10.1007/s10462-026-11665-9",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s10462-026-11665-9?error=cookies_not_supported&code=5afbec3c-b2ed-439d-a3bd-c17f53bdc7fb"
+      "resolved_url": "https://link.springer.com/article/10.1007/s10462-026-11665-9?error=cookies_not_supported&code=bdda76f8-df98-44ac-a264-ca089e68cbdf"
     },
     {
       "id": "ref-c97b313435",
@@ -454,7 +454,7 @@
       "id": "ref-e337528cf5",
       "url": "https://link.springer.com/article/10.1186/s41239-026-00614-9",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1186/s41239-026-00614-9?error=cookies_not_supported&code=0ea78ec9-c819-4dbb-b71a-af8b56edf204"
+      "resolved_url": "https://link.springer.com/article/10.1186/s41239-026-00614-9?error=cookies_not_supported&code=ea47444c-e224-4897-ae06-c4eb0b4d541b"
     },
     {
       "id": "linuxgenerated2026",
@@ -544,7 +544,7 @@
       "id": "alphaproof2025",
       "url": "https://www.nature.com/articles/s41586-025-09833-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-025-09833-y?error=cookies_not_supported&code=5cb07b44-ad1c-4d98-9283-5ac8bfc2eb69"
+      "resolved_url": "https://www.nature.com/articles/s41586-025-09833-y?error=cookies_not_supported&code=87c35ae3-f936-4ff9-9fe8-cd83d8263c44"
     },
     {
       "id": "openainavier2026",
@@ -634,7 +634,7 @@
       "id": "ref-dc3f47c33a",
       "url": "https://www.nature.com/articles/s41586-025-10072-4",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-025-10072-4?error=cookies_not_supported&code=b840c829-ecaf-44e0-a94a-e34922cef923"
+      "resolved_url": "https://www.nature.com/articles/s41586-025-10072-4?error=cookies_not_supported&code=07975696-76ba-40b7-b8e1-225fb10d123f"
     },
     {
       "id": "ref-e299630b86",
@@ -742,7 +742,7 @@
       "id": "aiscientist2026",
       "url": "https://www.nature.com/articles/s41586-026-10265-5",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-10265-5?error=cookies_not_supported&code=d12c4d81-3f42-4886-b79b-0ed369361b4d"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-10265-5?error=cookies_not_supported&code=0f5be011-ce5f-46b1-a172-98675c9a1abe"
     },
     {
       "id": "wilson2026",
@@ -946,13 +946,13 @@
       "id": "discorl2025",
       "url": "https://www.nature.com/articles/s41586-025-09761-x",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-025-09761-x?error=cookies_not_supported&code=822ece22-1b05-45c6-b6ce-b5d06586ba3f"
+      "resolved_url": "https://www.nature.com/articles/s41586-025-09761-x?error=cookies_not_supported&code=6484cb48-bf1f-4ed7-9f96-c2a592b3a5e2"
     },
     {
       "id": "ref-45820a1db8",
       "url": "https://link.springer.com/article/10.1007/s10664-025-10658-6",
-      "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10658-6?error=cookies_not_supported&code=3a7355f7-4530-499e-9131-07d26e0bbeca"
+      "status": 502,
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "id": "dora2025",
@@ -1186,13 +1186,13 @@
       "id": "ref-3e9d5d7dce",
       "url": "https://www.nature.com/articles/s41586-024-07566-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=9aa33d3f-7c30-4782-ab12-c3625c9fc826"
+      "resolved_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=e981c5ab-3950-4797-a055-c73fa3f25768"
     },
     {
       "id": "messeri2024",
       "url": "https://www.nature.com/articles/s41586-024-07146-0",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-024-07146-0?error=cookies_not_supported&code=8892b907-040b-45ff-8443-cd4fb75bfe18"
+      "resolved_url": "https://www.nature.com/articles/s41586-024-07146-0?error=cookies_not_supported&code=27c7bf1b-1f17-4b72-b26e-dd71b8ba95e2"
     },
     {
       "id": "dora2024",
@@ -1252,7 +1252,7 @@
       "id": "funsearch2023",
       "url": "https://www.nature.com/articles/s41586-023-06924-6",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-023-06924-6?error=cookies_not_supported&code=72b2226b-6bd2-4b16-bbc2-953ff9978d51"
+      "resolved_url": "https://www.nature.com/articles/s41586-023-06924-6?error=cookies_not_supported&code=cac2e146-a4f5-4ef9-a3a6-6d4796ba3b04"
     },
     {
       "id": "ref-fb7d2bc1f2",
@@ -1294,7 +1294,7 @@
       "id": "alphafold2021",
       "url": "https://www.nature.com/articles/s41586-021-03819-2",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=93483e18-607a-47ef-8264-6f735f7de758"
+      "resolved_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=9e03edd3-9c22-425c-862b-7c00c791d0a0"
     },
     {
       "id": "space2021",
@@ -1306,7 +1306,7 @@
       "id": "ref-a97b44c4bb",
       "url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6",
       "status": 200,
-      "resolved_url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6?error=cookies_not_supported&code=bf163d64-28d6-435f-bf22-95fcc6415569"
+      "resolved_url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6?error=cookies_not_supported&code=060d94bd-087f-4ace-b739-c80b6823710f"
     },
     {
       "id": "ref-e2f16876f5",
@@ -1413,8 +1413,8 @@
     {
       "id": "modh2archive2026",
       "url": "https://github.com/icing/mod_h2/blob/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md",
-      "status": 206,
-      "resolved_url": "https://github.com/icing/mod_h2/blob/f1417a5d8ac478273aba14ffc591b46e321085b1/README.md"
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "calligerosasahi2026",
@@ -1486,19 +1486,19 @@
       "id": "vlasselaerdetectors2026",
       "url": "https://link.springer.com/article/10.1007/s40979-026-00226-w",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00226-w?error=cookies_not_supported&code=0bebd714-2f4f-45b2-92da-27122e88708b"
+      "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00226-w?error=cookies_not_supported&code=5e82b30e-6818-457e-b198-30a0343162d6"
     },
     {
       "id": "vlasselaercorrection2026",
       "url": "https://link.springer.com/article/10.1007/s40979-026-00236-8",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00236-8?error=cookies_not_supported&code=736b5bba-38b1-4a67-a40b-3dfb7dc0ccf8"
+      "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00236-8?error=cookies_not_supported&code=83d018f4-cf66-4fe4-b836-be7674f91b40"
     },
     {
       "id": "perkinsdetectors2024",
       "url": "https://link.springer.com/article/10.1186/s41239-024-00487-w",
-      "status": 502,
-      "error": "HTTP Error 502: Bad Gateway"
+      "status": 200,
+      "resolved_url": "https://link.springer.com/article/10.1186/s41239-024-00487-w?error=cookies_not_supported&code=0e9b5b7d-dd5b-4077-a0a7-63f8d68b01d8"
     },
     {
       "id": "csmenteens2026",
@@ -1528,25 +1528,25 @@
       "id": "wilestemporary2026",
       "url": "https://www.nature.com/articles/s41562-026-02566-6",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41562-026-02566-6?error=cookies_not_supported&code=085b2085-60df-40b5-9cfb-065c42eac132"
+      "resolved_url": "https://www.nature.com/articles/s41562-026-02566-6?error=cookies_not_supported&code=dcd0163c-53f1-4abe-a617-17bfedb974fc"
     },
     {
       "id": "wuautodna2026",
       "url": "https://www.nature.com/articles/s41586-026-11228-6",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-11228-6?error=cookies_not_supported&code=74c4942c-e023-4ec6-a910-5c0cc3af0bb3"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-11228-6?error=cookies_not_supported&code=d2df38e5-fb20-4a31-a34d-f0d04a18d694"
     },
     {
       "id": "machadonovelty2026",
       "url": "https://link.springer.com/article/10.1007/s11192-026-05792-x",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s11192-026-05792-x?error=cookies_not_supported&code=c47750cf-0c37-4c52-8d45-f4056aca6eba"
+      "resolved_url": "https://link.springer.com/article/10.1007/s11192-026-05792-x?error=cookies_not_supported&code=89665319-b8e8-49dc-84d7-b3290cde7061"
     },
     {
       "id": "adarkwahwellbeing2026",
       "url": "https://www.nature.com/articles/s41598-026-78289-5",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41598-026-78289-5?error=cookies_not_supported&code=37fc60f1-23a0-483e-b940-4bc48413de5c"
+      "resolved_url": "https://www.nature.com/articles/s41598-026-78289-5?error=cookies_not_supported&code=0373af72-d0e8-4364-b00a-0f231db94ce6"
     },
     {
       "id": "barwickshared2026",
@@ -1714,7 +1714,7 @@
       "id": "fanmetacognition2026",
       "url": "https://www.nature.com/articles/s44271-026-00548-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s44271-026-00548-y?error=cookies_not_supported&code=6f13e08c-4cf7-4563-8d5c-9b7a33f3ac17"
+      "resolved_url": "https://www.nature.com/articles/s44271-026-00548-y?error=cookies_not_supported&code=329ac84a-d7f0-4582-98c0-19cdea4242d6"
     },
     {
       "id": "iniecritical2026",
@@ -1762,7 +1762,7 @@
       "id": "fengprimer2026",
       "url": "https://www.nature.com/articles/s43586-026-00534-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s43586-026-00534-y?error=cookies_not_supported&code=57d2b91e-a67d-4f22-9921-5867cb3eb991"
+      "resolved_url": "https://www.nature.com/articles/s43586-026-00534-y?error=cookies_not_supported&code=da433d3e-28be-4c3d-9482-5c6f0f483fdd"
     },
     {
       "id": "laneadoption2026",
@@ -1834,7 +1834,7 @@
       "id": "dragemackereth2022",
       "url": "https://link.springer.com/article/10.1007/s13347-022-00543-1",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s13347-022-00543-1?error=cookies_not_supported&code=ead04e3b-ab69-4cbc-aba8-4278f67dc3e0"
+      "resolved_url": "https://link.springer.com/article/10.1007/s13347-022-00543-1?error=cookies_not_supported&code=76c125b2-0961-4375-9f2b-06047a3ab0aa"
     },
     {
       "id": "hartaltmanmath2026",
@@ -1906,7 +1906,7 @@
       "id": "zoranbecoming2026",
       "url": "https://link.springer.com/article/10.1007/s00146-026-03379-x",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s00146-026-03379-x?error=cookies_not_supported&code=686e91f6-4e5f-4255-9de3-d3394ea13797"
+      "resolved_url": "https://link.springer.com/article/10.1007/s00146-026-03379-x?error=cookies_not_supported&code=f7d1449e-ff9d-4dd5-a66c-f9626460d782"
     },
     {
       "id": "dutchrestructuring2026",
@@ -1996,13 +1996,13 @@
       "id": "coakleyrepro2026",
       "url": "https://www.nature.com/articles/s44488-026-00015-x",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s44488-026-00015-x?error=cookies_not_supported&code=0a12d375-d13d-4c66-a20a-c785140cfff1"
+      "resolved_url": "https://www.nature.com/articles/s44488-026-00015-x?error=cookies_not_supported&code=14f6c8fe-782a-410c-9815-47ea5e112df4"
     },
     {
       "id": "miaopaper2agent2026",
       "url": "https://www.nature.com/articles/s41586-026-11044-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-11044-y?error=cookies_not_supported&code=4e8a9604-1ed3-4bc5-96cb-84f15df1782e"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-11044-y?error=cookies_not_supported&code=dc2a3c5b-cedc-4b85-aa5c-59eb8ec13010"
     },
     {
       "id": "oviedoenergy2026",
@@ -2217,8 +2217,8 @@
     {
       "id": "strogatzfuture2026",
       "url": "https://www.theatlantic.com/ideas/2026/10/ai-math-human-future/689133/",
-      "status": 206,
-      "resolved_url": "https://www.theatlantic.com/ideas/2026/10/ai-math-human-future/689133/"
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "baimehomework2026",
@@ -2530,13 +2530,13 @@
       "id": "publication-document-link",
       "url": "https://doi.org/10.1007/s10462-026-11665-9",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s10462-026-11665-9?error=cookies_not_supported&code=db3b593b-f1da-4c1f-8567-696bdaf8702a"
+      "resolved_url": "https://link.springer.com/article/10.1007/s10462-026-11665-9?error=cookies_not_supported&code=5663b1c6-83c0-4393-b53a-43b2c7ca3cd3"
     },
     {
       "id": "publication-document-link",
       "url": "https://doi.org/10.1057/s41599-026-07019-z",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41599-026-07019-z?error=cookies_not_supported&code=2c2ab82c-42e0-4fb5-99b9-d9331246e641"
+      "resolved_url": "https://www.nature.com/articles/s41599-026-07019-z?error=cookies_not_supported&code=fc8e9494-f620-44c3-a70f-83def6e2f38c"
     },
     {
       "id": "publication-document-link",
@@ -2583,8 +2583,8 @@
     {
       "id": "publication-document-link",
       "url": "https://github.com/AsahiLinux/AsahiLinux.github.io/blob/6eccc0319839a9e21d89977f98140821369c3255/content/llm-policy.md",
-      "status": 206,
-      "resolved_url": "https://github.com/AsahiLinux/AsahiLinux.github.io/blob/6eccc0319839a9e21d89977f98140821369c3255/content/llm-policy.md"
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "publication-document-link",
@@ -2595,14 +2595,14 @@
     {
       "id": "publication-document-link",
       "url": "https://github.com/GravityLinux/website/blob/d0bdd17839e9975a00d9201e842705acf2ca5a69/content/policies/llm.md",
-      "status": 206,
-      "resolved_url": "https://github.com/GravityLinux/website/blob/d0bdd17839e9975a00d9201e842705acf2ca5a69/content/policies/llm.md"
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "publication-document-link",
       "url": "https://github.com/SWE-bench/SWE-bench/blob/e2c13307b6cf7764a50958b9c8bfbfb3f72cb70a/README.md",
-      "status": 206,
-      "resolved_url": "https://github.com/SWE-bench/SWE-bench/blob/e2c13307b6cf7764a50958b9c8bfbfb3f72cb70a/README.md"
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "publication-document-link",
@@ -2740,55 +2740,55 @@
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/978-1-4842-4221-6",
       "status": 200,
-      "resolved_url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6?error=cookies_not_supported&code=10bbb156-1697-46e5-9e31-bc2978908059"
+      "resolved_url": "https://link.springer.com/book/10.1007/978-1-4842-4221-6?error=cookies_not_supported&code=f4c733f1-88ab-4bb4-b876-e67d2eb437cf"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/978-981-95-3537-8_9",
       "status": 200,
-      "resolved_url": "https://link.springer.com/chapter/10.1007/978-981-95-3537-8_9?error=cookies_not_supported&code=8713a4d9-3aa6-475b-89d7-0478f1cc5051"
+      "resolved_url": "https://link.springer.com/chapter/10.1007/978-981-95-3537-8_9?error=cookies_not_supported&code=fb66ec86-0e87-4ef8-a1e7-a6b770397584"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/s00146-026-03379-x",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s00146-026-03379-x?error=cookies_not_supported&code=27d3a0b3-f608-402f-973d-5db3e6299c70"
+      "resolved_url": "https://link.springer.com/article/10.1007/s00146-026-03379-x?error=cookies_not_supported&code=9a65c58b-4fc2-44b3-b35d-b9d040b60bff"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/s10664-025-10658-6",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10658-6?error=cookies_not_supported&code=03ed4327-7a6e-41fa-840b-e33a1bdc1355"
+      "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10658-6?error=cookies_not_supported&code=a419ad53-c4d1-4709-8491-ac744c014767"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/s10664-025-10735-w",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10735-w?error=cookies_not_supported&code=250ff433-2228-4ac8-b3b8-061db8bf5b0e"
+      "resolved_url": "https://link.springer.com/article/10.1007/s10664-025-10735-w?error=cookies_not_supported&code=4836ad3d-0b71-4e9d-a9f2-eb75c420e7ac"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/s11192-026-05792-x",
-      "status": 502,
-      "error": "HTTP Error 502: Bad Gateway"
+      "status": 200,
+      "resolved_url": "https://link.springer.com/article/10.1007/s11192-026-05792-x?error=cookies_not_supported&code=d8e363f7-6912-4259-b06d-8bda8dd7ded0"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/s13347-022-00543-1",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s13347-022-00543-1?error=cookies_not_supported&code=ddbc2dde-d9d9-4db4-a1df-abdc44fd557b"
+      "resolved_url": "https://link.springer.com/article/10.1007/s13347-022-00543-1?error=cookies_not_supported&code=8383cc9f-06b5-4fae-93c9-05212a17a26a"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/s40979-026-00226-w",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00226-w?error=cookies_not_supported&code=ab3f2f98-1381-4bf4-82c3-2fd1465e0843"
+      "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00226-w?error=cookies_not_supported&code=821fc08e-214e-41fc-8e96-8e3604fa2fe3"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1007/s40979-026-00236-8",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00236-8?error=cookies_not_supported&code=a2b13428-8fd5-4348-8c9b-0485883b8fe3"
+      "resolved_url": "https://link.springer.com/article/10.1007/s40979-026-00236-8?error=cookies_not_supported&code=fca78dbc-1b8e-4d98-a43f-d69c44e26c27"
     },
     {
       "id": "website-external-link",
@@ -2812,115 +2812,115 @@
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41562-026-02566-6",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41562-026-02566-6?error=cookies_not_supported&code=9e184a2f-c5d3-4f51-89a6-4db78f3df6be"
+      "resolved_url": "https://www.nature.com/articles/s41562-026-02566-6?error=cookies_not_supported&code=e693aea0-baf3-4bbc-b871-e93304db1c01"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-021-03819-2",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=506d7a0e-8c5b-4d5b-bf67-f302b10b457f"
+      "resolved_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=7dfd248b-9dee-494e-8c9b-260f0a72b486"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-023-06924-6",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-023-06924-6?error=cookies_not_supported&code=9beac49a-37be-4605-aff6-dcf18a7c0393"
+      "resolved_url": "https://www.nature.com/articles/s41586-023-06924-6?error=cookies_not_supported&code=1ee68966-3ec1-4758-9790-328419826f26"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-024-07146-0",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-024-07146-0?error=cookies_not_supported&code=974f5e6a-9382-472a-85e9-b09044a90a51"
+      "resolved_url": "https://www.nature.com/articles/s41586-024-07146-0?error=cookies_not_supported&code=ece34c45-276d-4f70-9bf9-4581e7c5b7b0"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-024-07566-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=cc216220-c770-4daf-809c-aaf2302848bf"
+      "resolved_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=d87fa68f-61d3-4d02-bb45-eb9f83ec79c7"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-025-09761-x",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-025-09761-x?error=cookies_not_supported&code=28747d4a-5f1d-43aa-9bbd-64614180ae32"
+      "resolved_url": "https://www.nature.com/articles/s41586-025-09761-x?error=cookies_not_supported&code=9a72261f-b4ee-4138-8900-e4ed2c9263fb"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-025-09833-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-025-09833-y?error=cookies_not_supported&code=fbb2055f-2a5c-47b4-9462-0c28ccf08b71"
+      "resolved_url": "https://www.nature.com/articles/s41586-025-09833-y?error=cookies_not_supported&code=e8a4c7c9-6e91-4314-bee5-51fd29ba0b4b"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-025-09922-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-025-09922-y?error=cookies_not_supported&code=c2eb4956-2674-43d1-b8fc-964802ab61a8"
+      "resolved_url": "https://www.nature.com/articles/s41586-025-09922-y?error=cookies_not_supported&code=f3e6348e-bf6d-4e08-84bc-95bf0517ad64"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-025-10072-4",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-025-10072-4?error=cookies_not_supported&code=58dab961-3e35-4b55-8639-1ca0948c8743"
+      "resolved_url": "https://www.nature.com/articles/s41586-025-10072-4?error=cookies_not_supported&code=c59ee729-6ed4-4f81-a48a-5124bc27da75"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-026-10265-5",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-10265-5?error=cookies_not_supported&code=6d79fabd-cc4e-4f09-a8c1-6a5a9a50fbff"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-10265-5?error=cookies_not_supported&code=88cb1c39-4019-4614-b0ab-3b05abd80f22"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-026-10644-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-10644-y?error=cookies_not_supported&code=9b420e6c-ff9e-4610-b4ae-7f9803c07a84"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-10644-y?error=cookies_not_supported&code=1a1e746e-8039-457a-ae4d-12580afce76b"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-026-10652-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-10652-y?error=cookies_not_supported&code=ff853396-7a69-49da-b17a-6e61f21d17ab"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-10652-y?error=cookies_not_supported&code=f58c28b4-b817-4376-8805-344741d1e031"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-026-10658-6",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-10658-6?error=cookies_not_supported&code=69e21b71-c22d-4ea2-9273-b04a18b200c3"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-10658-6?error=cookies_not_supported&code=8d914bb3-795e-49ff-8dcb-9f7b5e262d0c"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-026-11044-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-11044-y?error=cookies_not_supported&code=4eeb26e0-ebbc-45c2-afd6-60e2cbc95648"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-11044-y?error=cookies_not_supported&code=bd6e52e4-e69a-4078-9aaf-a67668ae3687"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41586-026-11228-6",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41586-026-11228-6?error=cookies_not_supported&code=a04cdf0e-4af2-47b4-a147-c9be4216a427"
+      "resolved_url": "https://www.nature.com/articles/s41586-026-11228-6?error=cookies_not_supported&code=a314ed26-a4b3-4a5d-9c91-91be130054e2"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s41598-026-78289-5",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s41598-026-78289-5?error=cookies_not_supported&code=f98e09cd-5a20-475c-876e-c19b63a1a6de"
+      "resolved_url": "https://www.nature.com/articles/s41598-026-78289-5?error=cookies_not_supported&code=1d43d0ca-bbf2-42c9-a6d0-467d9f2ef627"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s43586-026-00534-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s43586-026-00534-y?error=cookies_not_supported&code=acecafa0-6281-4b5c-b0a9-f5bbb0c00015"
+      "resolved_url": "https://www.nature.com/articles/s43586-026-00534-y?error=cookies_not_supported&code=f3d6fdf4-a884-4683-a349-d9795110f402"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s44271-026-00548-y",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s44271-026-00548-y?error=cookies_not_supported&code=5672dfec-ec44-4f83-8a7f-09191edafb6a"
+      "resolved_url": "https://www.nature.com/articles/s44271-026-00548-y?error=cookies_not_supported&code=ea5c906d-ac04-43c1-96c3-e9a346d4262c"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1038/s44488-026-00015-x",
       "status": 200,
-      "resolved_url": "https://www.nature.com/articles/s44488-026-00015-x?error=cookies_not_supported&code=d18c098b-6c41-4726-82d8-2a2f948fa839"
+      "resolved_url": "https://www.nature.com/articles/s44488-026-00015-x?error=cookies_not_supported&code=948bcea1-b234-465e-981d-a8c32b34098d"
     },
     {
       "id": "website-external-link",
@@ -2986,13 +2986,13 @@
       "id": "website-external-link",
       "url": "https://doi.org/10.1186/s41239-024-00487-w",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1186/s41239-024-00487-w?error=cookies_not_supported&code=9d1da976-4b25-4ca1-a9e8-02acc8e83a85"
+      "resolved_url": "https://link.springer.com/article/10.1186/s41239-024-00487-w?error=cookies_not_supported&code=c9e135ef-19a0-44b8-8810-cdd7b7385bf9"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.1186/s41239-026-00614-9",
       "status": 200,
-      "resolved_url": "https://link.springer.com/article/10.1186/s41239-026-00614-9?error=cookies_not_supported&code=bbfe4799-3279-455f-9c7e-35bee0bc97fc"
+      "resolved_url": "https://link.springer.com/article/10.1186/s41239-026-00614-9?error=cookies_not_supported&code=2f41b9ae-2a4f-4111-bf17-9689c5ce2c5e"
     },
     {
       "id": "website-external-link",
@@ -3033,37 +3033,37 @@
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.3386/w34836",
-      "status": 206,
+      "status": 200,
       "resolved_url": "https://www.nber.org/system/files/working_papers/w34836/w34836.pdf"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.3386/w35143",
-      "status": 200,
+      "status": 206,
       "resolved_url": "https://www.nber.org/system/files/working_papers/w35143/w35143.pdf"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.3386/w35275",
-      "status": 200,
+      "status": 206,
       "resolved_url": "https://www.nber.org/system/files/working_papers/w35275/w35275.pdf"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.3386/w35677",
-      "status": 206,
+      "status": 200,
       "resolved_url": "https://www.nber.org/system/files/working_papers/w35677/w35677.pdf"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.3386/w35684",
-      "status": 200,
+      "status": 206,
       "resolved_url": "https://www.nber.org/system/files/working_papers/w35684/w35684.pdf"
     },
     {
       "id": "website-external-link",
       "url": "https://doi.org/10.3386/w36003",
-      "status": 206,
+      "status": 200,
       "resolved_url": "https://www.nber.org/system/files/working_papers/w36003/w36003.pdf"
     },
     {
@@ -3213,8 +3213,8 @@
     {
       "id": "website-external-link",
       "url": "https://github.com/AsahiLinux/AsahiLinux.github.io/blob/1b3c252fa72ed819b5093ccaf98791bd0cf9d7db/content/copyright.md",
-      "status": 206,
-      "resolved_url": "https://github.com/AsahiLinux/AsahiLinux.github.io/blob/1b3c252fa72ed819b5093ccaf98791bd0cf9d7db/content/copyright.md"
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "website-external-link",
@@ -3231,20 +3231,14 @@
     {
       "id": "website-external-link",
       "url": "https://github.com/GravityLinux/website/blob/cfc74e6b3fcdb2f794fbf725464f27b506ad8d21/content/about.md",
-      "status": 206,
-      "resolved_url": "https://github.com/GravityLinux/website/blob/cfc74e6b3fcdb2f794fbf725464f27b506ad8d21/content/about.md"
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "website-external-link",
       "url": "https://github.com/omacom/omarchy-mac/blob/667500c5eefab78424af66350f5ea7bf40fdede6/README.md",
       "status": 503,
       "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "id": "website-external-link",
-      "url": "https://github.com/does-ai-help/does-ai-help.github.io/tree/codex/november-2026-preparation",
-      "status": 206,
-      "resolved_url": "https://github.com/does-ai-help/does-ai-help.github.io/tree/codex/november-2026-preparation"
     }
   ]
 }

@@ -283,9 +283,13 @@ def access_deferral_valid(decision, result, source, release, today):
         current = dt.date.fromisoformat(today)
     except (KeyError, ValueError, TypeError):
         return False
+    within_release_month = approved.strftime('%Y-%m') == expires.strftime('%Y-%m') == release['release']
+    publication_day_extension = (decision.get('publication_day_extension') is True
+                                 and approved.isoformat() == expires.isoformat() == release.get('release_date')
+                                 and approved.isoformat() >= release.get('cutoff', '9999'))
     return bool(decision.get('decision') == 'retain-unverified-access-blocked'
                 and decision.get('release_month') == release['release']
-                and approved.strftime('%Y-%m') == expires.strftime('%Y-%m') == release['release']
+                and (within_release_month or publication_day_extension)
                 and approved <= current <= expires and (expires - approved).days <= 31
                 and decision.get('approved_by') and decision.get('approval_basis') and decision.get('reason')
                 and decision.get('id') == source['id']

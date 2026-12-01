@@ -2,7 +2,7 @@
 
 **Evidence on productivity, learning, engineering, and scientific discovery**
 
-November 2026 monthly release · Version 2026.11.0 · Published and evidence cutoff: 30 November 2026
+November 2026 monthly release · Version 2026.11.1 · Published: 1 December 2026 · Evidence cutoff: 30 November 2026
 
 November is the default publication at [does-ai-help.github.io](https://does-ai-help.github.io/). The release contains 407 evidence records and cites 270 sources. October version `2026.10.15` remains available as an [archived web edition](https://does-ai-help.github.io/editions/2026-10/) and in the immutable release snapshots.
 
@@ -38,12 +38,12 @@ A living critical narrative review and evidence map of AI's effects on intellect
 
 - [Web article](https://does-ai-help.github.io/)
 - [Searchable evidence map](site/bibliography.html)
-- [Article PDF](site/downloads/does-ai-help-2026.11.0.pdf)
+- [Article PDF](site/downloads/does-ai-help-2026.11.1.pdf)
 - [Balance self-review and October source-admission log](manuscript/balance-review.md)
-- [Complete November release](site/downloads/does-ai-help-release-2026.11.0.zip)
-- [SWE-bench authors' recommended citations](site/downloads/does-ai-help-swebench-recommended-2026.11.0.bib)
+- [Complete November release](site/downloads/does-ai-help-release-2026.11.1.zip)
+- [SWE-bench authors' recommended citations](site/downloads/does-ai-help-swebench-recommended-2026.11.1.bib)
 - [Annotated database](data/sources.json)
-- [CSL-JSON](site/downloads/does-ai-work-2026.11.0.csl.json), [BibTeX](site/downloads/does-ai-work-2026.11.0.bib), [RIS](site/downloads/does-ai-work-2026.11.0.ris), [CSV](site/downloads/does-ai-help-evidence-2026.11.0.csv), and [JSON Lines](site/downloads/does-ai-help-evidence-2026.11.0.jsonl)
+- [CSL-JSON](site/downloads/does-ai-work-2026.11.1.csl.json), [BibTeX](site/downloads/does-ai-work-2026.11.1.bib), [RIS](site/downloads/does-ai-work-2026.11.1.ris), [CSV](site/downloads/does-ai-help-evidence-2026.11.1.csv), and [JSON Lines](site/downloads/does-ai-help-evidence-2026.11.1.jsonl)
 
 Public downloads include the full release version, including patch numbers. `data/download-names.json` defines their project-specific names; the build generates a downloadable filename manifest. Generic file paths remain compatibility aliases for existing links and tools. Archives include current files and aliases, never other releases' versioned downloads.
 - [Review method](manuscript/methodology.md) and [changelog](CHANGELOG.md)
