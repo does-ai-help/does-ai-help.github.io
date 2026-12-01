@@ -298,17 +298,49 @@ def access_deferral_valid(decision, result, source, release, today):
                 and decision.get('source_fingerprint') == fingerprint(source))
 
 
+def recent_identity_evidence(result, audit, database_hash, now=None):
+    now = now or dt.datetime.now(dt.timezone.utc)
+    try:
+        age = (now - dt.datetime.fromisoformat(audit['checked_at'])).total_seconds()
+    except (KeyError, ValueError, TypeError):
+        return None
+    if (not audit.get('complete') or audit.get('blocking_ids')
+            or audit.get('database_sha256') != database_hash or not 0 <= age <= 86400
+            or result.get('identity_status') != 'unresolved'
+            or not result.get('checked_reference') or result.get('conflicts')):
+        return None
+    observations = result.get('observations', [])
+    if not observations or any(o.get('access', {}).get('status') not in {500, 502, 503, 504}
+                               or o.get('titles') for o in observations):
+        return None
+    prior = next((r for r in audit.get('records', []) if r['id'] == result['id']), None)
+    if (not prior or prior.get('identity_status') != 'confirmed' or prior.get('conflicts')
+            or not prior.get('checked_reference')
+            or any(prior.get(k) != result.get(k) for k in ('url', 'expected_title', 'doi', 'arxiv_id'))):
+        return None
+    direct = [o for o in prior.get('observations', []) if o.get('access', {}).get('status') == 200
+              and o['access'].get('url') == result['url'] and o.get('matched_title')]
+    if not direct:
+        return None
+    return {'checked_at': audit['checked_at'], 'database_sha256': database_hash,
+            'observations': direct,
+            'scope': 'Prior successful primary identity check within 24 hours; current publisher access failed with a server error.'}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--strict", action="store_true", help="Exit nonzero for unresolved checked identities or any mismatch")
     parser.add_argument("--workers", type=int, default=5)
     parser.add_argument("--output", type=Path, default=ROOT / "build/reference-verification.json")
     parser.add_argument("--limit", type=int)
+    parser.add_argument('--recent-audit', type=Path, help='Use a complete same-database audit from the last 24 hours only for current HTTP 500/502/503/504 responses')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--retry-unresolved", action="store_true", help="Retry unresolved identities using a complete same-database audit from the last 24 hours")
     mode.add_argument("--apply-review-decisions", action="store_true", help="Apply explicit editorial decisions to a matching recent audit, without network requests")
     args = parser.parse_args()
     database_bytes = (ROOT / "data/sources.json").read_bytes()
+    database_hash = hashlib.sha256(database_bytes).hexdigest()
+    recent_audit = json.loads(args.recent_audit.read_text()) if args.recent_audit else {}
     records = json.loads(database_bytes)
     all_records = records
     previous = None
@@ -346,6 +378,10 @@ def main():
             result.update(identity_status="manual-confirmation", manual_review=ex)
         if access_deferral_valid(ex, result, byid[result['id']], release, today):
             result.update(identity_status='unverified-deferred', access_deferral=ex)
+        evidence = recent_identity_evidence(result, recent_audit, database_hash)
+        if evidence:
+            result.update(identity_status='recent-audit-confirmation', recent_audit_evidence=evidence)
+            result['warnings'].append(evidence['scope'])
     # DOI duplicates may be related versions, but unrelated identities need inspection.
     duplicates = []
     groups = {}

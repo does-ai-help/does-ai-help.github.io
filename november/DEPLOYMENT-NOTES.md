@@ -17,3 +17,8 @@ The first successful exact-ID deployment was run `46514251385`, commit `9b5c395`
 ## Release Boundary
 
 Pushing the November branch deploys only the isolated preview alongside the unchanged published main edition. Preparing the main-release workflow on this branch does not merge it into main, approve the November manuscript or create a release tag. Formal November promotion remains a separate decision.
+# Publication-time Server Outages
+
+The December 1 publication check encountered HTTP 500 from TIME, also visible as a publisher error page in native Chrome. The same source had a successful direct identity match in the complete, unchanged-database release audit less than 24 hours earlier.
+
+The main publication workflow may use that committed audit only for current HTTP 500/502/503/504 responses with no readable competing title or identity conflict. It requires the exact database hash, a complete blocker-free audit younger than 24 hours, the identical source identity, and an original successful direct publisher title match. It cannot reuse a previous cache confirmation, override 403/404/410, or renew the original timestamp. The fresh report labels this `recent-audit-confirmation`, retains the current failed response, and records the original dated observations. Release validation independently checks the evidence against the committed publication audit. Scientific results are not certified by either channel.

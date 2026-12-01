@@ -27,7 +27,7 @@ jobs:
       - run: python3 scripts/validate.py
       - run: python3 -m unittest discover -s tests
       - run: node --test tests/pages-deployment.test.cjs
-      - run: python3 scripts/verify_references.py --strict
+      - run: python3 scripts/verify_references.py --strict --recent-audit site/downloads/reference-verification.json
       - name: Validate local Chrome receipts and prepare follow-up queue
         if: always()
         run: |

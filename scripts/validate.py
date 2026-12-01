@@ -82,6 +82,13 @@ def main():
         today = dt.datetime.now(dt.timezone.utc).date().isoformat()
         for result in audit.get('records', []):
             status = result['identity_status']
+            if status == 'recent-audit-confirmation':
+                from verify_references import recent_identity_evidence
+                snapshot = json.loads((ROOT / 'site/downloads/reference-verification.json').read_text())
+                expected = recent_identity_evidence({**result, 'identity_status': 'unresolved'}, snapshot,
+                                                    audit['database_sha256'])
+                if not expected or result.get('recent_audit_evidence') != expected:
+                    errors.append('Invalid or stale prior-audit evidence: ' + result['id'])
             if status == 'mismatch' or (result['checked_reference'] and status == 'unresolved'):
                 errors.append('Unresolved identity without a valid access decision: ' + result['id'])
             if status == 'unverified-deferred':
